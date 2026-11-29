@@ -178,7 +178,7 @@ test('the PHP Morocco case study renders its content and meta strip', async ({ p
   // Three body sections come from the content collection, not from i18n keys.
   await expect(page.getByRole('heading', { level: 2 })).toHaveCount(3); // 3 sections; the CTA band is a paragraph, not a heading
   await expect(page.locator('a[href="https://phpmorocco.ma"]')).toBeVisible();
-  await expect(page.getByText('Plateforme · i18n · SEO')).toBeVisible();
+  await expect(page.getByText('Plateforme · Trois langues · SEO')).toBeVisible();
 });
 
 test('the portfolio links through to the PHP Morocco case study', async ({ page }) => {

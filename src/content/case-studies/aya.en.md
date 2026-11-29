@@ -16,13 +16,13 @@ Then there is the language reality of Morocco. The families concerned read Frenc
 
 We designed and built a single-page site, fully bilingual French–Arabic, where switching language is instant and never takes you away from the page.
 
-Arabic is not a translation bolted on at the end: the site flips wholly to `dir="rtl"`, layout included, with its own typography. An Arabic-speaking family reads the same content, with the same ease, never once looking at an interface built for another language.
+Arabic is not a translation bolted on at the end: the whole site reads right to left, layout included, with its own typography. An Arabic-speaking family reads the same content, with the same ease, never once looking at an interface built for another language.
 
 Care is presented by life stage rather than by clinical procedure — psychomotor assessment, learning disorders, rehabilitation, ADHD, autism, cerebral palsy and Down syndrome, early stimulation, parental guidance, handwriting therapy, birth preparation, geriatric conditions. A parent recognises their own situation before meeting a clinical term. Two of them, handwriting therapy and support for ageing, get their own detailed section: they are the ones people search for by symptom — painful handwriting, repeated falls — rather than by the name of the discipline.
 
 An FAQ answers what people actually want to know before a first visit: what psychomotor therapy is, who it is for, how the first session goes, whether a medical referral is required. Every question answered online is a hesitation removed before the call.
 
-Booking runs through WhatsApp and by phone, in that order. That is how families make contact in Morocco; forcing a form would have added a step and gained nothing. Finally, the practice is described to search engines as a medical business located in Morocco, structured data included, so it surfaces in the local searches that precede this kind of decision.
+Booking runs through WhatsApp and by phone, in that order. That is how families make contact in Morocco; forcing a form would have added a step and gained nothing. Finally, the site is set up so the practice appears in the local searches families run before making this kind of decision.
 
 ## The practice today
 

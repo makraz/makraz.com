@@ -24,4 +24,4 @@ The store is now fully operational and handles customer orders every day. Its ca
 
 The platform delivers on the brand's commercial commitments: dispatch within one to three working days, free delivery above a certain order value, and customer guidance before the order is placed. Alongside this, the editorial content is enriched regularly to strengthen the site's organic visibility on searches that reach well beyond product-page listings.
 
-The technical architecture was designed to support the growth of the business. Adding new ranges or references is done straightforwardly through content administration, with no bespoke development and no rebuild of the platform.
+The platform was built to grow with the business: the team adds new ranges and references itself, through content administration, without calling in a developer or rebuilding the shop.

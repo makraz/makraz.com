@@ -16,11 +16,11 @@ Le club avait donc besoin d'un site qui se trouve d'abord, puis qui conduit chaq
 
 Le projet a commencé par la recherche, pas par le design. Nous avons étudié les pages locales qui se classent sur les recherches des parents ; c'est ce travail qui a fixé le titre et le contenu de la page Academy, la plus stratégique du site.
 
-La structure a ensuite été écrite noir sur blanc dans un cahier de passation : des URL françaises en minuscules, une page par intention (académie, terrains, à propos, FAQ, contact) et des redirections permanentes depuis les variantes sans barre oblique finale, pour qu'aucun lien ni aucun signal de référencement ne se perde.
+Le site a ensuite été organisé en une page par intention — académie, terrains, à propos, FAQ, contact — pour que chaque recherche mène directement à la page qui y répond, sans qu'aucun lien ne se perde en route.
 
-Le site est servi en fichiers statiques depuis Cloudflare, avec des polices hébergées sur place : pas de Google Fonts ni de carte intégrée. Résultat, des pages qui s'affichent vite même sur une connexion mobile moyenne.
+Les pages restent légères : elles s'affichent vite même sur une connexion mobile moyenne.
 
-La réservation passe par WhatsApp, le canal sur lequel le club répondait déjà. L'académie et les terrains ont chacun leur numéro, et chaque bouton ouvre un message déjà rédigé — séance d'essai, créneau Foot 5 ou Foot 7. Sur téléphone, une barre d'appel reste toujours à portée de pouce. Enfin, un test automatisé dans un navigateur à la largeur d'un téléphone vérifie le menu, la barre d'appel, les liens téléphoniques et les images.
+La réservation passe par WhatsApp, le canal sur lequel le club répondait déjà. L'académie et les terrains ont chacun leur numéro, et chaque bouton ouvre un message déjà rédigé — séance d'essai, créneau Foot 5 ou Foot 7. Sur téléphone, une barre d'appel reste toujours à portée de pouce.
 
 ## Le club aujourd'hui
 

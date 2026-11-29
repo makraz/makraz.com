@@ -16,13 +16,13 @@ Deux difficultés propres à ce métier commandaient la conception du site. D'ab
 
 Nous avons conçu et développé un site d'une seule page, entièrement bilingue français–arabe, où le changement de langue est instantané et ne fait pas quitter la page.
 
-L'arabe n'est pas une traduction ajoutée en fin de parcours : le site bascule intégralement en `dir="rtl"`, mise en page comprise, avec sa propre typographie. Une famille arabophone lit le même contenu, dans le même confort, sans jamais voir une interface pensée pour une autre langue.
+L'arabe n'est pas une traduction ajoutée en fin de parcours : le site se lit intégralement de droite à gauche, mise en page comprise, avec sa propre typographie. Une famille arabophone lit le même contenu, dans le même confort, sans jamais voir une interface pensée pour une autre langue.
 
 L'offre est présentée par étape de vie plutôt que par acte technique — bilan psychomoteur, troubles Dys et apprentissages, rééducation, TDA/H, TSA, IMC et trisomie, stimulation précoce, accompagnement parental, graphothérapie, préparation à l'accouchement, maladies gériatriques. Un parent reconnaît sa situation avant de rencontrer un terme clinique. Deux prises en charge, la graphothérapie et l'accompagnement du vieillissement, disposent de leur propre section détaillée : ce sont celles qui se cherchent par symptôme — une écriture douloureuse, des chutes répétées — plutôt que par nom de discipline.
 
 Une foire aux questions répond à ce qui se demande vraiment avant une première visite : ce qu'est la psychomotricité, à qui elle s'adresse, comment se déroule la première séance, s'il faut une prescription médicale. Chaque réponse évitée en ligne est une réticence levée avant l'appel.
 
-La prise de rendez-vous passe par WhatsApp et par téléphone, dans cet ordre. C'est ainsi que les familles prennent contact au Maroc ; imposer un formulaire aurait ajouté une étape sans rien apporter. Enfin, le cabinet est décrit aux moteurs de recherche comme un établissement de santé situé au Maroc, données structurées comprises, pour apparaître sur les recherches locales qui précèdent ce type de démarche.
+La prise de rendez-vous passe par WhatsApp et par téléphone, dans cet ordre. C'est ainsi que les familles prennent contact au Maroc ; imposer un formulaire aurait ajouté une étape sans rien apporter. Enfin, le site est pensé pour que le cabinet apparaisse dans les recherches locales que font les familles avant ce type de démarche.
 
 ## Le cabinet aujourd'hui
 

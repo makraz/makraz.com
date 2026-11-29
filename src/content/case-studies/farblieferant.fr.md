@@ -24,4 +24,4 @@ La boutique est aujourd'hui pleinement opérationnelle et gère quotidiennement 
 
 La plateforme répond aux engagements commerciaux de la marque : expédition sous un à trois jours ouvrés, livraison offerte à partir d'un certain montant d'achat et accompagnement client avant la commande. En parallèle, le contenu éditorial est régulièrement enrichi afin de renforcer la visibilité organique du site sur des requêtes qui dépassent le simple référencement des fiches produits.
 
-L'architecture technique a été conçue pour accompagner la croissance de l'activité. L'ajout de nouvelles gammes ou références s'effectue simplement via l'administration du contenu, sans nécessiter de développement spécifique ni de refonte de la plateforme.
+La plateforme a été pensée pour grandir avec l'activité : l'équipe ajoute elle-même de nouvelles gammes et références depuis l'administration du contenu, sans faire appel à un développeur ni refondre la boutique.

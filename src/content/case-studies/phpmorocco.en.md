@@ -14,15 +14,15 @@ Two constraints shape everything else. First, language: the Moroccan audience re
 
 ## The solution
 
-We designed and built the platform around a simple principle: anything that can be computed when the site is built should not be computed on every visit.
+We designed and built the platform around one question: what will a team of volunteers still be able to run in two years' time?
 
-The site is fully pre-rendered and served from Cloudflare's network. There is no database to back up, no application server to maintain, no dependency to patch under pressure. Only the forms — newsletter sign-up, contact — reach server-side code, in an isolated function that validates the input, filters bots with a honeypot field, and routes each message to the right inbox based on its subject.
+The answer is a site with nothing to watch over: no server to monitor, no security patch to apply in a hurry, no hosting bill that grows with traffic. Messages sent through the forms — newsletter sign-up, contact — reach the right inbox according to their subject, and automated spam is filtered out before anyone has to read it.
 
-Trilingual support is treated as an architectural fact rather than a translation layer bolted on afterwards. Every page exists in English, French and Arabic, generated from a single route definition; `hreflang` tags and canonical URLs declare those equivalences to search engines. Arabic switches the document to `dir="rtl"` and the layout follows, because the interface is built on logical CSS properties — start and end of a line rather than left and right — instead of margins that would need flipping one by one.
+The three languages are built in from day one, not added afterwards. Every page exists in English, French and Arabic: a developer in Tangier, a recruiter in Casablanca and a sponsor abroad each read it in the language they work in, and search engines send each of them to their own version. In Arabic the whole page reads right to left, layout included.
 
-Content is typed at the source. Events, articles, job listings and sponsorship tiers are described by explicit structures: an event is a conference, a meetup or a workshop, with a city, a date and a registration status; a listing carries a company, a work arrangement and a salary range. The benefit is concrete — the build fails when data is inconsistent, instead of publishing a broken page.
+Publishing is a matter of filling in an entry. An event is a conference, a meetup or a workshop, with a city, a date and a registration status; a job listing has a company, a work arrangement and a salary range. The site checks every entry before it goes live, so an incomplete announcement is caught instead of published.
 
-That same structure feeds search visibility with no extra editorial work. Every event, article and listing exposes its data as JSON-LD in the vocabulary search engines expect, and each page's social sharing image is generated automatically during the build — organisers never have to produce a graphic for an announcement to look right when it is shared.
+Every announcement also looks right wherever it travels. Events, articles and listings show up cleanly in search results, and each page gets its sharing image automatically — organisers never have to design a graphic for a post to look good on social networks.
 
 ## The platform today
 
@@ -30,4 +30,4 @@ The site is live at phpmorocco.ma in all three languages, and serves as the comm
 
 It carries the collective's full range of activity: the calendar of upcoming gatherings, the archive of past editions — including the Technopark Casablanca meetups and the annual conferences — an editorial section, sponsorship tiers with their benefits spelled out, and a job board open free of charge to companies hiring PHP developers in Morocco.
 
-Running costs stayed proportionate to a volunteer organisation: static hosting, no infrastructure to administer. Adding an event or a listing means describing a new entry in the site's data; publication and sharing metadata follow on their own.
+Running costs stayed proportionate to a volunteer organisation, with no infrastructure to administer. Adding an event or a listing takes a few minutes, and it is ready to share as soon as it is published.

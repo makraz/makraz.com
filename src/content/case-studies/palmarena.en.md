@@ -16,11 +16,11 @@ So the club needed a site that gets found first, then routes every visitor to th
 
 The project started with research, not design. We studied the local pages that rank for the searches parents make; that work set the title and content of the Academy page, the most strategic page on the site.
 
-The structure was then written down in a handoff spec: lowercase French URLs, one page per intent (academy, pitches, about, FAQ, contact) and permanent redirects from variants without a trailing slash, so no link and no ranking signal gets lost.
+The site was then organised as one page per intent — academy, pitches, about, FAQ, contact — so every search leads straight to the page that answers it, and no link gets lost along the way.
 
-The site is served as static files from Cloudflare, with self-hosted fonts: no Google Fonts and no embedded map. The result is pages that load fast even on an average mobile connection.
+The pages are kept light, so they load fast even on an average mobile connection.
 
-Booking runs through WhatsApp, the channel the club was already answering on. The academy and the pitches each have their own number, and every button opens a pre-written message — trial session, 5-a-side or 7-a-side slot. On phones, a call bar always stays within thumb's reach. Finally, an automated browser check at phone width verifies the menu, the call bar, the phone links and the images.
+Booking runs through WhatsApp, the channel the club was already answering on. The academy and the pitches each have their own number, and every button opens a pre-written message — trial session, 5-a-side or 7-a-side slot. On phones, a call bar always stays within thumb's reach.
 
 ## The club today
 

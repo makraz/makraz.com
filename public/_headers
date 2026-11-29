@@ -16,3 +16,42 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
   CDN-Cache-Control: public, max-age=31536000, immutable
+
+# Machine-readable resources for AI agents and crawlers (RFC 8288 Link headers, same set as
+# codestika.com). Browsers ignore these; agents follow them. Each locale home also advertises its
+# markdown copies and its RSS feed. Drop the rss.xml lines while BLOG_MAINTENANCE is on.
+/
+  Link: </llms.txt>; rel="alternate"; type="text/plain"; title="MAKRAZ - content map for AI agents"
+  Link: </.well-known/agent-skills/index.json>; rel="https://agentskills.io/rel/skills-index"
+  Link: </sitemap-index.xml>; rel="sitemap"; type="application/xml"
+
+/fr
+  Link: </llms.txt>; rel="alternate"; type="text/plain"; title="MAKRAZ - content map for AI agents"
+  Link: </.well-known/agent-skills/index.json>; rel="https://agentskills.io/rel/skills-index"
+  Link: </sitemap-index.xml>; rel="sitemap"; type="application/xml"
+  Link: </fr/services.md>; rel="alternate"; type="text/markdown"; title="Services as markdown"
+  Link: </fr/portfolio.md>; rel="alternate"; type="text/markdown"; title="Case studies as markdown"
+  Link: </fr/contact.md>; rel="alternate"; type="text/markdown"; title="Contact details as markdown"
+  Link: </fr/rss.xml>; rel="alternate"; type="application/rss+xml"; title="MAKRAZ - Blog (fr)"
+
+/en
+  Link: </llms.txt>; rel="alternate"; type="text/plain"; title="MAKRAZ - content map for AI agents"
+  Link: </.well-known/agent-skills/index.json>; rel="https://agentskills.io/rel/skills-index"
+  Link: </sitemap-index.xml>; rel="sitemap"; type="application/xml"
+  Link: </en/services.md>; rel="alternate"; type="text/markdown"; title="Services as markdown"
+  Link: </en/portfolio.md>; rel="alternate"; type="text/markdown"; title="Case studies as markdown"
+  Link: </en/contact.md>; rel="alternate"; type="text/markdown"; title="Contact details as markdown"
+  Link: </en/rss.xml>; rel="alternate"; type="application/rss+xml"; title="MAKRAZ - Blog (en)"
+
+/ar
+  Link: </llms.txt>; rel="alternate"; type="text/plain"; title="MAKRAZ - content map for AI agents"
+  Link: </.well-known/agent-skills/index.json>; rel="https://agentskills.io/rel/skills-index"
+  Link: </sitemap-index.xml>; rel="sitemap"; type="application/xml"
+  Link: </ar/services.md>; rel="alternate"; type="text/markdown"; title="Services as markdown"
+  Link: </ar/portfolio.md>; rel="alternate"; type="text/markdown"; title="Case studies as markdown"
+  Link: </ar/contact.md>; rel="alternate"; type="text/markdown"; title="Contact details as markdown"
+  Link: </ar/rss.xml>; rel="alternate"; type="application/rss+xml"; title="MAKRAZ - Blog (ar)"
+
+/.well-known/agent-skills/index.json
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600

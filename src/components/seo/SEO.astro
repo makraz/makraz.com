@@ -1,6 +1,7 @@
 ---
 // Every head tag search engines and link previews read, in one place (mirrors codestika.com's SEO component).
-import { locales, localePath, type Locale } from '../../i18n';
+import { locales, localePath, t, type Locale } from '../../i18n';
+import { BLOG_MAINTENANCE } from '../../lib/flags.mjs';
 
 interface Props {
   lang: Locale;
@@ -13,6 +14,8 @@ interface Props {
 }
 const { lang, path, title, description, noindex = false, ogType = 'website', jsonLd = [] } = Astro.props;
 const canonical = new URL(localePath(lang, path), Astro.site);
+// public/og-image.png is 1200×630; update the og:image:width/height below if it changes.
+const ogImage = new URL('/og-image.png', Astro.site);
 // Open Graph locales for a Moroccan site: French and Arabic as written in Morocco.
 const OG_LOCALE: Record<Locale, string> = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' };
 ---
@@ -28,10 +31,19 @@ const OG_LOCALE: Record<Locale, string> = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA
 <meta property="og:type" content={ogType} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={title} />
 <meta property="og:url" content={canonical} />
 <meta property="og:site_name" content="MAKRAZ" />
 <meta property="og:locale" content={OG_LOCALE[lang]} />
 {locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+{!BLOG_MAINTENANCE && (
+  <link rel="alternate" type="application/rss+xml" title={`MAKRAZ — ${t(lang, 'common.nav_blog')}`} href={new URL(`/${lang}/rss.xml`, Astro.site)} />
+)}
 {jsonLd.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}

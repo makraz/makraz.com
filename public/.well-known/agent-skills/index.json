@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agentskills.io/schema/v0.2.0/skills-index.json",
+  "version": "0.2.0",
+  "publisher": {
+    "name": "MAKRAZ",
+    "url": "https://makraz.com/"
+  },
+  "skills": [
+    {
+      "name": "makraz-site-overview",
+      "type": "site-overview",
+      "description": "Navigate and extract structured information from makraz.com — services, case studies, blog articles, contact details and locales.",
+      "url": "https://makraz.com/.well-known/agent-skills/site-overview/SKILL.md",
+      "sha256": "8de668c7a04e7549835a1df891e8bac504b5589e866629dc0be0e8c8f112046c"
+    }
+  ]
+}

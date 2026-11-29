@@ -4,6 +4,7 @@
 import '../styles/global.css';
 import SEO from '../components/seo/SEO.astro';
 import Analytics from '../components/seo/Analytics.astro';
+import WebMcp from '../components/seo/WebMcp.astro';
 import { dir, t, type Locale } from '../i18n';
 
 interface Props {
@@ -34,5 +35,6 @@ const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
   <body>
     <a href="#main" class="skip-link">{t(lang, 'common.skip_to_content')}</a>
     <slot />
+    <WebMcp />
   </body>
 </html>

@@ -1,0 +1,66 @@
+---
+// WebMCP: read-only tools for in-browser AI assistants (navigator.modelContext.provideContext),
+// mirroring codestika.com's WebMcp component. Each tool returns the markdown copy of real site
+// content built at /<lang>/*.md (src/pages/[lang]/*.md.ts), in the page's language.
+// Spec: https://webmachinelearning.github.io/webmcp/. Feature-detected, so a no-op elsewhere.
+import { BLOG_MAINTENANCE } from '../../lib/flags.mjs';
+---
+
+<script is:inline define:vars={{ blog: !BLOG_MAINTENANCE }}>
+  const mc = navigator.modelContext;
+  if (mc && typeof mc.provideContext === 'function') {
+    const lang = ['fr', 'en', 'ar'].includes(document.documentElement.lang) ? document.documentElement.lang : 'fr';
+    const fetchMarkdown = async (path) => {
+      const res = await fetch(`/${lang}/${path}`, { headers: { Accept: 'text/markdown' } });
+      if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+      return { content: [{ type: 'text', text: await res.text() }] };
+    };
+    const noInput = { type: 'object', properties: {}, additionalProperties: false };
+    const tools = [
+      {
+        name: 'list-services',
+        description: 'List the services MAKRAZ offers (development, design, communication, advisory), with what each includes, how it is priced and its URL.',
+        inputSchema: noInput,
+        execute: () => fetchMarkdown('services.md'),
+      },
+      {
+        name: 'list-case-studies',
+        description: 'Read the MAKRAZ portfolio: each client case study (context, solution, outcome) with its URL.',
+        inputSchema: noInput,
+        execute: () => fetchMarkdown('portfolio.md'),
+      },
+      {
+        name: 'get-contact-info',
+        description: 'Get MAKRAZ contact details (email, WhatsApp, phone, office in Marrakech, languages) and answers to common questions before a first call.',
+        inputSchema: noInput,
+        execute: () => fetchMarkdown('contact.md'),
+      },
+    ];
+    if (blog) {
+      tools.push(
+        {
+          name: 'list-posts',
+          description: 'List MAKRAZ blog articles, newest first, with slug, date, category and summary.',
+          inputSchema: noInput,
+          execute: () => fetchMarkdown('blog.md'),
+        },
+        {
+          name: 'get-post',
+          description: 'Fetch the full text of a MAKRAZ blog article by its slug, as returned by list-posts.',
+          inputSchema: {
+            type: 'object',
+            properties: { slug: { type: 'string', pattern: '^[a-z0-9-]+$' } },
+            required: ['slug'],
+            additionalProperties: false,
+          },
+          execute: ({ slug }) => fetchMarkdown(`blog/${slug}.md`),
+        },
+      );
+    }
+    try {
+      mc.provideContext({ tools });
+    } catch {
+      // The browser rejected the registration; nothing to recover.
+    }
+  }
+</script>

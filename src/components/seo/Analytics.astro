@@ -1,0 +1,21 @@
+---
+// Umami (umami.codestika.com): page views + replays/heatmaps. Same component in codestika.com.
+// recorder.js has no data-domains, so it is injected only on the live hostnames (no recordings from dev).
+interface Props {
+  websiteId: string;
+  domains: string[]; // live hostnames, e.g. ['makraz.com', 'www.makraz.com']
+}
+const { websiteId, domains } = Astro.props;
+const HOST = 'https://umami.codestika.com';
+---
+
+<script is:inline defer src={`${HOST}/script.js`} data-website-id={websiteId} data-domains={domains.join(',')}></script>
+<script is:inline define:vars={{ HOST, websiteId, domains }}>
+  if (domains.includes(location.hostname)) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = `${HOST}/recorder.js`;
+    s.setAttribute('data-website-id', websiteId);
+    document.head.appendChild(s);
+  }
+</script>

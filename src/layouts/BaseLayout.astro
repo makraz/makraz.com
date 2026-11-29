@@ -1,0 +1,38 @@
+---
+// Document shell shared by every page: <html>/<head>, SEO, icons, analytics, skip link.
+// Same structure as codestika.com's BaseLayout; the page chrome (header, CTA, footer) lives in Base.astro.
+import '../styles/global.css';
+import SEO from '../components/seo/SEO.astro';
+import Analytics from '../components/seo/Analytics.astro';
+import { dir, t, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+  path: string;
+  title: string;
+  description: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  jsonLd?: Array<Record<string, unknown>>;
+}
+const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
+---
+<!doctype html>
+<html lang={lang} dir={dir(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <SEO lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={jsonLd} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <slot name="head" />
+    <Analytics websiteId="93bb8cdc-28e1-4dbf-bcb8-4870d377b2ce" domains={['makraz.com', 'www.makraz.com']} />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">{t(lang, 'common.skip_to_content')}</a>
+    <slot />
+  </body>
+</html>

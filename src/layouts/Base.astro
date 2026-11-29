@@ -1,6 +1,7 @@
 ---
-import '../styles/global.css';
-import { dir, locales, localePath, t, type Locale } from '../i18n';
+// Page layout: header, <main>, CTA band, footer on top of BaseLayout (same split as codestika.com's PageLayout).
+import BaseLayout from './BaseLayout.astro';
+import { localePath, t, type Locale } from '../i18n';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CtaBand from '../components/CtaBand.astro';
@@ -22,9 +23,6 @@ interface Props {
 const { lang, path, title: pageTitle, brand = true, description, active, ctaPage = 'home', hideCta = false, noindex = false, ogType = 'website', ctaTitle, crumbs } = Astro.props;
 // Composed in one place so a change of brand label is one i18n key, not a hundred title strings.
 const title = brand ? `${pageTitle}${t(lang, 'seo.title_suffix')}` : pageTitle;
-const canonical = new URL(localePath(lang, path), Astro.site);
-// Open Graph locales for a Moroccan site: French and Arabic as written in Morocco.
-const OG_LOCALE: Record<Locale, string> = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' };
 const breadcrumbs = crumbs && {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -36,42 +34,12 @@ const breadcrumbs = crumbs && {
   })),
 };
 ---
-<!doctype html>
-<html lang={lang} dir={dir(lang)}>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
-    {locales.map((l) => (
-      <link rel="alternate" hreflang={l} href={new URL(localePath(l, path), Astro.site)} />
-    ))}
-    <link rel="alternate" hreflang="x-default" href={new URL(localePath('fr', path), Astro.site)} />
-    <meta property="og:type" content={ogType} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="MAKRAZ" />
-    <meta property="og:locale" content={OG_LOCALE[lang]} />
-    {locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    {lang === 'ar' && (
-      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    )}
-    {breadcrumbs && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbs)} />}
-    <slot name="head" />
-  </head>
-  <body>
-    <Header lang={lang} path={path} active={active} />
+<BaseLayout lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={breadcrumbs ? [breadcrumbs] : []}>
+  <slot name="head" slot="head" />
+  <Header lang={lang} path={path} active={active} />
+  <main id="main" tabindex="-1">
     <slot />
-    {!hideCta && <CtaBand lang={lang} page={ctaPage} title={ctaTitle} />}
-    <Footer lang={lang} />
-  </body>
-</html>
+  </main>
+  {!hideCta && <CtaBand lang={lang} page={ctaPage} title={ctaTitle} />}
+  <Footer lang={lang} />
+</BaseLayout>

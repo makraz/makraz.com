@@ -1,0 +1,37 @@
+---
+// Every head tag search engines and link previews read, in one place (mirrors codestika.com's SEO component).
+import { locales, localePath, type Locale } from '../../i18n';
+
+interface Props {
+  lang: Locale;
+  path: string; // locale-less, e.g. '/services'
+  title: string; // final title, brand suffix already applied
+  description: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  jsonLd?: Array<Record<string, unknown>>;
+}
+const { lang, path, title, description, noindex = false, ogType = 'website', jsonLd = [] } = Astro.props;
+const canonical = new URL(localePath(lang, path), Astro.site);
+// Open Graph locales for a Moroccan site: French and Arabic as written in Morocco.
+const OG_LOCALE: Record<Locale, string> = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' };
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex, follow" />}
+{locales.map((l) => (
+  <link rel="alternate" hreflang={l} href={new URL(localePath(l, path), Astro.site)} />
+))}
+<link rel="alternate" hreflang="x-default" href={new URL(localePath('fr', path), Astro.site)} />
+<meta property="og:type" content={ogType} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
+<meta property="og:url" content={canonical} />
+<meta property="og:site_name" content="MAKRAZ" />
+<meta property="og:locale" content={OG_LOCALE[lang]} />
+{locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
+<meta name="twitter:card" content="summary_large_image" />
+{jsonLd.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}

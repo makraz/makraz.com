@@ -1,4 +1,13 @@
 @import 'tailwindcss';
+/* Self-hosted (was Google Fonts): no render-blocking third-party CSS, no visitor IPs sent to Google. */
+@import '@fontsource/instrument-sans/400.css';
+@import '@fontsource/instrument-sans/500.css';
+@import '@fontsource/instrument-sans/600.css';
+@import '@fontsource/instrument-sans/700.css';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
 
 @theme {
   /* Palette and shape follow DESIGN.md's principles on MAKRAZ's own black-and-white identity: one
@@ -56,6 +65,21 @@
 }
 
 @layer components {
+  /* Keyboard users jump past the header; hidden until focused. */
+  .skip-link {
+    position: absolute;
+    inset-inline-start: 1rem;
+    top: -3rem;
+    padding: 0.5rem 1rem;
+    background: var(--color-ink);
+    color: #ffffff;
+    z-index: 100;
+    transition: top 150ms ease;
+  }
+  .skip-link:focus-visible { top: 1rem; }
+  /* <main> takes focus from the skip link; no ring around the whole page */
+  main:focus { outline: none; }
+
   .mk-container { max-width: 1280px; margin-inline: auto; padding-inline: 32px; }
   @media (max-width: 743px) { .mk-container { padding-inline: 24px; } }
   .mk-section { padding-block: 64px; }

@@ -4,3 +4,5 @@ allowBuilds:
 overrides:
   # CVE-2023-54404 (memory exhaustion on oversized constrained collections); reached via astro and @astrojs/sitemap
   zod: ^4.6.6
+  # GHSA-37g9-w4hg-h9qr (memory exhaustion via unbounded automatic pong responses); miniflare pins ws below 8.23
+  ws: ^8.23.0

@@ -43,14 +43,14 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.169.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@playwright/test": "^1.65.1",
     "cheerio": "^1.2.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.12",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   }
 }

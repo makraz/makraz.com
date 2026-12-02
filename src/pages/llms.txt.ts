@@ -50,7 +50,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${t('fr', 'seo.home_desc')}`,
     '',
-    'Agence de communication basée au Maroc. Ingénierie, design, IA et automatisation, croissance digitale.',
+    'Agence digitale basée au Maroc. Ingénierie, design, IA et automatisation, croissance digitale.',
     'Le site est publié en trois langues — français (par défaut), anglais et arabe — sous /fr, /en et /ar.',
     'Les URL anglaises et arabes utilisent des slugs anglais (ex. /fr/a-propos, /en/about, /ar/about).',
     `Sitemap : ${SITE}/sitemap-index.xml`,

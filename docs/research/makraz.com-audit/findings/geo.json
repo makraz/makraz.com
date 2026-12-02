@@ -1,0 +1,12 @@
+{"ai_search_readiness_score":68,"dimensions":{"citability":15,"structural_readability":16,"multimodal":8,"authority_brand":10,"technical_accessibility":19},
+"crawler_access":{"robots":"User-agent * Allow /; no per-bot rules; no Cloudflare managed block","OAI-SearchBot":"allowed","ChatGPT-User":"allowed","Claude-SearchBot":"allowed","PerplexityBot":"allowed in robots; Cloudflare real-bot pass-through unverifiable via spoofed UA","GPTBot":"allowed (training)","ClaudeBot":"allowed (training)","Google-Extended":"allowed (training/grounding, not Search)"},
+"llms_txt":{"status":"present","url":"https://makraz.com/llms.txt","valid":true,"note":"optional, no Google ranking weight; repeats 'Agence de communication'"},
+"assistant_visibility":{"label":"Search & Entity Grounding Check (WebSearch Proxy)","tested_date":"2026-12-01","recheck_date":"2026-12-31","disclaimer":"Non-deterministic, varies by model/session/location; directional only",
+"queries":[
+{"query":"MAKRAZ","query_type":"Brand","appeared":false,"domain_cited":false,"sources_cited":["en.wikipedia.com/wiki/Makra_Peak","en.wikipedia.com/wiki/Makran_IFV"],"factual_errors":"namesakes only"},
+{"query":"MAKRAZ agence Maroc","query_type":"Brand","appeared":false,"domain_cited":false,"sources_cited":["challenge.ma","yabiladi.com","expat.com"],"factual_errors":"None observed"},
+{"query":"Hamza Makraz","query_type":"Brand","appeared":false,"domain_cited":false,"sources_cited":["volleyballworld.com","povertyactionlab.org"],"factual_errors":"namesakes (Kherraz, Zakraoui)"},
+{"query":"agence développement web Maroc","query_type":"Category","appeared":false,"domain_cited":false,"sources_cited":["sortlist.com","clutch.co","goodfirms.co","designrush.com"],"factual_errors":"None observed"},
+{"query":"CTO à la demande Maroc","query_type":"Category","appeared":false,"domain_cited":false,"sources_cited":["telecontact.ma","undp.org"],"factual_errors":"None observed"},
+{"query":"Kiri vs OrbStack benchmark DDEV","query_type":"Use-Case","appeared":false,"domain_cited":false,"sources_cited":["ddev.com","betterstack.com","orbstack.dev"],"factual_errors":"None observed"}]},
+"offsite_entity":{"matrix_status":"on-site verified; external profiles not found by search","sameAs_declared":["https://share.google/WllPHd9fKnFBdVmS0"],"fact_contradictions":["Descriptor split: 'Agence de communication' (FR meta, schema, llms.txt) vs 'Digital agency' (EN meta) vs 'agence digitale' (legal) vs software-engineering service content"]}}

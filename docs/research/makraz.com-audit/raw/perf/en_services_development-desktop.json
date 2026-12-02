@@ -1,0 +1,19 @@
+{
+  "source": "local-desktop",
+  "requested_url": "https://makraz.com/en/services/development",
+  "final_url": "https://makraz.com/en/services/development",
+  "lighthouse_version": "13.5.0",
+  "fetch_time": "2026-12-01T23:29:31.033Z",
+  "form_factor": "desktop",
+  "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fraction": {
+    "available": false
+  },
+  "error": null,
+  "categories": {
+    "performance": {
+      "title": "Performance",
+      "score": 1
+    }
+  }
+}

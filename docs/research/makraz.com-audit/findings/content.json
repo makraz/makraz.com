@@ -1,0 +1,15 @@
+{"scores":{"content_quality":71,"on_page_seo":84,"eeat":{"experience":62,"expertise":74,"authoritativeness":50,"trustworthiness":72},"ai_citation_readiness":62},
+"metadata_template":{"site_risk":"low","templated_ratio":0.0,"shared_cta_phrases":{},"flags":{"brand_suffix_in_description":4}},
+"content_quality_py":{"sampled":9,"filler":0,"ai_pattern":0,"overall_range":[69,80],"flags":["low-density","thin-content"]},
+"findings":[
+{"id":"F1","title":"FR descriptor 'agence de communication' contradicts EN/AR 'digital agency' and software content","severity":"high","effort":"small","surface":"src/i18n/fr.json seo.home_title, seo.home_desc, common.footer_about","verify":"same descriptor across fr/en/ar title, desc, footer, schema"},
+{"id":"F2","title":"Anonymous testimonials, no measured outcomes in case studies, unverifiable 'certified developers'","severity":"high","effort":"medium","surface":"home, case-studies, about","verify":"named consenting sources or removal; TO CONFIRM"},
+{"id":"F3","title":"Thin pillars and articles below coverage floors (MVP article 221-295 w, design/communication pillars)","severity":"medium","effort":"medium","surface":"services, blog","verify":"re-crawl word counts"},
+{"id":"F4","title":"FR slug choisir-agence serves MVP article","severity":"medium","effort":"small","surface":"content/blog/choisir-agence.fr.md","verify":"slug matches topic, 301 from old, hreflang reciprocal"},
+{"id":"F5","title":"Thin author bio and commercial pages lack first-hand evidence","severity":"medium","effort":"small","surface":"about, articles","verify":"verifiable bio facts, Person sameAs"},
+{"id":"F6","title":"Identical one-word H1s in FR and EN on pillar pages","severity":"low","effort":"small","surface":"service H1","verify":"descriptor in each H1"},
+{"id":"F7","title":"AR pages shorter; 8 AR descriptions under 75 chars","severity":"low","effort":"small","surface":"ar locale","verify":"native review"},
+{"id":"F8","title":"Freshness signals only on one article","severity":"low","effort":"small","surface":"templates","verify":"dateModified"},
+{"id":"F9","title":"Voice mix je/nous in articles","severity":"low","effort":"small","surface":"blog","verify":"editorial pass"}],
+"fact_contradictions":[{"fact":"agency descriptor","values":["Agence de communication (FR home, footer)","Digital agency (EN, AR)","Agence digitale (mycard, legal)"],"severity":"high"}],
+"notes":"Title-suffix finding from 2026-11-23 audit is already fixed. Address (Marrakech) consistent; keep. Unverified: ten years experience, certified developers, testimonials, RC number accuracy."}

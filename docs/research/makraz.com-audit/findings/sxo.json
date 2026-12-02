@@ -1,0 +1,6 @@
+{"sxo_gap_score":62,"serp_dominant_type":"directory/listicle","serp_confidence":"medium","primary_mismatch":{"page":"/fr","severity":"HIGH","issue":"title/meta say 'Agence de communication' vs dev/web intent"},
+"page_mismatch":{"/fr":"MEDIUM","/fr/services/sites-internet":"ALIGNED","/fr/services/applications-mobiles":"MEDIUM","/fr/services/referencement-naturel-seo":"MEDIUM","/en/services/development":"HIGH","/fr/portfolio":"MEDIUM","/fr/contact":"ALIGNED"},
+"serp_features":{"ai_overview":"not_observable","featured_snippet":"not_observable","paa":"hidden_fallback_used","local_pack":"likely_city_qualified","forums":"low"},
+"question_signals":{"source":"Question-mining fallback (live Google PAA box hidden in WebSearch)","questions":["Combien coute un MVP application mobile au Maroc","Budget SEO mensuel Maroc","Questions avant de signer une agence SEO","React Native vs Flutter delais","Why Morocco nearshore cost time zone GDPR"]},
+"personas":{"sme_owner_fr":68,"eu_founder_en":56,"agency_comparer":53,"ar_clinic":52,"seo_buyer_fr":61},
+"top_recs":["rewrite home title/meta","expand /en/services/development for nearshore","add price/timeline/FAQ + Service schema","add proof/reviews + directory listings","ContactPage/portfolio schema, fix alt"]}

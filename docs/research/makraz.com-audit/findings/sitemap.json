@@ -1,0 +1,2 @@
+{"category":"Sitemap","files":2,"total_urls":123,"crawled":123,"coverage_diff":0,"non_200":0,"redirected":0,"noindex_listed":0,"duplicates":0,"hreflang":{"complete":123,"reciprocal":true,"x_default":true},"deprecated_tags":false,
+"findings":[{"id":"F1","title":"lastmod identical on all URLs (2026-11-29T13:42:03Z = HEAD commit date), likely shallow clone in deploy build","severity":"low","effort":"low","surface":"astro.config.mjs lastmodFor / build CI","verify":"curl sitemap-0.xml | grep -o '<lastmod>[^<]*' | sort | uniq -c shows varied dates"}]}

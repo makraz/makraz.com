@@ -1,0 +1,6 @@
+{"score":74,"detected":{"home":["Organization","ProfessionalService","WebSite"],"about":["AboutPage","Person"],"articles":["BlogPosting","BreadcrumbList","FAQPage(9 pages, 3 posts x 3 locales)"],"services":["BreadcrumbList"],"case_studies":["BreadcrumbList"]},
+"errors":[],
+"warnings":["Person only defined on About; Org only on home","author Person redeclared on posts with different props","generic image on all posts","sameAs only a share.google link"],
+"info":["FAQPage on 9 pages: no rich result since 2026-05-07"],
+"unconfirmed_facts":["LinkedIn/GitHub sameAs URLs","postalCode","geo","opening hours","logo dimensions","per-post images"],
+"fixes":["fixes/01-person-on-home.jsonld","fixes/02-blog-index-collectionpage.jsonld","fixes/03-contact-contactpage.jsonld"]}

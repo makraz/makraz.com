@@ -1,0 +1,6 @@
+# Optional draft, decide training policy first. Content-Signal is a CC0/IETF-draft preference, not enforcement.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://makraz.com/sitemap-index.xml

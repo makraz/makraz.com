@@ -1,0 +1,3291 @@
+{
+  "meta": {
+    "start_url": "https://makraz.com/fr",
+    "canonical_host": "makraz.com",
+    "pages_crawled": 123,
+    "max_pages": 200,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 123,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 123
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [
+      {
+        "h1": "Cabinet Aya Alaoui El Hadari",
+        "urls": [
+          "https://makraz.com/en/portfolio/aya",
+          "https://makraz.com/fr/portfolio/aya"
+        ]
+      },
+      {
+        "h1": "Communication",
+        "urls": [
+          "https://makraz.com/en/services/communication",
+          "https://makraz.com/fr/services/communication"
+        ]
+      },
+      {
+        "h1": "Design",
+        "urls": [
+          "https://makraz.com/en/services/design",
+          "https://makraz.com/fr/services/design"
+        ]
+      },
+      {
+        "h1": "DevOps & Cloud",
+        "urls": [
+          "https://makraz.com/en/services/devops-cloud",
+          "https://makraz.com/fr/services/devops-cloud"
+        ]
+      },
+      {
+        "h1": "E-commerce",
+        "urls": [
+          "https://makraz.com/en/services/e-commerce",
+          "https://makraz.com/fr/services/e-commerce"
+        ]
+      },
+      {
+        "h1": "Farblieferant",
+        "urls": [
+          "https://makraz.com/ar/portfolio/farblieferant",
+          "https://makraz.com/en/portfolio/farblieferant",
+          "https://makraz.com/fr/portfolio/farblieferant"
+        ]
+      },
+      {
+        "h1": "Maintenance & optimisation",
+        "urls": [
+          "https://makraz.com/en/services/maintenance-optimisation",
+          "https://makraz.com/fr/services/maintenance-optimisation"
+        ]
+      },
+      {
+        "h1": "PHP Morocco",
+        "urls": [
+          "https://makraz.com/ar/portfolio/phpmorocco",
+          "https://makraz.com/en/portfolio/phpmorocco",
+          "https://makraz.com/fr/portfolio/phpmorocco"
+        ]
+      },
+      {
+        "h1": "Palmarena Soccer Club",
+        "urls": [
+          "https://makraz.com/ar/portfolio/palmarena",
+          "https://makraz.com/en/portfolio/palmarena",
+          "https://makraz.com/fr/portfolio/palmarena"
+        ]
+      },
+      {
+        "h1": "UX / UI design",
+        "urls": [
+          "https://makraz.com/en/services/ux-ui-design",
+          "https://makraz.com/fr/services/ux-ui-design"
+        ]
+      }
+    ],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://makraz.com/ar/about",
+      "https://makraz.com/ar/blog",
+      "https://makraz.com/ar/blog/mvp-without-technical-debt",
+      "https://makraz.com/ar/contact",
+      "https://makraz.com/ar/legal-notice",
+      "https://makraz.com/ar/portfolio",
+      "https://makraz.com/en/blog",
+      "https://makraz.com/en/blog/mvp-without-technical-debt",
+      "https://makraz.com/en/contact",
+      "https://makraz.com/en/legal-notice",
+      "https://makraz.com/en/portfolio",
+      "https://makraz.com/fr/blog",
+      "https://makraz.com/fr/blog/choisir-agence",
+      "https://makraz.com/fr/contact",
+      "https://makraz.com/fr/portfolio"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://makraz.com/ar",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/about",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/blog",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/contact",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/legal-notice",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/portfolio",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/ar/services",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/en",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/en/about",
+        "inlinks": 41
+      },
+      {
+        "url": "https://makraz.com/en/blog",
+        "inlinks": 41
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://makraz.com/ar/services/communication",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/ar/services/design",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/ar/services/technical-leadership",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/en/services/communication",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/en/services/design",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/en/services/technical-leadership",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/fr/services/communication",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/fr/services/design",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/fr/services/direction-technique",
+        "inlinks": 2
+      },
+      {
+        "url": "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "inlinks": 3
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://makraz.com/ar",
+      "final_url": "https://makraz.com/ar",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "MAKRAZ \u2014 \u0648\u0643\u0627\u0644\u0629 \u0631\u0642\u0645\u064a\u0629 \u0641\u064a \u0627\u0644\u0645\u063a\u0631\u0628",
+      "title_len": 30,
+      "meta_description": "\u0648\u0643\u0627\u0644\u0629 \u0631\u0642\u0645\u064a\u0629 \u0641\u064a \u0627\u0644\u0645\u063a\u0631\u0628. \u0646\u0633\u0627\u0639\u062f \u0627\u0644\u0634\u0631\u0643\u0627\u062a \u0627\u0644\u0646\u0627\u0634\u0626\u0629 \u0648\u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0648\u0627\u0644\u0645\u062a\u0648\u0633\u0637\u0629 \u0648\u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0639\u0644\u0649 \u0628\u0646\u0627\u0621 \u0623\u0639\u0645\u0627\u0644\u0647\u0627 \u0627\u0644\u0631\u0642\u0645\u064a\u0629 \u0648\u062a\u062d\u062f\u064a\u062b\u0647\u0627 \u0648\u062a\u0646\u0645\u064a\u062a\u0647\u0627\u060c \u0628\u0641\u0631\u064a\u0642 \u0648\u0627\u062d\u062f \u0645\u0633\u0624\u0648\u0644.",
+      "desc_len": 134,
+      "h1": [
+        "\u0646\u0628\u0646\u064a. \u0646\u062d\u062f\u0651\u062b. \u0646\u0646\u0645\u0651\u064a."
+      ],
+      "h1_count": 1,
+      "word_count": 450,
+      "canonical": "https://makraz.com/ar",
+      "inlinks": 41,
+      "outlinks": 10,
+      "images_total": 7,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/about",
+      "final_url": "https://makraz.com/ar/about",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0645\u0646 \u0646\u062d\u0646: \u0639\u0634\u0631 \u0633\u0646\u0648\u0627\u062a \u0645\u0646 \u0627\u0644\u0647\u0646\u062f\u0633\u0629\u060c \u0645\u0646 \u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 48,
+      "meta_description": "\u0639\u0634\u0631 \u0633\u0646\u0648\u0627\u062a \u0645\u0646 \u0647\u0646\u062f\u0633\u0629 \u0627\u0644\u0628\u0631\u0645\u062c\u064a\u0627\u062a \u0628\u064a\u0646 \u0623\u0648\u0631\u0648\u0628\u0627 \u0648\u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637\u060c \u0648\u0627\u0644\u0622\u0646 \u0645\u0646 \u0627\u0644\u0645\u063a\u0631\u0628: \u062a\u0639\u0631\u0651\u0641\u0648\u0627 \u0639\u0644\u0649 MAKRAZ \u0648\u0645\u0646\u0647\u062c\u0647\u0627 \u0641\u064a \u0627\u0644\u0639\u0645\u0644 \u0645\u0639 \u0627\u0644\u0639\u0645\u0644\u0627\u0621.",
+      "desc_len": 119,
+      "h1": [
+        "\u0647\u0646\u062f\u0633\u0629 \u0623\u0648\u0631\u0648\u0628\u064a\u0629\u060c \u0645\u0642\u0631\u0651\u0647\u0627 \u0627\u0644\u0645\u063a\u0631\u0628."
+      ],
+      "h1_count": 1,
+      "word_count": 275,
+      "canonical": "https://makraz.com/ar/about",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "AboutPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog",
+      "final_url": "https://makraz.com/ar/blog",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0645\u062f\u0648\u0646\u0629: \u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0648\u064a\u0628 \u0648\u0627\u0644\u0633\u064a\u0648 \u0648\u0627\u0644\u0645\u0646\u062a\u062c\u0627\u062a \u0627\u0644\u0631\u0642\u0645\u064a\u0629 \u0628\u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 62,
+      "meta_description": "\u062e\u0644\u0627\u0635\u0627\u062a \u062a\u062c\u0627\u0631\u0628 \u0648\u0646\u0635\u0627\u0626\u062d \u0639\u0645\u0644\u064a\u0629: \u0627\u0644\u062a\u0637\u0648\u064a\u0631 \u0648\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0648\u0627\u0644\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629 \u0627\u0644\u0631\u0642\u0645\u064a\u0629 \u2014 \u0644\u0644\u0645\u063a\u0631\u0628 \u0648\u0623\u0648\u0631\u0648\u0628\u0627.",
+      "desc_len": 94,
+      "h1": [
+        "\u0645\u0627 \u0646\u062a\u0639\u0644\u0645\u0647 \u0648\u0646\u062d\u0646 \u0646\u0628\u0646\u064a."
+      ],
+      "h1_count": 1,
+      "word_count": 250,
+      "canonical": "https://makraz.com/ar/blog",
+      "inlinks": 41,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/claude-code-skills",
+      "final_url": "https://makraz.com/ar/blog/claude-code-skills",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0645\u0647\u0627\u0631\u0627\u062a Claude Code: \u0643\u064a\u0641 \u0623\u0633\u062a\u0639\u0645\u0644 Ponytail \u0648\u0645\u0647\u0627\u0631\u0627\u062a Matt Pocock \u2014 MAKRAZ",
+      "title_len": 68,
+      "meta_description": "\u0643\u064a\u0641 \u0623\u0633\u062a\u0639\u0645\u0644 \u0645\u0647\u0627\u0631\u0627\u062a Claude Code \u064a\u0648\u0645\u064a\u0627\u064b: \u0627\u0644\u062a\u062e\u0637\u064a\u0637 \u0628\u0645\u0647\u0627\u0631\u0627\u062a Matt Pocock\u060c \u0648\u0627\u0644\u0628\u0646\u0627\u0621 \u0628\u0640 Ponytail\u060c \u0648\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u0647\u0645\u0627 \u0645\u0639\u0627\u064b\u060c \u0645\u0639 \u0627\u0644\u0623\u0648\u0627\u0645\u0631 \u0648\u062e\u0637\u0648\u0627\u062a \u0627\u0644\u062a\u062b\u0628\u064a\u062a.",
+      "desc_len": 135,
+      "h1": [
+        "\u0645\u0647\u0627\u0631\u0627\u062a Claude Code: \u0643\u064a\u0641 \u0623\u0633\u062a\u0639\u0645\u0644 Ponytail \u0648\u0645\u0647\u0627\u0631\u0627\u062a Matt Pocock"
+      ],
+      "h1_count": 1,
+      "word_count": 1150,
+      "canonical": "https://makraz.com/ar/blog/claude-code-skills",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/ddev-claude",
+      "final_url": "https://makraz.com/ar/blog/ddev-claude",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "ddev-claude: \u062a\u0634\u063a\u064a\u0644 Claude Code \u0641\u064a \u0648\u0636\u0639 YOLO \u062f\u0627\u062e\u0644 DDEV \u2014 MAKRAZ",
+      "title_len": 61,
+      "meta_description": "\u0625\u0636\u0627\u0641\u0629 DDEV \u062a\u0634\u063a\u0651\u0644 Claude Code \u062f\u0648\u0646 \u0637\u0644\u0628\u0627\u062a \u0625\u0630\u0646 \u062f\u0627\u062e\u0644 \u062d\u0627\u0648\u064a\u0629 \u0645\u062d\u0645\u064a\u0629 \u0628\u062c\u062f\u0627\u0631 \u062d\u0645\u0627\u064a\u0629: \u0644\u0645\u0627\u0630\u0627 \u0628\u0646\u064a\u0646\u0627\u0647\u0627\u060c \u0648\u0645\u0627 \u0627\u0644\u0630\u064a \u062a\u062d\u0645\u064a\u0647\u060c \u0648\u062a\u0627\u0631\u064a\u062e \u0625\u0635\u062f\u0627\u0631\u0627\u062a\u0647\u0627.",
+      "desc_len": 121,
+      "h1": [
+        "ddev-claude: \u062a\u0634\u063a\u064a\u0644 Claude Code \u0641\u064a \u0648\u0636\u0639 YOLO \u062f\u0627\u062e\u0644 DDEV"
+      ],
+      "h1_count": 1,
+      "word_count": 1449,
+      "canonical": "https://makraz.com/ar/blog/ddev-claude",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/kiri-vs-orbstack",
+      "final_url": "https://makraz.com/ar/blog/kiri-vs-orbstack",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "Kiri \u0645\u0642\u0627\u0628\u0644 OrbStack: \u0645\u0642\u0627\u0631\u0646\u0629 \u0623\u062f\u0627\u0621 Docker \u0639\u0644\u0649 macOS \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "Kiri \u0645\u0642\u0627\u0628\u0644 OrbStack \u0639\u0644\u0649 M4 Pro \u0645\u0639 \u0628\u064a\u0626\u0629 PHP \u0641\u064a DDEV: \u0627\u0633\u062a\u0647\u0644\u0643 Kiri \u062d\u0648\u0627\u0644\u064a \u0633\u062f\u0633 \u0630\u0627\u0643\u0631\u0629 OrbStack \u062f\u0648\u0646 \u0623\u064a \u062d\u0627\u0648\u064a\u0629\u060c \u0648OrbStack \u062b\u0644\u062b \u0627\u0633\u062a\u0647\u0644\u0627\u0643 Kiri \u0644\u0644\u0645\u0639\u0627\u0644\u062c \u0648\u0627\u0644\u0645\u0634\u0631\u0648\u0639 \u0641\u064a \u062e\u0645\u0648\u0644.",
+      "desc_len": 155,
+      "h1": [
+        "Kiri \u0645\u0642\u0627\u0628\u0644 OrbStack: \u0645\u0642\u0627\u0631\u0646\u0629 \u0623\u062f\u0627\u0621 Docker \u0639\u0644\u0649 macOS"
+      ],
+      "h1_count": 1,
+      "word_count": 1614,
+      "canonical": "https://makraz.com/ar/blog/kiri-vs-orbstack",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/multilingual-seo-morocco",
+      "final_url": "https://makraz.com/ar/blog/multilingual-seo-morocco",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0628\u0627\u0644\u0645\u063a\u0631\u0628: \u0623\u0646 \u062a\u064f\u0648\u062c\u064e\u062f \u0628\u062b\u0644\u0627\u062b \u0644\u063a\u0627\u062a \u2014 MAKRAZ",
+      "title_len": 57,
+      "meta_description": "\u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629 \u0648\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629: \u0643\u064a\u0641 \u062a\u0628\u0646\u064a \u0645\u0648\u0642\u0639\u064b\u0627 \u064a\u0633\u062a\u0642\u0628\u0644 \u0627\u0644\u0628\u062d\u062b \u0627\u0644\u0645\u063a\u0631\u0628\u064a \u062f\u0648\u0646 \u0623\u0646 \u062a\u064f\u0641\u0631\u0651\u0642 \u0642\u0648\u0651\u062a\u0643 \u0628\u064a\u0646 \u0627\u0644\u062a\u0631\u062c\u0645\u0627\u062a.",
+      "desc_len": 101,
+      "h1": [
+        "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0628\u0627\u0644\u0645\u063a\u0631\u0628: \u0623\u0646 \u062a\u064f\u0648\u062c\u064e\u062f \u0628\u062b\u0644\u0627\u062b \u0644\u063a\u0627\u062a"
+      ],
+      "h1_count": 1,
+      "word_count": 396,
+      "canonical": "https://makraz.com/ar/blog/multilingual-seo-morocco",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/mvp-without-technical-debt",
+      "final_url": "https://makraz.com/ar/blog/mvp-without-technical-debt",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "MVP: \u0623\u0637\u0644\u0642 \u0628\u0633\u0631\u0639\u0629 \u062f\u0648\u0646 \u062a\u0631\u0627\u0643\u0645 \u0627\u0644\u062f\u064a\u0648\u0646 \u0627\u0644\u062a\u0642\u0646\u064a\u0629 \u2014 MAKRAZ",
+      "title_len": 49,
+      "meta_description": "\u0644\u0645\u0627\u0630\u0627 \u062a\u064f\u0639\u0627\u062f \u0643\u062a\u0627\u0628\u0629 \u0645\u0639\u0638\u0645 \u0627\u0644\u0645\u0646\u062a\u062c\u0627\u062a \u0627\u0644\u0623\u0648\u0644\u064a\u0629 \u0641\u064a \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u062b\u0627\u0646\u064a\u0629 \u2014 \u0648\u0643\u064a\u0641 \u062a\u062a\u062c\u0646\u0628 \u0630\u0644\u0643 \u0645\u0646 \u0623\u0648\u0644 \u0633\u0628\u0631\u064a\u0646\u062a.",
+      "desc_len": 88,
+      "h1": [
+        "MVP: \u0623\u0637\u0644\u0642 \u0628\u0633\u0631\u0639\u0629 \u062f\u0648\u0646 \u062a\u0631\u0627\u0643\u0645 \u0627\u0644\u062f\u064a\u0648\u0646 \u0627\u0644\u062a\u0642\u0646\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 221,
+      "canonical": "https://makraz.com/ar/blog/mvp-without-technical-debt",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/blog/website-or-platform",
+      "final_url": "https://makraz.com/ar/blog/website-or-platform",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0645\u0648\u0642\u0639 \u062a\u0639\u0631\u064a\u0641\u064a \u0623\u0645 \u0645\u0646\u0635\u0629 \u0645\u062e\u0635\u0651\u0635\u0629: \u0643\u064a\u0641 \u062a\u062e\u062a\u0627\u0631 \u2014 MAKRAZ",
+      "title_len": 46,
+      "meta_description": "\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062a\u064a \u062a\u0633\u062a\u062d\u0642\u0651 \u0623\u0646 \u062a\u064f\u0637\u0631\u062d \u0642\u0628\u0644 \u0627\u0644\u0627\u0633\u062a\u062b\u0645\u0627\u0631 \u2014 \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u062a\u064a \u062a\u062f\u0644\u0651 \u0639\u0644\u0649 \u0623\u0646 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u064a \u0644\u0646 \u064a\u0643\u0641\u064a \u0637\u0648\u064a\u0644\u064b\u0627.",
+      "desc_len": 103,
+      "h1": [
+        "\u0645\u0648\u0642\u0639 \u062a\u0639\u0631\u064a\u0641\u064a \u0623\u0645 \u0645\u0646\u0635\u0629 \u0645\u062e\u0635\u0651\u0635\u0629: \u0643\u064a\u0641 \u062a\u062e\u062a\u0627\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 359,
+      "canonical": "https://makraz.com/ar/blog/website-or-platform",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/contact",
+      "final_url": "https://makraz.com/ar/contact",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u062a\u0635\u0644 \u0628\u0646\u0627: \u0645\u0643\u0627\u0644\u0645\u0629 \u062a\u0639\u0631\u064a\u0641\u064a\u0629 \u0645\u062c\u0627\u0646\u064a\u0629 \u0628\u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 48,
+      "meta_description": "\u0644\u0646\u062a\u062d\u062f\u062b \u0639\u0646 \u0645\u0634\u0631\u0648\u0639\u0643. \u0645\u0643\u0627\u0644\u0645\u0629 \u062a\u0639\u0631\u064a\u0641\u064a\u0629 \u0645\u062c\u0627\u0646\u064a\u0629\u060c \u0648\u0627\u0644\u0631\u062f \u062e\u0644\u0627\u0644 \u0662\u0664 \u0633\u0627\u0639\u0629 \u2014 \u0628\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0623\u0648 \u0648\u0627\u062a\u0633\u0627\u0628 \u0623\u0648 \u0627\u0644\u0647\u0627\u062a\u0641.",
+      "desc_len": 101,
+      "h1": [
+        "\u0644\u0646\u062a\u062d\u062f\u062b \u0639\u0646 \u0645\u0634\u0631\u0648\u0639\u0643\u0645."
+      ],
+      "h1_count": 1,
+      "word_count": 217,
+      "canonical": "https://makraz.com/ar/contact",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/legal-notice",
+      "final_url": "https://makraz.com/ar/legal-notice",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062a \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629 \u0648\u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629 \u2014 MAKRAZ",
+      "title_len": 44,
+      "meta_description": "\u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062a \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a\u0629 \u0648\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0646\u0627\u0634\u0631 \u0648\u0627\u0644\u0627\u0633\u062a\u0636\u0627\u0641\u0629 \u0648\u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629 \u0644\u0634\u0631\u0643\u0629 MAKRAZ SARLAU\u060c \u0648\u0643\u0627\u0644\u0629 \u0631\u0642\u0645\u064a\u0629 \u0645\u0642\u0631\u0651\u0647\u0627 \u0627\u0644\u0645\u063a\u0631\u0628.",
+      "desc_len": 109,
+      "h1": [
+        "\u0625\u0634\u0639\u0627\u0631 \u0642\u0627\u0646\u0648\u0646\u064a \u0648\u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 256,
+      "canonical": "https://makraz.com/ar/legal-notice",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/portfolio",
+      "final_url": "https://makraz.com/ar/portfolio",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0623\u0639\u0645\u0627\u0644\u0646\u0627: \u0627\u0644\u062a\u062c\u0627\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0648\u0627\u0644\u0645\u0646\u0635\u0627\u062a \u0648\u0627\u0644\u0645\u062c\u062a\u0645\u0639\u0627\u062a \u2014 MAKRAZ",
+      "title_len": 57,
+      "meta_description": "\u0645\u0634\u0627\u0631\u064a\u0639 \u0642\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0641\u0639\u0644\u064a: \u0627\u0644\u062a\u062c\u0627\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0648\u0627\u0644\u0645\u0646\u0635\u0627\u062a \u0627\u0644\u0645\u062c\u062a\u0645\u0639\u064a\u0629 \u0648\u0627\u0644\u0635\u062d\u0629 \u0648\u0627\u0644\u0631\u064a\u0627\u0636\u0629.",
+      "desc_len": 84,
+      "h1": [
+        "\u0642\u064a\u062f \u0627\u0644\u062a\u0634\u063a\u064a\u0644\u060c \u064a\u064f\u0633\u062a\u062e\u062f\u0645 \u0643\u0644 \u064a\u0648\u0645."
+      ],
+      "h1_count": 1,
+      "word_count": 230,
+      "canonical": "https://makraz.com/ar/portfolio",
+      "inlinks": 41,
+      "outlinks": 11,
+      "images_total": 8,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/portfolio/aya",
+      "final_url": "https://makraz.com/ar/portfolio/aya",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629: \u0639\u064a\u0627\u062f\u0629 \u0622\u064a\u0629 \u0627\u0644\u0639\u0644\u0648\u064a \u0627\u0644\u062d\u0636\u0631\u064a \u2014 MAKRAZ",
+      "title_len": 44,
+      "meta_description": "\u0643\u064a\u0641 \u0635\u0645\u0651\u0645\u0646\u0627 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u062b\u0646\u0627\u0626\u064a \u0627\u0644\u0644\u063a\u0629 \u0628\u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629 \u0648\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0639\u064a\u0627\u062f\u0629 \u0639\u0644\u0627\u062c \u0646\u0641\u0633\u064a \u062d\u0631\u0643\u064a \u0628\u0627\u0644\u0645\u063a\u0631\u0628.",
+      "desc_len": 81,
+      "h1": [
+        "\u0639\u064a\u0627\u062f\u0629 \u0622\u064a\u0629 \u0627\u0644\u0639\u0644\u0648\u064a \u0627\u0644\u062d\u0636\u0631\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 528,
+      "canonical": "https://makraz.com/ar/portfolio/aya",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/portfolio/farblieferant",
+      "final_url": "https://makraz.com/ar/portfolio/farblieferant",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629: Farblieferant \u2014 MAKRAZ",
+      "title_len": 34,
+      "meta_description": "\u0643\u064a\u0641 \u0628\u0646\u064a\u0646\u0627 \u0645\u0646\u0635\u0629 \u0627\u0644\u062a\u062c\u0627\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0644\u0634\u0631\u0643\u0629 Farblieferant \u0641\u064a \u0627\u0644\u0633\u0648\u0642 \u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a\u0629.",
+      "desc_len": 74,
+      "h1": [
+        "Farblieferant"
+      ],
+      "h1_count": 1,
+      "word_count": 413,
+      "canonical": "https://makraz.com/ar/portfolio/farblieferant",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/portfolio/palmarena",
+      "final_url": "https://makraz.com/ar/portfolio/palmarena",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629: Palmarena Soccer Club \u2014 MAKRAZ",
+      "title_len": 42,
+      "meta_description": "\u0643\u064a\u0641 \u0628\u0646\u064a\u0646\u0627 \u0645\u0648\u0642\u0639 \u0646\u0627\u062f\u064d \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645 \u0644\u0644\u0634\u0628\u0627\u0628 \u0628\u0627\u0644\u0645\u063a\u0631\u0628: \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0623\u0648\u0644\u064b\u0627\u060c \u0648\u0635\u0641\u062d\u0627\u062a \u0633\u0631\u064a\u0639\u0629 \u0639\u0644\u0649 \u0627\u0644\u0647\u0627\u062a\u0641\u060c \u0648\u062d\u062c\u0632 \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628.",
+      "desc_len": 108,
+      "h1": [
+        "Palmarena Soccer Club"
+      ],
+      "h1_count": 1,
+      "word_count": 384,
+      "canonical": "https://makraz.com/ar/portfolio/palmarena",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/portfolio/phpmorocco",
+      "final_url": "https://makraz.com/ar/portfolio/phpmorocco",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629: PHP Morocco \u2014 MAKRAZ",
+      "title_len": 32,
+      "meta_description": "\u0643\u064a\u0641 \u0635\u0645\u0651\u0645\u0646\u0627 \u0648\u0628\u0646\u064a\u0646\u0627 \u0627\u0644\u0645\u0646\u0635\u0629 \u0627\u0644\u062b\u0644\u0627\u062b\u064a\u0629 \u0627\u0644\u0644\u063a\u0629 \u0644\u0645\u062c\u062a\u0645\u0639 PHP \u0627\u0644\u0645\u063a\u0631\u0628\u064a: \u0627\u0644\u0623\u062d\u062f\u0627\u062b \u0648\u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a \u0648\u0641\u0631\u0635 \u0627\u0644\u0639\u0645\u0644 \u0648\u0627\u0644\u0631\u0639\u0627\u064a\u0629.",
+      "desc_len": 98,
+      "h1": [
+        "PHP Morocco"
+      ],
+      "h1_count": 1,
+      "word_count": 537,
+      "canonical": "https://makraz.com/ar/portfolio/phpmorocco",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services",
+      "final_url": "https://makraz.com/ar/services",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639 \u0648\u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0648\u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0648\u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "\u0627\u0644\u062a\u0637\u0648\u064a\u0631 \u0648\u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0648\u0627\u0644\u062a\u0648\u0627\u0635\u0644: \u0643\u0644 \u0645\u0627 \u062a\u062d\u062a\u0627\u062c\u0647 \u0644\u0644\u062d\u0636\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a\u060c \u062a\u062d\u062a \u0633\u0642\u0641 \u0648\u0627\u062d\u062f.",
+      "desc_len": 74,
+      "h1": [
+        "\u0643\u0644 \u0645\u0627 \u062a\u062d\u062a\u0627\u062c\u0647 \u0644\u062a\u062a\u0648\u0627\u062c\u062f \u0631\u0642\u0645\u064a\u0627\u064b. \u062a\u062d\u062a \u0633\u0642\u0641 \u0648\u0627\u062d\u062f."
+      ],
+      "h1_count": 1,
+      "word_count": 540,
+      "canonical": "https://makraz.com/ar/services",
+      "inlinks": 41,
+      "outlinks": 31,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/advisory-coaching",
+      "final_url": "https://makraz.com/ar/services/advisory-coaching",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0631\u0642\u0645\u064a\u0629 \u0648\u0645\u0648\u0627\u0643\u0628\u0629 \u0627\u0644\u0641\u0631\u0642 \u2014 MAKRAZ",
+      "title_len": 36,
+      "meta_description": "\u0646\u0638\u0631\u0629 \u062e\u0627\u0631\u062c\u064a\u0629 \u0630\u0627\u062a \u062e\u0628\u0631\u0629: \u0644\u062d\u0633\u0645 \u0642\u0631\u0627\u0631\u060c \u0623\u0648 \u0627\u0644\u062a\u062d\u0642\u0651\u0642 \u0645\u0646 \u0627\u062a\u062c\u0627\u0647\u060c \u0623\u0648 \u062a\u062f\u0631\u064a\u0628 \u0641\u0631\u0642\u0643\u0645.",
+      "desc_len": 69,
+      "h1": [
+        "\u0627\u0644\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0648\u0627\u0644\u0645\u0648\u0627\u0643\u0628\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 518,
+      "canonical": "https://makraz.com/ar/services/advisory-coaching",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/api-integrations",
+      "final_url": "https://makraz.com/ar/services/api-integrations",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u0648\u0627\u062c\u0647\u0627\u062a \u0628\u0631\u0645\u062c\u064a\u0629 \u0648\u062a\u0643\u0627\u0645\u0644\u0627\u062a \u0627\u0644\u0623\u0639\u0645\u0627\u0644 \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "\u0623\u0646 \u062a\u062a\u062d\u062f\u0651\u062b \u0623\u062f\u0648\u0627\u062a\u0643\u0645 \u0628\u0639\u0636\u0647\u0627 \u0625\u0644\u0649 \u0628\u0639\u0636: \u0627\u0644\u062f\u0641\u0639\u060c \u0648\u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u0639\u0645\u0644\u0627\u0621\u060c \u0648\u062a\u062e\u0637\u064a\u0637 \u0627\u0644\u0645\u0648\u0627\u0631\u062f\u060c \u0648\u0627\u0644\u0644\u0648\u062c\u0633\u062a\u064a\u0643 \u2014 \u0648\u0648\u0627\u062c\u0647\u0627\u062a \u064a\u0633\u062a\u0647\u0644\u0643\u0647\u0627 \u0622\u062e\u0631\u0648\u0646.",
+      "desc_len": 108,
+      "h1": [
+        "\u0627\u0644\u0648\u0627\u062c\u0647\u0627\u062a \u0627\u0644\u0628\u0631\u0645\u062c\u064a\u0629 \u0648\u0627\u0644\u062a\u0643\u0627\u0645\u0644\u0627\u062a"
+      ],
+      "h1_count": 1,
+      "word_count": 564,
+      "canonical": "https://makraz.com/ar/services/api-integrations",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/branding-identity",
+      "final_url": "https://makraz.com/ar/services/branding-identity",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0647\u0648\u064a\u0629 \u0627\u0644\u0628\u0635\u0631\u064a\u0629 \u0648\u062f\u0644\u064a\u0644 \u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0647\u0627 \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "\u0634\u0639\u0627\u0631\u0627\u062a\u060c \u0648\u0623\u062f\u0644\u0651\u0629\u060c \u0648\u0623\u0639\u0645\u0627\u0644 \u0647\u0648\u064a\u0629: \u0627\u0644\u0623\u0633\u0627\u0633 \u0627\u0644\u0628\u0635\u0631\u064a \u0627\u0644\u0630\u064a \u064a\u0642\u0648\u0645 \u0639\u0644\u064a\u0647 \u0643\u0644 \u0645\u0627 \u062a\u0628\u0642\u0651\u0649 \u0645\u0646 \u062a\u0648\u0627\u0635\u0644\u0643\u0645.",
+      "desc_len": 81,
+      "h1": [
+        "\u0627\u0644\u0647\u0648\u064a\u0629 \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u062a\u062c\u0627\u0631\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 451,
+      "canonical": "https://makraz.com/ar/services/branding-identity",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/communication",
+      "final_url": "https://makraz.com/ar/services/communication",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0648\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0648\u0627\u0644\u0634\u0628\u0643\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629 \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "\u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u062c\u064a\u0651\u062f \u0644\u0627 \u064a\u0643\u0641\u064a. \u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0648\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0648\u0627\u0644\u0645\u062d\u062a\u0648\u0649\u060c \u0644\u064a\u062c\u062f\u0643\u0645 \u0627\u0644\u0623\u0634\u062e\u0627\u0635 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0648\u0646.",
+      "desc_len": 88,
+      "h1": [
+        "\u0627\u0644\u062a\u0648\u0627\u0635\u0644"
+      ],
+      "h1_count": 1,
+      "word_count": 404,
+      "canonical": "https://makraz.com/ar/services/communication",
+      "inlinks": 2,
+      "outlinks": 14,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/content-copywriting",
+      "final_url": "https://makraz.com/ar/services/content-copywriting",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0643\u062a\u0627\u0628\u0629 \u0646\u0635\u0648\u0635 \u0627\u0644\u0648\u064a\u0628 \u0648\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u062b\u0644\u0627\u062b \u0644\u063a\u0627\u062a \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "\u0646\u0635\u0648\u0635 \u0648\u0645\u0642\u0627\u0644\u0627\u062a \u0648\u0646\u0634\u0631\u0627\u062a \u0628\u0631\u064a\u062f\u064a\u0629 \u2014 \u0628\u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629 \u0648\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u060c \u0645\u0643\u062a\u0648\u0628\u0629 \u0644\u062a\u064f\u0642\u0631\u0623 \u0628\u0642\u062f\u0631 \u0645\u0627 \u062a\u064f\u0648\u062c\u064e\u062f.",
+      "desc_len": 90,
+      "h1": [
+        "\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0648\u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0646\u0635\u0648\u0635"
+      ],
+      "h1_count": 1,
+      "word_count": 556,
+      "canonical": "https://makraz.com/ar/services/content-copywriting",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/dedicated-product-team",
+      "final_url": "https://makraz.com/ar/services/dedicated-product-team",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0641\u0631\u064a\u0642 \u0645\u0646\u062a\u062c \u0645\u062e\u0635\u0651\u0635 \u2014 \u062a\u0637\u0648\u064a\u0631 \u0648\u062a\u0635\u0645\u064a\u0645 \u0648\u0636\u0645\u0627\u0646 \u062c\u0648\u062f\u0629 \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "\u0641\u0631\u064a\u0642 \u0643\u0627\u0645\u0644 \u064a\u062a\u0648\u0644\u0651\u0649 \u0645\u0646\u062a\u062c\u0643\u0645 \u0645\u0646 \u0627\u0644\u0628\u062f\u0627\u064a\u0629 \u0625\u0644\u0649 \u0627\u0644\u0646\u0647\u0627\u064a\u0629\u060c \u0645\u0639 \u0645\u0633\u0624\u0648\u0644 \u0648\u0627\u062d\u062f \u0639\u0646 \u0627\u0644\u0646\u062a\u064a\u062c\u0629.",
+      "desc_len": 73,
+      "h1": [
+        "\u0641\u0631\u064a\u0642 \u0645\u0646\u062a\u062c \u0645\u062e\u0635\u0651\u0635"
+      ],
+      "h1_count": 1,
+      "word_count": 491,
+      "canonical": "https://makraz.com/ar/services/dedicated-product-team",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/design",
+      "final_url": "https://makraz.com/ar/services/design",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0635\u0645\u064a\u0645 UX/UI \u0648\u0647\u0648\u064a\u0629 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u2014 MAKRAZ",
+      "title_len": 34,
+      "meta_description": "\u0648\u0627\u062c\u0647\u0627\u062a \u064a\u0641\u0647\u0645\u0647\u0627 \u0645\u0633\u062a\u062e\u062f\u0645\u0648\u0643\u0645 \u062f\u0648\u0646 \u0634\u0631\u062d\u060c \u0648\u0647\u0648\u064a\u0629 \u0628\u0635\u0631\u064a\u0629 \u062a\u0635\u0645\u062f \u0645\u0639 \u0627\u0644\u0648\u0642\u062a.",
+      "desc_len": 59,
+      "h1": [
+        "\u0627\u0644\u062a\u0635\u0645\u064a\u0645"
+      ],
+      "h1_count": 1,
+      "word_count": 332,
+      "canonical": "https://makraz.com/ar/services/design",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/development",
+      "final_url": "https://makraz.com/ar/services/development",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639 \u0648\u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u062d\u0633\u0628 \u0627\u0644\u0637\u0644\u0628 \u0628\u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0648\u064a\u0628 \u0648\u0647\u0627\u062a\u0641\u060c \u0648\u0645\u0646\u0635\u0627\u062a \u0623\u0639\u0645\u0627\u0644 \u0648\u0645\u062a\u0627\u062c\u0631 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u2014 \u0645\u0628\u0646\u064a\u0629 \u0644\u062a\u0628\u0642\u0649 \u0642\u0627\u0626\u0645\u0629 \u0628\u0639\u062f \u062e\u0645\u0633 \u0633\u0646\u0648\u0627\u062a.",
+      "desc_len": 83,
+      "h1": [
+        "\u0627\u0644\u062a\u0637\u0648\u064a\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 454,
+      "canonical": "https://makraz.com/ar/services/development",
+      "inlinks": 3,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/devops-cloud",
+      "final_url": "https://makraz.com/ar/services/devops-cloud",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "DevOps \u0648\u0627\u0644\u0633\u062d\u0627\u0628\u0629 \u0648\u0627\u0644\u062a\u0633\u0644\u064a\u0645 \u0627\u0644\u0645\u0633\u062a\u0645\u0631 \u2014 MAKRAZ",
+      "title_len": 41,
+      "meta_description": "\u0646\u0634\u0631 \u064a\u0633\u062a\u0637\u064a\u0639 \u0623\u064a \u0641\u0631\u062f \u0641\u064a \u0627\u0644\u0641\u0631\u064a\u0642 \u062a\u0634\u063a\u064a\u0644\u0647\u060c \u0648\u0628\u0646\u064a\u0629 \u062a\u062d\u062a\u064a\u0629 \u062a\u064f\u0639\u0631\u064e\u0641 \u0643\u0644\u0641\u062a\u0647\u0627 \u0648\u062d\u0627\u0644\u062a\u0647\u0627 \u0641\u0639\u0644\u064b\u0627.",
+      "desc_len": 76,
+      "h1": [
+        "DevOps \u0648\u0627\u0644\u062d\u0648\u0633\u0628\u0629 \u0627\u0644\u0633\u062d\u0627\u0628\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 665,
+      "canonical": "https://makraz.com/ar/services/devops-cloud",
+      "inlinks": 12,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/digital-strategy",
+      "final_url": "https://makraz.com/ar/services/digital-strategy",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629 \u0627\u0644\u0631\u0642\u0645\u064a\u0629 \u0648\u062a\u0645\u0648\u0636\u0639 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u2014 MAKRAZ",
+      "title_len": 44,
+      "meta_description": "\u0627\u0644\u062a\u0645\u0648\u0636\u0639\u060c \u0648\u0635\u0648\u062a \u0627\u0644\u0639\u0644\u0627\u0645\u0629\u060c \u0648\u062e\u0637\u0629 \u0627\u0644\u062a\u0648\u0627\u0635\u0644: \u0623\u0646 \u062a\u064f\u0642\u0631\u0651\u0631\u0648\u0627 \u0642\u0628\u0644 \u0623\u0646 \u062a\u064f\u0646\u062a\u062c\u0648\u0627\u060c \u0623\u0648 \u0623\u0644\u0651\u0627 \u062a\u064f\u0646\u062a\u062c\u0648\u0627 \u0634\u064a\u0626\u064b\u0627.",
+      "desc_len": 87,
+      "h1": [
+        "\u0627\u0644\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629 \u0627\u0644\u0631\u0642\u0645\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 526,
+      "canonical": "https://makraz.com/ar/services/digital-strategy",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/e-commerce",
+      "final_url": "https://makraz.com/ar/services/e-commerce",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0625\u0646\u0634\u0627\u0621 \u0645\u062a\u062c\u0631 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0628\u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 36,
+      "meta_description": "\u0645\u062a\u0627\u062c\u0631 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0645\u0628\u0646\u064a\u0629 \u0644\u0644\u0628\u064a\u0639 \u062b\u0645 \u0644\u0644\u0646\u0645\u0648\u0651: \u0627\u0644\u0643\u062a\u0627\u0644\u0648\u062c\u060c \u0648\u0627\u0644\u062f\u0641\u0639\u060c \u0648\u0627\u0644\u062a\u0648\u0635\u064a\u0644\u060c \u0648\u062a\u062a\u0628\u0651\u0639 \u0627\u0644\u0637\u0644\u0628\u0627\u062a.",
+      "desc_len": 82,
+      "h1": [
+        "\u0627\u0644\u062a\u062c\u0627\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 586,
+      "canonical": "https://makraz.com/ar/services/e-commerce",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/engineering-audit",
+      "final_url": "https://makraz.com/ar/services/engineering-audit",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u062f\u0642\u064a\u0642 \u0647\u0646\u062f\u0633\u064a \u0648\u062e\u0637\u0629 \u0644\u062b\u0644\u0627\u062b\u064a\u0646 \u0648\u0633\u062a\u064a\u0646 \u0648\u062a\u0633\u0639\u064a\u0646 \u064a\u0648\u0645\u064b\u0627 \u2014 MAKRAZ",
+      "title_len": 52,
+      "meta_description": "\u0645\u0647\u0645\u0629 \u0642\u0635\u064a\u0631\u0629 \u0648\u0645\u062d\u062f\u0651\u062f\u0629 \u0627\u0644\u0646\u0637\u0627\u0642: \u0641\u064a \u0646\u0647\u0627\u064a\u062a\u0647\u0627 \u062a\u0639\u0631\u0641\u0648\u0646 \u0645\u0648\u0642\u0639\u0643\u0645 \u0628\u062f\u0642\u0651\u0629\u060c \u0648\u0645\u0627 \u064a\u0646\u0628\u063a\u064a \u0641\u0639\u0644\u0647 \u0648\u0628\u0623\u064a \u062a\u0631\u062a\u064a\u0628.",
+      "desc_len": 85,
+      "h1": [
+        "\u062a\u062f\u0642\u064a\u0642 \u0647\u0646\u062f\u0633\u064a \u0648\u062e\u0637\u0629 \u0639\u0645\u0644"
+      ],
+      "h1_count": 1,
+      "word_count": 538,
+      "canonical": "https://makraz.com/ar/services/engineering-audit",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/fractional-cto",
+      "final_url": "https://makraz.com/ar/services/fractional-cto",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0645\u062f\u064a\u0631 \u062a\u0642\u0646\u064a \u0639\u0646\u062f \u0627\u0644\u0637\u0644\u0628 \u2014 \u0642\u064a\u0627\u062f\u0629 \u062a\u0642\u0646\u064a\u0629 \u0628\u062f\u0648\u0627\u0645 \u062c\u0632\u0626\u064a \u2014 MAKRAZ",
+      "title_len": 53,
+      "meta_description": "\u0642\u064a\u0627\u062f\u0629 \u062a\u0642\u0646\u064a\u0629 \u0628\u062f\u0648\u0627\u0645 \u062c\u0632\u0626\u064a: \u0642\u0631\u0627\u0631\u0627\u062a \u0645\u0639\u0645\u0627\u0631\u064a\u0629\u060c \u0648\u0623\u0648\u0644\u0648\u064a\u0627\u062a\u060c \u0648\u062a\u0648\u0638\u064a\u0641 \u2014 \u062f\u0648\u0646 \u062a\u0639\u064a\u064a\u0646 \u0645\u062f\u064a\u0631 \u062a\u0642\u0646\u064a \u0628\u062f\u0648\u0627\u0645 \u0643\u0627\u0645\u0644.",
+      "desc_len": 90,
+      "h1": [
+        "\u0645\u062f\u064a\u0631 \u062a\u0642\u0646\u064a \u0639\u0646\u062f \u0627\u0644\u0637\u0644\u0628 (Fractional CTO)"
+      ],
+      "h1_count": 1,
+      "word_count": 573,
+      "canonical": "https://makraz.com/ar/services/fractional-cto",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/maintenance-optimisation",
+      "final_url": "https://makraz.com/ar/services/maintenance-optimisation",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0627\u0633\u062a\u0644\u0627\u0645 \u0648\u0635\u064a\u0627\u0646\u0629 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u2014 MAKRAZ",
+      "title_len": 40,
+      "meta_description": "\u0627\u0633\u062a\u0644\u0627\u0645 \u062a\u0637\u0628\u064a\u0642 \u0642\u0627\u0626\u0645 \u0648\u062a\u0623\u0645\u064a\u0646\u0647 \u0648\u062a\u0633\u0631\u064a\u0639\u0647 \u2014 \u062d\u062a\u0649 \u0625\u0646 \u0644\u0645 \u0646\u0643\u0646 \u0645\u0646 \u0643\u062a\u0628\u0647.",
+      "desc_len": 58,
+      "h1": [
+        "\u0627\u0644\u0635\u064a\u0627\u0646\u0629 \u0648\u0627\u0644\u062a\u062d\u0633\u064a\u0646"
+      ],
+      "h1_count": 1,
+      "word_count": 594,
+      "canonical": "https://makraz.com/ar/services/maintenance-optimisation",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/mobile-apps",
+      "final_url": "https://makraz.com/ar/services/mobile-apps",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0647\u0627\u062a\u0641 \u0628\u0627\u0644\u0645\u063a\u0631\u0628: iOS \u0648Android \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "\u062a\u0637\u0628\u064a\u0642\u0627\u062a iOS \u0648\u0623\u0646\u062f\u0631\u0648\u064a\u062f\u060c \u0645\u0646 \u0627\u0644\u0641\u0643\u0631\u0629 \u0625\u0644\u0649 \u0627\u0644\u0646\u0634\u0631 \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0627\u062c\u0631 \u2014 \u0648\u0625\u0644\u0649 \u0627\u0644\u062a\u062d\u062f\u064a\u062b\u0627\u062a \u0627\u0644\u062a\u064a \u062a\u0644\u064a\u0647.",
+      "desc_len": 81,
+      "h1": [
+        "\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0647\u0627\u062a\u0641"
+      ],
+      "h1_count": 1,
+      "word_count": 595,
+      "canonical": "https://makraz.com/ar/services/mobile-apps",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/motion-visual-content",
+      "final_url": "https://makraz.com/ar/services/motion-visual-content",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0645\u0648\u0634\u0646 \u0648\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0645\u0631\u0626\u064a \u0644\u0644\u062d\u0645\u0644\u0627\u062a \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "\u0631\u0633\u0648\u0645 \u0645\u062a\u062d\u0631\u0643\u0629\u060c \u0648\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a \u0642\u0635\u064a\u0631\u0629\u060c \u0648\u0645\u0631\u0626\u064a\u0627\u062a \u062d\u0645\u0644\u0627\u062a: \u062d\u0631\u0643\u0629 \u062a\u062e\u062f\u0645 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0644\u0627 \u062a\u0632\u064a\u0651\u0646\u0647\u0627.",
+      "desc_len": 74,
+      "h1": [
+        "\u0627\u0644\u0645\u0648\u0634\u0646 \u0648\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0645\u0631\u0626\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 484,
+      "canonical": "https://makraz.com/ar/services/motion-visual-content",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/mvp-fast-launch",
+      "final_url": "https://makraz.com/ar/services/mvp-fast-launch",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u0645\u0646\u062a\u062c \u0623\u0648\u0644\u064a: \u0625\u0637\u0644\u0627\u0642 \u0633\u0631\u064a\u0639 \u0648\u0628\u0646\u0627\u0621 \u0645\u062a\u064a\u0646 \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "\u0645\u0646 \u0627\u0644\u0641\u0643\u0631\u0629 \u0625\u0644\u0649 \u0623\u0648\u0644 \u0645\u0633\u062a\u062e\u062f\u0645 \u0641\u064a \u0623\u0633\u0627\u0628\u064a\u0639\u060c \u062f\u0648\u0646 \u062f\u064a\u0646 \u062a\u0642\u0646\u064a \u062a\u0633\u062f\u0651\u062f\u0648\u0646\u0647 \u0641\u064a \u0627\u0644\u0633\u0646\u0629 \u0627\u0644\u062b\u0627\u0646\u064a\u0629.",
+      "desc_len": 75,
+      "h1": [
+        "\u0627\u0644\u0645\u0646\u062a\u062c \u0627\u0644\u0623\u0648\u0644\u064a \u0648\u0627\u0644\u0625\u0637\u0644\u0627\u0642 \u0627\u0644\u0633\u0631\u064a\u0639"
+      ],
+      "h1_count": 1,
+      "word_count": 605,
+      "canonical": "https://makraz.com/ar/services/mvp-fast-launch",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/online-advertising-sea",
+      "final_url": "https://makraz.com/ar/services/online-advertising-sea",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0627\u0644\u0645\u062f\u0641\u0648\u0639\u0629: Google Ads \u0648Meta \u0648TikTok \u2014 MAKRAZ",
+      "title_len": 53,
+      "meta_description": "Google Ads \u0648Meta \u0648TikTok: \u0627\u0633\u062a\u0647\u062f\u0627\u0641\u060c \u0648\u062a\u0635\u0627\u0645\u064a\u0645\u060c \u0648\u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u2014 \u062d\u0645\u0644\u0627\u062a \u062a\u064f\u0642\u0627\u0633 \u0628\u0627\u0644\u0637\u0644\u0628\u0627\u062a \u0644\u0627 \u0628\u0627\u0644\u0646\u0642\u0631\u0627\u062a.",
+      "desc_len": 89,
+      "h1": [
+        "\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0627\u0644\u0631\u0642\u0645\u064a\u0629 (SEA)"
+      ],
+      "h1_count": 1,
+      "word_count": 550,
+      "canonical": "https://makraz.com/ar/services/online-advertising-sea",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/seo",
+      "final_url": "https://makraz.com/ar/services/seo",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0641\u064a \u0627\u0644\u0645\u063a\u0631\u0628 \u0648\u0627\u0644\u0623\u0633\u0648\u0627\u0642 \u0627\u0644\u062f\u0648\u0644\u064a\u0629 \u2014 MAKRAZ",
+      "title_len": 54,
+      "meta_description": "\u062a\u062f\u0642\u064a\u0642 \u062a\u0642\u0646\u064a\u060c \u0648\u0645\u062d\u062a\u0648\u0649\u060c \u0648\u0633\u0644\u0637\u0629 \u0631\u0642\u0645\u064a\u0629: \u0623\u0646 \u064a\u062c\u062f\u0643\u0645 \u0645\u0646 \u064a\u0628\u062d\u062b \u0623\u0635\u0644\u064b\u0627 \u0639\u0645\u0651\u0627 \u062a\u0628\u064a\u0639\u0648\u0646\u0647.",
+      "desc_len": 69,
+      "h1": [
+        "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b (SEO)"
+      ],
+      "h1_count": 1,
+      "word_count": 585,
+      "canonical": "https://makraz.com/ar/services/seo",
+      "inlinks": 8,
+      "outlinks": 15,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/social-media",
+      "final_url": "https://makraz.com/ar/services/social-media",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u0634\u0628\u0643\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629 \u0648\u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "\u062a\u0642\u0648\u064a\u0645\u0627\u062a \u062a\u062d\u0631\u064a\u0631\u064a\u0629\u060c \u0648\u062a\u0641\u0627\u0639\u0644\u060c \u0648\u0645\u062a\u0627\u0628\u0639\u0629: \u062d\u0636\u0648\u0631 \u0645\u0646\u062a\u0638\u0645 \u0648\u0642\u0627\u0628\u0644 \u0644\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631\u060c \u0628\u062f\u0644 \u0634\u0647\u0631 \u0645\u0646 \u0627\u0644\u062d\u0645\u0627\u0633.",
+      "desc_len": 80,
+      "h1": [
+        "\u0627\u0644\u0634\u0628\u0643\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 538,
+      "canonical": "https://makraz.com/ar/services/social-media",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/technical-leadership",
+      "final_url": "https://makraz.com/ar/services/technical-leadership",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0642\u064a\u0627\u062f\u0629 \u062a\u0642\u0646\u064a\u0629 \u062e\u0627\u0631\u062c\u064a\u0629 \u0648\u0641\u0631\u0642 \u0645\u062e\u0635\u0651\u0635\u0629 \u2014 MAKRAZ",
+      "title_len": 39,
+      "meta_description": "\u062d\u064a\u0646 \u0644\u0627 \u064a\u0643\u0648\u0646 \u0645\u0627 \u064a\u0646\u0642\u0635\u0643\u0645 \u0645\u0637\u0648\u0651\u0631\u064a\u0646\u060c \u0628\u0644 \u0634\u062e\u0635\u064b\u0627 \u0645\u0633\u0624\u0648\u0644\u064b\u0627 \u0639\u0646 \u0627\u0644\u062a\u0642\u0646\u064a\u0629.",
+      "desc_len": 59,
+      "h1": [
+        "\u0627\u0644\u0642\u064a\u0627\u062f\u0629 \u0627\u0644\u062a\u0642\u0646\u064a\u0629 \u0648\u0627\u0644\u0641\u0631\u0642"
+      ],
+      "h1_count": 1,
+      "word_count": 379,
+      "canonical": "https://makraz.com/ar/services/technical-leadership",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/ux-ui-design",
+      "final_url": "https://makraz.com/ar/services/ux-ui-design",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0635\u0645\u064a\u0645 \u062a\u062c\u0631\u0628\u0629 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0648\u0627\u0644\u0648\u0627\u062c\u0647\u0627\u062a \u0644\u0644\u0645\u0646\u062a\u062c\u0627\u062a \u2014 MAKRAZ",
+      "title_len": 48,
+      "meta_description": "\u0628\u062d\u062b \u0645\u0639 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646\u060c \u0648\u0646\u0645\u0627\u0630\u062c \u0623\u0648\u0651\u0644\u064a\u0629\u060c \u0648\u062a\u0635\u0645\u064a\u0645 \u0645\u0631\u0626\u064a \u2014 \u0648\u0627\u062c\u0647\u0627\u062a \u0645\u0628\u0646\u064a\u0629 \u0639\u0644\u0649 \u0645\u0646\u0637\u0642 \u0639\u0645\u0644\u0643\u0645 \u0644\u0627 \u0639\u0644\u0649 \u0645\u0648\u0636\u0629.",
+      "desc_len": 88,
+      "h1": [
+        "\u062a\u0635\u0645\u064a\u0645 \u062a\u062c\u0631\u0628\u0629 \u0648\u0648\u0627\u062c\u0647\u0629 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645"
+      ],
+      "h1_count": 1,
+      "word_count": 506,
+      "canonical": "https://makraz.com/ar/services/ux-ui-design",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/web-apps-saas",
+      "final_url": "https://makraz.com/ar/services/web-apps-saas",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u062a\u0637\u0648\u064a\u0631 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0648\u064a\u0628 \u0648\u0645\u0646\u0635\u0627\u062a SaaS \u062d\u0633\u0628 \u0627\u0644\u0637\u0644\u0628 \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "\u0645\u0646\u0635\u0627\u062a \u0623\u0639\u0645\u0627\u0644\u060c \u0648\u0628\u0648\u0651\u0627\u0628\u0627\u062a \u0644\u0644\u0639\u0645\u0644\u0627\u0621\u060c \u0648\u0645\u0646\u062a\u062c\u0627\u062a SaaS: \u0627\u0644\u0628\u0631\u0645\u062c\u064a\u0627\u062a \u0627\u0644\u062a\u064a \u062a\u064f\u0634\u063a\u0651\u0644 \u0646\u0634\u0627\u0637\u0643\u0645 \u064a\u0648\u0645\u064a\u064b\u0627.",
+      "desc_len": 81,
+      "h1": [
+        "\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0648\u064a\u0628 \u0648 SaaS"
+      ],
+      "h1_count": 1,
+      "word_count": 700,
+      "canonical": "https://makraz.com/ar/services/web-apps-saas",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/ar/services/websites",
+      "final_url": "https://makraz.com/ar/services/websites",
+      "status": 200,
+      "depth": 4,
+      "redirect_hops": 0,
+      "title": "\u0625\u0646\u0634\u0627\u0621 \u0645\u0648\u0642\u0639 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0628\u0627\u0644\u0645\u063a\u0631\u0628 \u2014 MAKRAZ",
+      "title_len": 36,
+      "meta_description": "\u0645\u0648\u0627\u0642\u0639 \u062a\u0639\u0631\u064a\u0641\u064a\u0629 \u0648\u0645\u0624\u0633\u0651\u0633\u064a\u0629: \u0633\u0631\u064a\u0639\u0629\u060c \u0648\u0645\u062d\u062f\u064e\u0651\u062b\u0629\u060c \u0648\u0645\u0635\u0645\u0651\u0645\u0629 \u0644\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0632\u064a\u0627\u0631\u0629 \u0625\u0644\u0649 \u062a\u0648\u0627\u0635\u0644.",
+      "desc_len": 74,
+      "h1": [
+        "\u0645\u0648\u0627\u0642\u0639 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a"
+      ],
+      "h1_count": 1,
+      "word_count": 633,
+      "canonical": "https://makraz.com/ar/services/websites",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en",
+      "final_url": "https://makraz.com/en",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "MAKRAZ \u2014 Digital agency in Morocco",
+      "title_len": 34,
+      "meta_description": "Digital agency in Morocco. We help startups, SMEs and established companies build, modernize and grow their digital business with one accountable team.",
+      "desc_len": 151,
+      "h1": [
+        "Build it. Modernize it. Grow it."
+      ],
+      "h1_count": 1,
+      "word_count": 489,
+      "canonical": "https://makraz.com/en",
+      "inlinks": 41,
+      "outlinks": 10,
+      "images_total": 7,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/about",
+      "final_url": "https://makraz.com/en/about",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "About: ten years of engineering, based in Morocco \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "Ten years of engineering across Europe and the Middle East \u2014 now based in Morocco.",
+      "desc_len": 82,
+      "h1": [
+        "European engineering, based in Morocco."
+      ],
+      "h1_count": 1,
+      "word_count": 307,
+      "canonical": "https://makraz.com/en/about",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "AboutPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog",
+      "final_url": "https://makraz.com/en/blog",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Blog: web development, SEO and digital products in Morocco \u2014 MAKRAZ",
+      "title_len": 67,
+      "meta_description": "Field notes and practical advice: development, SEO and digital strategy \u2014 for Morocco and Europe.",
+      "desc_len": 97,
+      "h1": [
+        "What we learn while building."
+      ],
+      "h1_count": 1,
+      "word_count": 275,
+      "canonical": "https://makraz.com/en/blog",
+      "inlinks": 41,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/claude-code-skills",
+      "final_url": "https://makraz.com/en/blog/claude-code-skills",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Claude Code skills: my daily Ponytail + Matt Pocock setup \u2014 MAKRAZ",
+      "title_len": 66,
+      "meta_description": "How I use Claude Code skills every day: plan with Matt Pocock's skills, build with Ponytail, review with both. Commands, install steps and tips.",
+      "desc_len": 144,
+      "h1": [
+        "Claude Code skills: my daily Ponytail + Matt Pocock setup"
+      ],
+      "h1_count": 1,
+      "word_count": 1352,
+      "canonical": "https://makraz.com/en/blog/claude-code-skills",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/ddev-claude",
+      "final_url": "https://makraz.com/en/blog/ddev-claude",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "ddev-claude: Claude Code in YOLO mode, in a DDEV sandbox \u2014 MAKRAZ",
+      "title_len": 65,
+      "meta_description": "A DDEV add-on that runs Claude Code without permission prompts in a firewalled container: why we built it, what it protects, and its version history.",
+      "desc_len": 149,
+      "h1": [
+        "ddev-claude: Claude Code in YOLO mode, in a DDEV sandbox"
+      ],
+      "h1_count": 1,
+      "word_count": 1620,
+      "canonical": "https://makraz.com/en/blog/ddev-claude",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/kiri-vs-orbstack",
+      "final_url": "https://makraz.com/en/blog/kiri-vs-orbstack",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Kiri vs OrbStack: Docker on macOS, benchmarked \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "Kiri vs OrbStack on an M4 Pro with a DDEV PHP stack: Kiri used ~1/6 of OrbStack's RAM with nothing running, OrbStack 1/3 of Kiri's CPU with the project idle.",
+      "desc_len": 157,
+      "h1": [
+        "Kiri vs OrbStack: Docker on macOS, benchmarked"
+      ],
+      "h1_count": 1,
+      "word_count": 1710,
+      "canonical": "https://makraz.com/en/blog/kiri-vs-orbstack",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/multilingual-seo-morocco",
+      "final_url": "https://makraz.com/en/blog/multilingual-seo-morocco",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "SEO in Morocco: being found in three languages \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "French, Arabic, English: how to structure a site for Moroccan search without diluting your rankings across translations.",
+      "desc_len": 120,
+      "h1": [
+        "SEO in Morocco: being found in three languages"
+      ],
+      "h1_count": 1,
+      "word_count": 434,
+      "canonical": "https://makraz.com/en/blog/multilingual-seo-morocco",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/mvp-without-technical-debt",
+      "final_url": "https://makraz.com/en/blog/mvp-without-technical-debt",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "MVPs: launch fast without piling up technical debt \u2014 MAKRAZ",
+      "title_len": 59,
+      "meta_description": "Why most MVPs get rewritten in year two \u2014 and how to avoid it from the first sprint.",
+      "desc_len": 84,
+      "h1": [
+        "MVPs: launch fast without piling up technical debt"
+      ],
+      "h1_count": 1,
+      "word_count": 257,
+      "canonical": "https://makraz.com/en/blog/mvp-without-technical-debt",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/blog/website-or-platform",
+      "final_url": "https://makraz.com/en/blog/website-or-platform",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Website or custom platform: how to choose \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "The questions worth asking before you invest \u2014 and the signs that a brochure site will not hold up for long.",
+      "desc_len": 108,
+      "h1": [
+        "Website or custom platform: how to choose"
+      ],
+      "h1_count": 1,
+      "word_count": 398,
+      "canonical": "https://makraz.com/en/blog/website-or-platform",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/contact",
+      "final_url": "https://makraz.com/en/contact",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Contact: free discovery call in Morocco \u2014 MAKRAZ",
+      "title_len": 48,
+      "meta_description": "Let's talk about your project. A free discovery call, answered within 24 hours \u2014 by email, WhatsApp or phone.",
+      "desc_len": 109,
+      "h1": [
+        "Let's talk about your project."
+      ],
+      "h1_count": 1,
+      "word_count": 258,
+      "canonical": "https://makraz.com/en/contact",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/legal-notice",
+      "final_url": "https://makraz.com/en/legal-notice",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Legal notice and privacy policy \u2014 MAKRAZ",
+      "title_len": 40,
+      "meta_description": "Legal notice, publisher and hosting details, and the privacy policy of MAKRAZ SARLAU, a digital agency based in Morocco.",
+      "desc_len": 120,
+      "h1": [
+        "Legal notice & privacy"
+      ],
+      "h1_count": 1,
+      "word_count": 274,
+      "canonical": "https://makraz.com/en/legal-notice",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/portfolio",
+      "final_url": "https://makraz.com/en/portfolio",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Our work: e-commerce, platforms & communities \u2014 MAKRAZ",
+      "title_len": 54,
+      "meta_description": "Projects live in production: e-commerce, community platforms, healthcare and sport.",
+      "desc_len": 83,
+      "h1": [
+        "In production, used every day."
+      ],
+      "h1_count": 1,
+      "word_count": 266,
+      "canonical": "https://makraz.com/en/portfolio",
+      "inlinks": 41,
+      "outlinks": 11,
+      "images_total": 8,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/portfolio/aya",
+      "final_url": "https://makraz.com/en/portfolio/aya",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Case study: Cabinet Aya Alaoui El Hadari \u2014 MAKRAZ",
+      "title_len": 49,
+      "meta_description": "How we designed the bilingual French-Arabic site for a psychomotor therapy practice in Morocco.",
+      "desc_len": 95,
+      "h1": [
+        "Cabinet Aya Alaoui El Hadari"
+      ],
+      "h1_count": 1,
+      "word_count": 589,
+      "canonical": "https://makraz.com/en/portfolio/aya",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/portfolio/farblieferant",
+      "final_url": "https://makraz.com/en/portfolio/farblieferant",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Case study: Farblieferant \u2014 MAKRAZ",
+      "title_len": 34,
+      "meta_description": "How we built Farblieferant's e-commerce platform for the European market.",
+      "desc_len": 73,
+      "h1": [
+        "Farblieferant"
+      ],
+      "h1_count": 1,
+      "word_count": 461,
+      "canonical": "https://makraz.com/en/portfolio/farblieferant",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/portfolio/palmarena",
+      "final_url": "https://makraz.com/en/portfolio/palmarena",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Case study: Palmarena Soccer Club \u2014 MAKRAZ",
+      "title_len": 42,
+      "meta_description": "How we built the website of a youth football club in Morocco: search first, fast pages on mobile and booking over WhatsApp.",
+      "desc_len": 123,
+      "h1": [
+        "Palmarena Soccer Club"
+      ],
+      "h1_count": 1,
+      "word_count": 433,
+      "canonical": "https://makraz.com/en/portfolio/palmarena",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/portfolio/phpmorocco",
+      "final_url": "https://makraz.com/en/portfolio/phpmorocco",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Case study: PHP Morocco \u2014 MAKRAZ",
+      "title_len": 32,
+      "meta_description": "How we designed and built the trilingual platform for Morocco's PHP community.",
+      "desc_len": 78,
+      "h1": [
+        "PHP Morocco"
+      ],
+      "h1_count": 1,
+      "word_count": 602,
+      "canonical": "https://makraz.com/en/portfolio/phpmorocco",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services",
+      "final_url": "https://makraz.com/en/services",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Web & mobile development, design, communication \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "Development, design and communication: everything you need to exist online, under one roof.",
+      "desc_len": 91,
+      "h1": [
+        "Everything you need to exist online. Under one roof."
+      ],
+      "h1_count": 1,
+      "word_count": 610,
+      "canonical": "https://makraz.com/en/services",
+      "inlinks": 41,
+      "outlinks": 31,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/advisory-coaching",
+      "final_url": "https://makraz.com/en/services/advisory-coaching",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Digital advisory and team coaching \u2014 MAKRAZ",
+      "title_len": 43,
+      "meta_description": "An experienced outside view: settle a decision, sanity-check a direction, or train your teams.",
+      "desc_len": 94,
+      "h1": [
+        "Advisory & coaching"
+      ],
+      "h1_count": 1,
+      "word_count": 599,
+      "canonical": "https://makraz.com/en/services/advisory-coaching",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/api-integrations",
+      "final_url": "https://makraz.com/en/services/api-integrations",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "API development and business integrations \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "Making your tools talk to each other: payments, CRM, ERP, logistics \u2014 and APIs others can consume.",
+      "desc_len": 98,
+      "h1": [
+        "APIs & integrations"
+      ],
+      "h1_count": 1,
+      "word_count": 618,
+      "canonical": "https://makraz.com/en/services/api-integrations",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/branding-identity",
+      "final_url": "https://makraz.com/en/services/branding-identity",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Brand identity design and guidelines \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "Logos, guidelines and identity work: the visual foundation everything else in your communication rests on.",
+      "desc_len": 106,
+      "h1": [
+        "Branding & identity"
+      ],
+      "h1_count": 1,
+      "word_count": 516,
+      "canonical": "https://makraz.com/en/services/branding-identity",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/communication",
+      "final_url": "https://makraz.com/en/services/communication",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "SEO, online advertising and social media \u2014 MAKRAZ",
+      "title_len": 49,
+      "meta_description": "Being well built is not enough. Search, advertising and content so the right people find you.",
+      "desc_len": 93,
+      "h1": [
+        "Communication"
+      ],
+      "h1_count": 1,
+      "word_count": 436,
+      "canonical": "https://makraz.com/en/services/communication",
+      "inlinks": 2,
+      "outlinks": 14,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/content-copywriting",
+      "final_url": "https://makraz.com/en/services/content-copywriting",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Web copywriting and trilingual content \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "Copy, articles and newsletters \u2014 in French, Arabic and English, written to be read as much as to be found.",
+      "desc_len": 106,
+      "h1": [
+        "Content & copywriting"
+      ],
+      "h1_count": 1,
+      "word_count": 615,
+      "canonical": "https://makraz.com/en/services/content-copywriting",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/dedicated-product-team",
+      "final_url": "https://makraz.com/en/services/dedicated-product-team",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Dedicated product team \u2014 engineering, design and QA \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "A complete team that owns your product end to end, with one person accountable for the outcome.",
+      "desc_len": 95,
+      "h1": [
+        "Dedicated product team"
+      ],
+      "h1_count": 1,
+      "word_count": 563,
+      "canonical": "https://makraz.com/en/services/dedicated-product-team",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/design",
+      "final_url": "https://makraz.com/en/services/design",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "UX/UI design and brand identity \u2014 MAKRAZ",
+      "title_len": 40,
+      "meta_description": "Interfaces your users understand without explanation, and an identity that holds up over time.",
+      "desc_len": 94,
+      "h1": [
+        "Design"
+      ],
+      "h1_count": 1,
+      "word_count": 371,
+      "canonical": "https://makraz.com/en/services/design",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/development",
+      "final_url": "https://makraz.com/en/services/development",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Custom web and mobile development in Morocco \u2014 MAKRAZ",
+      "title_len": 53,
+      "meta_description": "Web and mobile applications, business platforms and e-commerce \u2014 built to still be there in five years.",
+      "desc_len": 103,
+      "h1": [
+        "Development"
+      ],
+      "h1_count": 1,
+      "word_count": 493,
+      "canonical": "https://makraz.com/en/services/development",
+      "inlinks": 3,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/devops-cloud",
+      "final_url": "https://makraz.com/en/services/devops-cloud",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "DevOps, cloud and continuous delivery \u2014 MAKRAZ",
+      "title_len": 46,
+      "meta_description": "Deployments anyone on the team can run, and infrastructure whose cost and state are actually known.",
+      "desc_len": 99,
+      "h1": [
+        "DevOps & Cloud"
+      ],
+      "h1_count": 1,
+      "word_count": 712,
+      "canonical": "https://makraz.com/en/services/devops-cloud",
+      "inlinks": 12,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/digital-strategy",
+      "final_url": "https://makraz.com/en/services/digital-strategy",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Digital strategy and brand positioning \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "Positioning, brand voice and communication planning: decide before producing, or produce nothing.",
+      "desc_len": 97,
+      "h1": [
+        "Digital strategy"
+      ],
+      "h1_count": 1,
+      "word_count": 599,
+      "canonical": "https://makraz.com/en/services/digital-strategy",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/e-commerce",
+      "final_url": "https://makraz.com/en/services/e-commerce",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Online store development in Morocco \u2014 MAKRAZ",
+      "title_len": 44,
+      "meta_description": "Online stores built to sell and then to grow: catalogue, payments, delivery and order management.",
+      "desc_len": 97,
+      "h1": [
+        "E-commerce"
+      ],
+      "h1_count": 1,
+      "word_count": 645,
+      "canonical": "https://makraz.com/en/services/e-commerce",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/engineering-audit",
+      "final_url": "https://makraz.com/en/services/engineering-audit",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Engineering audit with a 30/60/90-day plan \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "A short, scoped engagement: at the end you know exactly where you stand and what to do in what order.",
+      "desc_len": 101,
+      "h1": [
+        "Engineering audit & action plan"
+      ],
+      "h1_count": 1,
+      "word_count": 635,
+      "canonical": "https://makraz.com/en/services/engineering-audit",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/fractional-cto",
+      "final_url": "https://makraz.com/en/services/fractional-cto",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Fractional CTO \u2014 part-time technical leadership \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "Part-time technical leadership: architecture calls, priorities, hiring \u2014 without hiring a full-time CTO.",
+      "desc_len": 104,
+      "h1": [
+        "Fractional CTO (CTO on demand)"
+      ],
+      "h1_count": 1,
+      "word_count": 628,
+      "canonical": "https://makraz.com/en/services/fractional-cto",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/maintenance-optimisation",
+      "final_url": "https://makraz.com/en/services/maintenance-optimisation",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Taking over and maintaining existing applications \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "Take over, secure and speed up an existing application \u2014 including one we did not write.",
+      "desc_len": 88,
+      "h1": [
+        "Maintenance & optimisation"
+      ],
+      "h1_count": 1,
+      "word_count": 657,
+      "canonical": "https://makraz.com/en/services/maintenance-optimisation",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/mobile-apps",
+      "final_url": "https://makraz.com/en/services/mobile-apps",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Mobile app development in Morocco: iOS and Android \u2014 MAKRAZ",
+      "title_len": 59,
+      "meta_description": "iOS and Android apps, from concept to store release \u2014 and to the updates that follow.",
+      "desc_len": 85,
+      "h1": [
+        "Mobile apps"
+      ],
+      "h1_count": 1,
+      "word_count": 645,
+      "canonical": "https://makraz.com/en/services/mobile-apps",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/motion-visual-content",
+      "final_url": "https://makraz.com/en/services/motion-visual-content",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Motion design and campaign visual content \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "Animation, short video and campaign visuals: movement that serves the brand rather than decorating it.",
+      "desc_len": 102,
+      "h1": [
+        "Motion & visual content"
+      ],
+      "h1_count": 1,
+      "word_count": 495,
+      "canonical": "https://makraz.com/en/services/motion-visual-content",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/mvp-fast-launch",
+      "final_url": "https://makraz.com/en/services/mvp-fast-launch",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "MVP development: launch fast, build it properly \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "From idea to first user in weeks, without taking on debt you will be repaying in year two.",
+      "desc_len": 90,
+      "h1": [
+        "MVP & fast launch"
+      ],
+      "h1_count": 1,
+      "word_count": 678,
+      "canonical": "https://makraz.com/en/services/mvp-fast-launch",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/online-advertising-sea",
+      "final_url": "https://makraz.com/en/services/online-advertising-sea",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Paid advertising: Google Ads, Meta and TikTok \u2014 MAKRAZ",
+      "title_len": 54,
+      "meta_description": "Google Ads, Meta, TikTok: targeting, creative and testing \u2014 campaigns judged on enquiries, not clicks.",
+      "desc_len": 102,
+      "h1": [
+        "Online advertising (SEA)"
+      ],
+      "h1_count": 1,
+      "word_count": 580,
+      "canonical": "https://makraz.com/en/services/online-advertising-sea",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/seo",
+      "final_url": "https://makraz.com/en/services/seo",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "SEO for Morocco and international markets \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "Technical audit, content and authority: being found by people already looking for what you sell.",
+      "desc_len": 96,
+      "h1": [
+        "Search engine optimisation (SEO)"
+      ],
+      "h1_count": 1,
+      "word_count": 619,
+      "canonical": "https://makraz.com/en/services/seo",
+      "inlinks": 8,
+      "outlinks": 15,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/social-media",
+      "final_url": "https://makraz.com/en/services/social-media",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Social media management and community building \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "Editorial calendars, community management and reporting: a regular, sustainable presence rather than a month of enthusiasm.",
+      "desc_len": 123,
+      "h1": [
+        "Social media"
+      ],
+      "h1_count": 1,
+      "word_count": 585,
+      "canonical": "https://makraz.com/en/services/social-media",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/technical-leadership",
+      "final_url": "https://makraz.com/en/services/technical-leadership",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Outsourced technical leadership and dedicated teams \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "For when what you are missing is not developers, but someone accountable for the technology.",
+      "desc_len": 92,
+      "h1": [
+        "Technical leadership & teams"
+      ],
+      "h1_count": 1,
+      "word_count": 422,
+      "canonical": "https://makraz.com/en/services/technical-leadership",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/ux-ui-design",
+      "final_url": "https://makraz.com/en/services/ux-ui-design",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "UX and UI design for products and interfaces \u2014 MAKRAZ",
+      "title_len": 53,
+      "meta_description": "User research, wireframes and visual design \u2014 interfaces grounded in your business logic, not in a trend.",
+      "desc_len": 105,
+      "h1": [
+        "UX / UI design"
+      ],
+      "h1_count": 1,
+      "word_count": 568,
+      "canonical": "https://makraz.com/en/services/ux-ui-design",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/web-apps-saas",
+      "final_url": "https://makraz.com/en/services/web-apps-saas",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Custom web application and SaaS development \u2014 MAKRAZ",
+      "title_len": 52,
+      "meta_description": "Business platforms, client portals and SaaS products: the software that runs your operation day to day.",
+      "desc_len": 103,
+      "h1": [
+        "Web apps & SaaS"
+      ],
+      "h1_count": 1,
+      "word_count": 755,
+      "canonical": "https://makraz.com/en/services/web-apps-saas",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/en/services/websites",
+      "final_url": "https://makraz.com/en/services/websites",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Website design and development in Morocco \u2014 MAKRAZ",
+      "title_len": 50,
+      "meta_description": "Business and institutional websites: fast, kept current, and built to turn a visit into an enquiry.",
+      "desc_len": 99,
+      "h1": [
+        "Websites"
+      ],
+      "h1_count": 1,
+      "word_count": 705,
+      "canonical": "https://makraz.com/en/services/websites",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr",
+      "final_url": "https://makraz.com/fr",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "MAKRAZ \u2014 Agence de communication au Maroc",
+      "title_len": 41,
+      "meta_description": "Agence de communication au Maroc. Nous aidons startups, PME et entreprises \u00e9tablies \u00e0 construire, moderniser et faire grandir leur activit\u00e9 digitale.",
+      "desc_len": 149,
+      "h1": [
+        "Construire, moderniser, faire grandir."
+      ],
+      "h1_count": 1,
+      "word_count": 556,
+      "canonical": "https://makraz.com/fr",
+      "inlinks": 41,
+      "outlinks": 10,
+      "images_total": 7,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/a-propos",
+      "final_url": "https://makraz.com/fr/a-propos",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "\u00c0 propos : dix ans d'ing\u00e9nierie, bas\u00e9s au Maroc \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "Dix ans d'ing\u00e9nierie entre l'Europe et le Moyen-Orient \u2014 install\u00e9e au Maroc.",
+      "desc_len": 76,
+      "h1": [
+        "De l'ing\u00e9nierie europ\u00e9enne, install\u00e9e au Maroc."
+      ],
+      "h1_count": 1,
+      "word_count": 359,
+      "canonical": "https://makraz.com/fr/a-propos",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "AboutPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog",
+      "final_url": "https://makraz.com/fr/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Blog : d\u00e9veloppement web, SEO et produits digitaux au Maroc \u2014 MAKRAZ",
+      "title_len": 68,
+      "meta_description": "Retours d'exp\u00e9rience et conseils concrets : d\u00e9veloppement, SEO et strat\u00e9gie digitale \u2014 pour le Maroc et l'Europe.",
+      "desc_len": 113,
+      "h1": [
+        "Ce que nous apprenons en construisant."
+      ],
+      "h1_count": 1,
+      "word_count": 282,
+      "canonical": "https://makraz.com/fr/blog",
+      "inlinks": 41,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/choisir-agence",
+      "final_url": "https://makraz.com/fr/blog/choisir-agence",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "MVP : lancer vite sans accumuler de dette technique \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "Pourquoi la plupart des MVP doivent \u00eatre r\u00e9\u00e9crits en ann\u00e9e deux \u2014 et comment l'\u00e9viter d\u00e8s le premier sprint.",
+      "desc_len": 108,
+      "h1": [
+        "MVP : lancer vite sans accumuler de dette technique"
+      ],
+      "h1_count": 1,
+      "word_count": 295,
+      "canonical": "https://makraz.com/fr/blog/choisir-agence",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/claude-code-skills",
+      "final_url": "https://makraz.com/fr/blog/claude-code-skills",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Skills Claude Code : Ponytail et les skills de Matt Pocock \u2014 MAKRAZ",
+      "title_len": 67,
+      "meta_description": "Comment j'utilise les skills Claude Code au quotidien : planifier avec Matt Pocock, coder avec Ponytail, relire avec les deux. Commandes et installation.",
+      "desc_len": 153,
+      "h1": [
+        "Skills Claude Code : Ponytail et les skills de Matt Pocock"
+      ],
+      "h1_count": 1,
+      "word_count": 1495,
+      "canonical": "https://makraz.com/fr/blog/claude-code-skills",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/ddev-claude",
+      "final_url": "https://makraz.com/fr/blog/ddev-claude",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "ddev-claude : Claude Code en mode YOLO, isol\u00e9 dans DDEV \u2014 MAKRAZ",
+      "title_len": 64,
+      "meta_description": "Un add-on DDEV qui fait tourner Claude Code sans demandes de permission dans un conteneur filtr\u00e9 : pourquoi, ce qu'il prot\u00e8ge et son historique.",
+      "desc_len": 144,
+      "h1": [
+        "ddev-claude : Claude Code en mode YOLO, isol\u00e9 dans DDEV"
+      ],
+      "h1_count": 1,
+      "word_count": 1793,
+      "canonical": "https://makraz.com/fr/blog/ddev-claude",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/kiri-vs-orbstack",
+      "final_url": "https://makraz.com/fr/blog/kiri-vs-orbstack",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Kiri vs OrbStack : Docker sur macOS, le benchmark \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "Kiri vs OrbStack sur un M4 Pro avec une stack PHP DDEV : Kiri utilisait ~1/6 de la RAM d'OrbStack \u00e0 vide, OrbStack 1/3 du CPU de Kiri avec le projet au repos.",
+      "desc_len": 158,
+      "h1": [
+        "Kiri vs OrbStack : Docker sur macOS, le benchmark"
+      ],
+      "h1_count": 1,
+      "word_count": 1883,
+      "canonical": "https://makraz.com/fr/blog/kiri-vs-orbstack",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/seo-multilingue-maroc",
+      "final_url": "https://makraz.com/fr/blog/seo-multilingue-maroc",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "SEO au Maroc : \u00eatre trouv\u00e9 en trois langues \u2014 MAKRAZ",
+      "title_len": 52,
+      "meta_description": "Fran\u00e7ais, arabe, anglais : comment structurer un site pour capter la recherche marocaine sans diluer son r\u00e9f\u00e9rencement.",
+      "desc_len": 119,
+      "h1": [
+        "SEO au Maroc : \u00eatre trouv\u00e9 en trois langues"
+      ],
+      "h1_count": 1,
+      "word_count": 460,
+      "canonical": "https://makraz.com/fr/blog/seo-multilingue-maroc",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+      "final_url": "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Site vitrine ou plateforme sur mesure : comment choisir \u2014 MAKRAZ",
+      "title_len": 64,
+      "meta_description": "Les bonnes questions \u00e0 se poser avant d'investir \u2014 et les signes qu'un site vitrine ne suffira pas tr\u00e8s longtemps.",
+      "desc_len": 114,
+      "h1": [
+        "Site vitrine ou plateforme sur mesure : comment choisir"
+      ],
+      "h1_count": 1,
+      "word_count": 443,
+      "canonical": "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/contact",
+      "final_url": "https://makraz.com/fr/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact : appel d\u00e9couverte gratuit au Maroc \u2014 MAKRAZ",
+      "title_len": 52,
+      "meta_description": "Parlons de votre projet. Un appel d\u00e9couverte gratuit, r\u00e9ponse sous 24 h \u2014 par email, WhatsApp ou t\u00e9l\u00e9phone.",
+      "desc_len": 107,
+      "h1": [
+        "Parlons de votre projet."
+      ],
+      "h1_count": 1,
+      "word_count": 272,
+      "canonical": "https://makraz.com/fr/contact",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/mentions-legales",
+      "final_url": "https://makraz.com/fr/mentions-legales",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Mentions l\u00e9gales et confidentialit\u00e9 \u2014 MAKRAZ",
+      "title_len": 44,
+      "meta_description": "Mentions l\u00e9gales, \u00e9diteur, h\u00e9bergement et politique de confidentialit\u00e9 de MAKRAZ SARLAU, agence digitale bas\u00e9e au Maroc.",
+      "desc_len": 120,
+      "h1": [
+        "Mentions l\u00e9gales & confidentialit\u00e9"
+      ],
+      "h1_count": 1,
+      "word_count": 302,
+      "canonical": "https://makraz.com/fr/mentions-legales",
+      "inlinks": 41,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/portfolio",
+      "final_url": "https://makraz.com/fr/portfolio",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "R\u00e9alisations : e-commerce, plateformes & communaut\u00e9s \u2014 MAKRAZ",
+      "title_len": 61,
+      "meta_description": "Des projets en production : e-commerce, plateformes communautaires, sant\u00e9 et sport.",
+      "desc_len": 83,
+      "h1": [
+        "En production, utilis\u00e9 tous les jours."
+      ],
+      "h1_count": 1,
+      "word_count": 292,
+      "canonical": "https://makraz.com/fr/portfolio",
+      "inlinks": 41,
+      "outlinks": 11,
+      "images_total": 8,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/portfolio/aya",
+      "final_url": "https://makraz.com/fr/portfolio/aya",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "\u00c9tude de cas : Cabinet Aya Alaoui El Hadari \u2014 MAKRAZ",
+      "title_len": 52,
+      "meta_description": "Comment nous avons con\u00e7u le site bilingue fran\u00e7ais-arabe d'un cabinet de psychomotricit\u00e9 au Maroc.",
+      "desc_len": 98,
+      "h1": [
+        "Cabinet Aya Alaoui El Hadari"
+      ],
+      "h1_count": 1,
+      "word_count": 639,
+      "canonical": "https://makraz.com/fr/portfolio/aya",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/portfolio/farblieferant",
+      "final_url": "https://makraz.com/fr/portfolio/farblieferant",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "\u00c9tude de cas : Farblieferant \u2014 MAKRAZ",
+      "title_len": 37,
+      "meta_description": "Comment nous avons construit la plateforme e-commerce de Farblieferant pour le march\u00e9 europ\u00e9en.",
+      "desc_len": 95,
+      "h1": [
+        "Farblieferant"
+      ],
+      "h1_count": 1,
+      "word_count": 501,
+      "canonical": "https://makraz.com/fr/portfolio/farblieferant",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/portfolio/palmarena",
+      "final_url": "https://makraz.com/fr/portfolio/palmarena",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u00c9tude de cas : Palmarena Soccer Club \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "Comment nous avons con\u00e7u le site d'un club de football pour jeunes au Maroc : SEO d'abord, pages rapides sur mobile et r\u00e9servation sur WhatsApp.",
+      "desc_len": 144,
+      "h1": [
+        "Palmarena Soccer Club"
+      ],
+      "h1_count": 1,
+      "word_count": 476,
+      "canonical": "https://makraz.com/fr/portfolio/palmarena",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/portfolio/phpmorocco",
+      "final_url": "https://makraz.com/fr/portfolio/phpmorocco",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "\u00c9tude de cas : PHP Morocco \u2014 MAKRAZ",
+      "title_len": 35,
+      "meta_description": "Comment nous avons con\u00e7u et construit la plateforme trilingue de la communaut\u00e9 PHP marocaine.",
+      "desc_len": 93,
+      "h1": [
+        "PHP Morocco"
+      ],
+      "h1_count": 1,
+      "word_count": 677,
+      "canonical": "https://makraz.com/fr/portfolio/phpmorocco",
+      "inlinks": 4,
+      "outlinks": 8,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services",
+      "final_url": "https://makraz.com/fr/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement web & mobile, design, communication \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "D\u00e9veloppement, design et communication : tout ce qu'il faut pour exister en ligne, sous un m\u00eame toit.",
+      "desc_len": 101,
+      "h1": [
+        "Tout ce qu'il faut pour exister en ligne. Sous un m\u00eame toit."
+      ],
+      "h1_count": 1,
+      "word_count": 670,
+      "canonical": "https://makraz.com/fr/services",
+      "inlinks": 41,
+      "outlinks": 31,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/api-integrations",
+      "final_url": "https://makraz.com/fr/services/api-integrations",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement d'API et int\u00e9grations m\u00e9tier \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "Faire parler vos outils entre eux : paiement, CRM, ERP, logistique \u2014 et des API que d'autres pourront consommer.",
+      "desc_len": 112,
+      "h1": [
+        "API & int\u00e9grations"
+      ],
+      "h1_count": 1,
+      "word_count": 706,
+      "canonical": "https://makraz.com/fr/services/api-integrations",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/applications-mobiles",
+      "final_url": "https://makraz.com/fr/services/applications-mobiles",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement d'application mobile au Maroc : iOS et Android \u2014 MAKRAZ",
+      "title_len": 69,
+      "meta_description": "Applications iOS et Android, du concept \u00e0 la publication sur les stores \u2014 et aux mises \u00e0 jour qui suivent.",
+      "desc_len": 106,
+      "h1": [
+        "Applications mobiles"
+      ],
+      "h1_count": 1,
+      "word_count": 725,
+      "canonical": "https://makraz.com/fr/services/applications-mobiles",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/applications-web-saas",
+      "final_url": "https://makraz.com/fr/services/applications-web-saas",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement d'application web et SaaS sur mesure \u2014 MAKRAZ",
+      "title_len": 59,
+      "meta_description": "Plateformes m\u00e9tier, portails clients et produits SaaS : le logiciel qui fait tourner votre activit\u00e9 au quotidien.",
+      "desc_len": 113,
+      "h1": [
+        "Applications web & SaaS"
+      ],
+      "h1_count": 1,
+      "word_count": 841,
+      "canonical": "https://makraz.com/fr/services/applications-web-saas",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/audit-ingenierie",
+      "final_url": "https://makraz.com/fr/services/audit-ingenierie",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Audit technique et plan d'action \u00e0 30/60/90 jours \u2014 MAKRAZ",
+      "title_len": 58,
+      "meta_description": "Une mission courte et cadr\u00e9e : \u00e0 la fin, vous savez exactement o\u00f9 vous en \u00eates et quoi faire dans quel ordre.",
+      "desc_len": 109,
+      "h1": [
+        "Audit d'ing\u00e9nierie & plan d'action"
+      ],
+      "h1_count": 1,
+      "word_count": 697,
+      "canonical": "https://makraz.com/fr/services/audit-ingenierie",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/branding-identite",
+      "final_url": "https://makraz.com/fr/services/branding-identite",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Cr\u00e9ation d'identit\u00e9 visuelle et de charte graphique \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "Logos, chartes et refontes d'identit\u00e9 : le socle visuel sur lequel repose tout le reste de votre communication.",
+      "desc_len": 111,
+      "h1": [
+        "Branding & identit\u00e9"
+      ],
+      "h1_count": 1,
+      "word_count": 599,
+      "canonical": "https://makraz.com/fr/services/branding-identite",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/communication",
+      "final_url": "https://makraz.com/fr/services/communication",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "SEO, publicit\u00e9 en ligne et r\u00e9seaux sociaux \u2014 MAKRAZ",
+      "title_len": 51,
+      "meta_description": "\u00catre bien construit ne suffit pas. R\u00e9f\u00e9rencement, publicit\u00e9 et contenu pour que les bonnes personnes vous trouvent.",
+      "desc_len": 115,
+      "h1": [
+        "Communication"
+      ],
+      "h1_count": 1,
+      "word_count": 488,
+      "canonical": "https://makraz.com/fr/services/communication",
+      "inlinks": 2,
+      "outlinks": 14,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/conseil-accompagnement",
+      "final_url": "https://makraz.com/fr/services/conseil-accompagnement",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Conseil digital et accompagnement des \u00e9quipes \u2014 MAKRAZ",
+      "title_len": 54,
+      "meta_description": "Un regard ext\u00e9rieur exp\u00e9riment\u00e9 : arbitrer un choix, valider une direction, ou former vos \u00e9quipes.",
+      "desc_len": 98,
+      "h1": [
+        "Conseil & accompagnement"
+      ],
+      "h1_count": 1,
+      "word_count": 656,
+      "canonical": "https://makraz.com/fr/services/conseil-accompagnement",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/contenu-copywriting",
+      "final_url": "https://makraz.com/fr/services/contenu-copywriting",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "R\u00e9daction web et copywriting trilingue \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "R\u00e9daction, articles et newsletters \u2014 en fran\u00e7ais, arabe et anglais, \u00e9crits pour \u00eatre lus autant que pour \u00eatre trouv\u00e9s.",
+      "desc_len": 118,
+      "h1": [
+        "Contenu & copywriting"
+      ],
+      "h1_count": 1,
+      "word_count": 688,
+      "canonical": "https://makraz.com/fr/services/contenu-copywriting",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/cto-a-la-demande",
+      "final_url": "https://makraz.com/fr/services/cto-a-la-demande",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "CTO \u00e0 la demande \u2014 direction technique externalis\u00e9e \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "Une direction technique \u00e0 temps partiel : arbitrages d'architecture, priorit\u00e9s, recrutement \u2014 sans embaucher un CTO \u00e0 plein temps.",
+      "desc_len": 130,
+      "h1": [
+        "CTO \u00e0 la demande (Fractional CTO)"
+      ],
+      "h1_count": 1,
+      "word_count": 702,
+      "canonical": "https://makraz.com/fr/services/cto-a-la-demande",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/design",
+      "final_url": "https://makraz.com/fr/services/design",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Design UX/UI et identit\u00e9 de marque \u2014 MAKRAZ",
+      "title_len": 43,
+      "meta_description": "Des interfaces que vos utilisateurs comprennent sans explication, et une identit\u00e9 qui tient dans le temps.",
+      "desc_len": 106,
+      "h1": [
+        "Design"
+      ],
+      "h1_count": 1,
+      "word_count": 407,
+      "canonical": "https://makraz.com/fr/services/design",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/developpement",
+      "final_url": "https://makraz.com/fr/services/developpement",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement web et mobile sur mesure au Maroc \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "Applications web et mobiles, plateformes m\u00e9tier et e-commerce \u2014 construits pour \u00eatre encore l\u00e0 dans cinq ans.",
+      "desc_len": 109,
+      "h1": [
+        "D\u00e9veloppement"
+      ],
+      "h1_count": 1,
+      "word_count": 564,
+      "canonical": "https://makraz.com/fr/services/developpement",
+      "inlinks": 3,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/devops-cloud",
+      "final_url": "https://makraz.com/fr/services/devops-cloud",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "DevOps, cloud et d\u00e9ploiement continu \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "Des d\u00e9ploiements que n'importe qui dans l'\u00e9quipe peut lancer, et une infrastructure dont on conna\u00eet le co\u00fbt et l'\u00e9tat.",
+      "desc_len": 118,
+      "h1": [
+        "DevOps & Cloud"
+      ],
+      "h1_count": 1,
+      "word_count": 795,
+      "canonical": "https://makraz.com/fr/services/devops-cloud",
+      "inlinks": 12,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/direction-technique",
+      "final_url": "https://makraz.com/fr/services/direction-technique",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Direction technique externalis\u00e9e et \u00e9quipes d\u00e9di\u00e9es \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "Quand il vous manque non pas des d\u00e9veloppeurs, mais quelqu'un qui r\u00e9pond de la technique.",
+      "desc_len": 89,
+      "h1": [
+        "Direction technique & \u00e9quipes"
+      ],
+      "h1_count": 1,
+      "word_count": 469,
+      "canonical": "https://makraz.com/fr/services/direction-technique",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/e-commerce",
+      "final_url": "https://makraz.com/fr/services/e-commerce",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Cr\u00e9ation de boutique en ligne au Maroc \u2014 MAKRAZ",
+      "title_len": 47,
+      "meta_description": "Boutiques en ligne construites pour vendre puis pour grandir : catalogue, paiement, livraison et suivi des commandes.",
+      "desc_len": 117,
+      "h1": [
+        "E-commerce"
+      ],
+      "h1_count": 1,
+      "word_count": 739,
+      "canonical": "https://makraz.com/fr/services/e-commerce",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/equipe-produit-dediee",
+      "final_url": "https://makraz.com/fr/services/equipe-produit-dediee",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u00c9quipe produit d\u00e9di\u00e9e \u2014 d\u00e9veloppement, design et QA \u2014 MAKRAZ",
+      "title_len": 60,
+      "meta_description": "Une \u00e9quipe compl\u00e8te qui prend en charge votre produit de bout en bout, avec un seul responsable du r\u00e9sultat.",
+      "desc_len": 108,
+      "h1": [
+        "\u00c9quipe produit d\u00e9di\u00e9e"
+      ],
+      "h1_count": 1,
+      "word_count": 625,
+      "canonical": "https://makraz.com/fr/services/equipe-produit-dediee",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/maintenance-optimisation",
+      "final_url": "https://makraz.com/fr/services/maintenance-optimisation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Maintenance et reprise d'application existante \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "Reprendre, s\u00e9curiser et acc\u00e9l\u00e9rer une application existante \u2014 y compris quand ce n'est pas nous qui l'avons \u00e9crite.",
+      "desc_len": 115,
+      "h1": [
+        "Maintenance & optimisation"
+      ],
+      "h1_count": 1,
+      "word_count": 773,
+      "canonical": "https://makraz.com/fr/services/maintenance-optimisation",
+      "inlinks": 10,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/motion-contenu-visuel",
+      "final_url": "https://makraz.com/fr/services/motion-contenu-visuel",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Motion design et contenus visuels de campagne \u2014 MAKRAZ",
+      "title_len": 54,
+      "meta_description": "Animations, vid\u00e9os courtes et visuels de campagne : du mouvement qui sert la marque plut\u00f4t que de la d\u00e9corer.",
+      "desc_len": 109,
+      "h1": [
+        "Motion & contenu visuel"
+      ],
+      "h1_count": 1,
+      "word_count": 574,
+      "canonical": "https://makraz.com/fr/services/motion-contenu-visuel",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/mvp-lancement-rapide",
+      "final_url": "https://makraz.com/fr/services/mvp-lancement-rapide",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9veloppement de MVP : lancer vite, proprement \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "De l'id\u00e9e au premier utilisateur en quelques semaines, sans construire une dette qu'il faudra rembourser en ann\u00e9e deux.",
+      "desc_len": 119,
+      "h1": [
+        "MVP & lancement rapide"
+      ],
+      "h1_count": 1,
+      "word_count": 747,
+      "canonical": "https://makraz.com/fr/services/mvp-lancement-rapide",
+      "inlinks": 10,
+      "outlinks": 16,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/publicite-en-ligne-sea",
+      "final_url": "https://makraz.com/fr/services/publicite-en-ligne-sea",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Publicit\u00e9 en ligne : Google Ads, Meta et TikTok \u2014 MAKRAZ",
+      "title_len": 56,
+      "meta_description": "Google Ads, Meta, TikTok : ciblage, cr\u00e9ation et tests \u2014 des campagnes jug\u00e9es sur les demandes, pas sur les clics.",
+      "desc_len": 113,
+      "h1": [
+        "Publicit\u00e9 en ligne (SEA)"
+      ],
+      "h1_count": 1,
+      "word_count": 664,
+      "canonical": "https://makraz.com/fr/services/publicite-en-ligne-sea",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/referencement-naturel-seo",
+      "final_url": "https://makraz.com/fr/services/referencement-naturel-seo",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "R\u00e9f\u00e9rencement naturel (SEO) au Maroc \u2014 MAKRAZ",
+      "title_len": 45,
+      "meta_description": "Audit technique, contenu et autorit\u00e9 : \u00eatre trouv\u00e9 par ceux qui cherchent d\u00e9j\u00e0 ce que vous vendez.",
+      "desc_len": 98,
+      "h1": [
+        "R\u00e9f\u00e9rencement naturel (SEO)"
+      ],
+      "h1_count": 1,
+      "word_count": 702,
+      "canonical": "https://makraz.com/fr/services/referencement-naturel-seo",
+      "inlinks": 8,
+      "outlinks": 15,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/reseaux-sociaux",
+      "final_url": "https://makraz.com/fr/services/reseaux-sociaux",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Community management et r\u00e9seaux sociaux \u2014 MAKRAZ",
+      "title_len": 48,
+      "meta_description": "Calendriers \u00e9ditoriaux, animation et suivi : une pr\u00e9sence r\u00e9guli\u00e8re et tenable, plut\u00f4t qu'un mois d'enthousiasme.",
+      "desc_len": 113,
+      "h1": [
+        "R\u00e9seaux sociaux"
+      ],
+      "h1_count": 1,
+      "word_count": 635,
+      "canonical": "https://makraz.com/fr/services/reseaux-sociaux",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/sites-internet",
+      "final_url": "https://makraz.com/fr/services/sites-internet",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Cr\u00e9ation de site web au Maroc \u2014 MAKRAZ",
+      "title_len": 38,
+      "meta_description": "Sites vitrines et institutionnels : rapides, tenus \u00e0 jour, et pens\u00e9s pour transformer une visite en prise de contact.",
+      "desc_len": 117,
+      "h1": [
+        "Cr\u00e9ation de site web au Maroc"
+      ],
+      "h1_count": 1,
+      "word_count": 795,
+      "canonical": "https://makraz.com/fr/services/sites-internet",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/strategie-digitale",
+      "final_url": "https://makraz.com/fr/services/strategie-digitale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Strat\u00e9gie digitale et positionnement de marque \u2014 MAKRAZ",
+      "title_len": 55,
+      "meta_description": "Positionnement, voix de marque et plan de communication : d\u00e9cider avant de produire, ou ne rien produire.",
+      "desc_len": 105,
+      "h1": [
+        "Strat\u00e9gie digitale"
+      ],
+      "h1_count": 1,
+      "word_count": 653,
+      "canonical": "https://makraz.com/fr/services/strategie-digitale",
+      "inlinks": 8,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://makraz.com/fr/services/ux-ui-design",
+      "final_url": "https://makraz.com/fr/services/ux-ui-design",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "UX/UI design d'interfaces et de produits \u2014 MAKRAZ",
+      "title_len": 49,
+      "meta_description": "Recherche utilisateur, wireframes et design visuel \u2014 des interfaces ancr\u00e9es dans votre logique m\u00e9tier, pas dans une tendance.",
+      "desc_len": 125,
+      "h1": [
+        "UX / UI design"
+      ],
+      "h1_count": 1,
+      "word_count": 618,
+      "canonical": "https://makraz.com/fr/services/ux-ui-design",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

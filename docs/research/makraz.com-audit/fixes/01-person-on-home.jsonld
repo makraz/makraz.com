@@ -1,0 +1,9 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://makraz.com/#hamza-makraz",
+  "name": "Hamza Makraz",
+  "image": "https://makraz.com/hamza-makraz.jpg",
+  "url": "https://makraz.com/fr/a-propos",
+  "worksFor": { "@id": "https://makraz.com/#organization" }
+}

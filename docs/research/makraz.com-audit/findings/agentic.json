@@ -1,0 +1,40 @@
+{
+ "category": "AI Search Readiness",
+ "lighthouse_agentic": "unavailable (PSI 429)",
+ "agent_ux": {
+  "score": 96,
+  "status": "complete"
+ },
+ "findings": [
+  {
+   "title": "WebMCP uses navigator.modelContext only",
+   "severity": "P2",
+   "description": "document.modelContext not used; draft spec checked 2026-09-23",
+   "recommendation": "Feature-detect both entry points; verify tools via Lighthouse webmcp-registered-tools"
+  },
+  {
+   "title": "No Content-Signal in robots.txt",
+   "severity": "P2",
+   "description": "Single * group, no AI preference stated (draft, not enforcement)",
+   "recommendation": "Add Content-Signal line per fixes/03-robots-or-llms.txt after policy decision"
+  },
+  {
+   "title": "Markdown content negotiation absent",
+   "severity": "P3",
+   "description": "Accept: text/markdown returns HTML; .md siblings exist",
+   "recommendation": "Optional: negotiate or add Vary: Accept"
+  },
+  {
+   "title": "Contact form gated by Turnstile",
+   "severity": "P3",
+   "description": "Agents cannot submit; email/WhatsApp available",
+   "recommendation": "Keep; surface direct contact in skills file"
+  },
+  {
+   "title": "Lighthouse Agentic fraction unavailable",
+   "severity": "P3",
+   "description": "PSI quota exhausted",
+   "recommendation": "Re-run with API key"
+  }
+ ]
+}

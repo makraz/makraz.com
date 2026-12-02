@@ -1,0 +1,15 @@
+{
+ "supplementary": {"visual_mobile": {
+  "viewport_meta": true, "horizontal_scroll": false, "base_font_px": 16,
+  "touch_targets_aa_24px": true, "touch_targets_48px_guideline": false,
+  "rtl_ar_correct": true, "overlaps": 0, "text_overflow": 0, "sandbox": true,
+  "images_score": 90,
+  "pages": ["/fr","/ar","/en/services/development","/fr/portfolio/palmarena","/fr/a-propos"]}},
+ "findings": [
+  {"id":"V1","severity":"medium","effort":"S","surface":"/en/services/development, /fr/portfolio/palmarena, /fr/a-propos (mobile)","evidence":"screenshots/en_services_development_mobile.png, fr_portfolio_palmarena_mobile.png: no CTA above fold","verify":"CTA link to contact visible at 375x812 without scroll"},
+  {"id":"V2","severity":"low","effort":"S","surface":"header","evidence":"screenshots/*_mobile.png: 40px controls, under 48px guideline (AA 24px passes)","verify":"controls >=44px"},
+  {"id":"V3","severity":"low","effort":"S","surface":"header lang switcher","evidence":"screenshots/en_services_development_mobile.png: shows only 'AR'","verify":"aria-label with full language name, lang attr"},
+  {"id":"V4","severity":"low","effort":"S","surface":"/fr/a-propos","evidence":"/hamza-makraz.jpg in public/, no srcset, max-age=0","verify":"Astro Image webp + immutable cache"},
+  {"id":"V5","severity":"info","effort":"S","surface":"header/footer logo","evidence":"img lacks width/height attrs","verify":"attrs present"}
+ ]
+}

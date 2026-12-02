@@ -1,0 +1,668 @@
+{
+ "data_source": "WebSearch",
+ "queries_run": 10,
+ "measured_metrics": false,
+ "note": "No GSC/DataForSEO; volumes, difficulty and positions are null; est_difficulty is qualitative from SERP composition. Live PAA hidden by WebSearch: questions are question-mining fallback (inferred/forum), not live_serp_paa. Autocomplete not used (no user consent). WebSearch summaries are model-generated; vendor price figures unverified.",
+ "keyword_opportunities": [
+  {
+   "keyword": "agence développement web Maroc sur mesure",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories (Clutch/Sortlist/GoodFirms) + agency pages",
+   "recommended_action": "Optimise /developpement title/H1; add proof, stack, pricing ranges",
+   "target_url": "https://makraz.com/fr/services/developpement",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "création site web Maroc",
+   "cluster": "websites",
+   "intent": "commercial/transactional",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories (Clutch/Sortlist/GoodFirms) + agency pages, Avito ads",
+   "recommended_action": "Add price ranges, timeline, FAQ + FAQPage schema",
+   "target_url": "https://makraz.com/fr/services/sites-internet",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "combien coûte un site web au Maroc",
+   "cluster": "websites",
+   "intent": "informational/commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "agency blog guides (Kolonell), HubSpot",
+   "recommended_action": "New cost guide with MAD ranges (FR, EN)",
+   "target_url": "NEW /fr/blog/cout-site-web-maroc",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "création boutique en ligne Maroc",
+   "cluster": "e-commerce",
+   "intent": "commercial",
+   "est_difficulty": "medium-high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories (Clutch/Sortlist/GoodFirms) + agency pages, Shopify/Hostinger builders",
+   "recommended_action": "Add Morocco specifics: CMI payment, COD, local carriers",
+   "target_url": "https://makraz.com/fr/services/e-commerce",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "prix boutique en ligne Maroc",
+   "cluster": "e-commerce",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "Avito ads, agency price pages",
+   "recommended_action": "New e-commerce cost page/guide",
+   "target_url": "NEW /fr/blog/prix-boutique-en-ligne-maroc",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "développement application mobile Maroc",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories (Clutch/Sortlist/GoodFirms) + agency pages",
+   "recommended_action": "Add React Native/Flutter vs native angle, cost, case",
+   "target_url": "https://makraz.com/fr/services/applications-mobiles",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "coût application mobile Maroc",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "agency blog guides",
+   "recommended_action": "New cost guide (MVP mobile + back-office)",
+   "target_url": "NEW /fr/blog/cout-application-mobile-maroc",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "développement MVP startup Maroc",
+   "cluster": "mvp",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "agency guides (Kolonell), Fiverr",
+   "recommended_action": "Strengthen MVP service page; link to blog post",
+   "target_url": "https://makraz.com/fr/services/mvp-lancement-rapide",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "budget MVP SaaS Maroc dirhams",
+   "cluster": "mvp",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "niche agency guides",
+   "recommended_action": "New guide with MAD budget and timeline",
+   "target_url": "NEW /fr/blog/budget-mvp-saas-maroc",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "développement SaaS sur mesure Maroc",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "agency guides",
+   "recommended_action": "Optimise SaaS page, add multi-tenant/billing proof",
+   "target_url": "https://makraz.com/fr/services/applications-web-saas",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "CTO à la demande Maroc",
+   "cluster": "leadership",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "mostly non-Moroccan results; no local provider seen",
+   "recommended_action": "Own the term: FR+EN page, rate model, when-to-hire guide",
+   "target_url": "https://makraz.com/fr/services/cto-a-la-demande",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "CTO externalisé / DSI temps partagé Maroc",
+   "cluster": "leadership",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "no local result seen",
+   "recommended_action": "Add synonyms to H1/H2 of CTO page",
+   "target_url": "https://makraz.com/fr/services/cto-a-la-demande",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "fractional CTO Morocco",
+   "cluster": "leadership",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "generic global guides",
+   "recommended_action": "Optimise EN page; add Morocco/nearshore angle",
+   "target_url": "https://makraz.com/en/services/fractional-cto",
+   "language": "en",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "équipe produit dédiée / dedicated team Maroc nearshore",
+   "cluster": "dedicated",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "Clutch profiles (1K Bytes etc.)",
+   "recommended_action": "Add nearshore/timezone/pricing section",
+   "target_url": "https://makraz.com/en/services/dedicated-product-team",
+   "language": "en",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "agence SEO Maroc",
+   "cluster": "seo",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "low-medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories (Clutch/Sortlist/GoodFirms) + agency pages, GoodFirms, Kerix",
+   "recommended_action": "Do not chase head term; target multilingual SEO niche",
+   "target_url": "https://makraz.com/fr/services/referencement-naturel-seo",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "SEO multilingue Maroc français arabe",
+   "cluster": "seo",
+   "intent": "informational/commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "none dominant seen",
+   "recommended_action": "Promote existing post; link from SEO service",
+   "target_url": "https://makraz.com/fr/blog/seo-multilingue-maroc",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "site vitrine ou plateforme sur mesure",
+   "cluster": "websites",
+   "intent": "informational",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "generic",
+   "recommended_action": "Keep post; add internal links to services",
+   "target_url": "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "software development company Morocco nearshore",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "Clutch, TechBehemoths",
+   "recommended_action": "EN landing angle for EU nearshore buyers",
+   "target_url": "https://makraz.com/en/services/development",
+   "language": "en",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "mobile app development Morocco",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "Clutch, Sortlist, TechBehemoths",
+   "recommended_action": "Optimise EN page with proof and FAQ",
+   "target_url": "https://makraz.com/en/services/mobile-apps",
+   "language": "en",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "تطوير تطبيقات ومواقع المغرب",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "Clutch, Avito, freelancer profiles; few Arabic agency pages",
+   "recommended_action": "Strengthen AR service pages with native Arabic copy",
+   "target_url": "https://makraz.com/ar/services/development",
+   "language": "ar",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "إنشاء موقع إلكتروني بالمغرب",
+   "cluster": "websites",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "directories",
+   "recommended_action": "Add AR pricing/FAQ content",
+   "target_url": "https://makraz.com/ar/services/websites",
+   "language": "ar",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "reprise / maintenance application existante Maroc",
+   "cluster": "maintenance",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "no clear leader seen",
+   "recommended_action": "Add rescue/takeover case + checklist",
+   "target_url": "https://makraz.com/fr/services/maintenance-optimisation",
+   "language": "fr",
+   "data_source": "WebSearch"
+  },
+  {
+   "keyword": "audit technique application 30 60 90 jours",
+   "cluster": "audit",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not measured",
+   "serp_features": "not assessed",
+   "recommended_action": "Promote as productized audit offer",
+   "target_url": "https://makraz.com/fr/services/audit-ingenierie",
+   "language": "fr",
+   "data_source": "WebSearch"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "Combien coûte un site vitrine au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "NEW cost guide",
+   "serp_format": "guide + table",
+   "language": "fr"
+  },
+  {
+   "question": "Combien de temps pour créer un site web ? (2-4 semaines selon agences)",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "https://makraz.com/fr/services/sites-internet",
+   "serp_format": "FAQ",
+   "language": "fr"
+  },
+  {
+   "question": "Combien coûte un MVP d'application au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://makraz.com/fr/services/mvp-lancement-rapide",
+   "serp_format": "guide",
+   "language": "fr"
+  },
+  {
+   "question": "Combien coûte une application mobile au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://makraz.com/fr/services/applications-mobiles",
+   "serp_format": "guide",
+   "language": "fr"
+  },
+  {
+   "question": "No-code ou sur mesure pour un MVP ?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "blog mvp post",
+   "serp_format": "comparison",
+   "language": "fr"
+  },
+  {
+   "question": "Shopify, WooCommerce ou sur mesure au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://makraz.com/fr/services/e-commerce",
+   "serp_format": "comparison",
+   "language": "fr"
+  },
+  {
+   "question": "Quels moyens de paiement (CMI, COD) pour une boutique marocaine ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://makraz.com/fr/services/e-commerce",
+   "serp_format": "FAQ",
+   "language": "fr"
+  },
+  {
+   "question": "Qu'est-ce qu'un CTO à la demande et quand en recruter un ?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "https://makraz.com/fr/services/cto-a-la-demande",
+   "serp_format": "definition + guide",
+   "language": "fr"
+  },
+  {
+   "question": "Comment choisir une agence web au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "NEW guide (note: fr slug choisir-agence currently holds MVP post)",
+   "serp_format": "listicle",
+   "language": "fr"
+  },
+  {
+   "question": "Comment être trouvé en français, arabe et anglais sur Google ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "yes",
+   "target_url": "https://makraz.com/fr/blog/seo-multilingue-maroc",
+   "serp_format": "guide",
+   "language": "fr"
+  },
+  {
+   "question": "Quelles aides (Innov Invest, Maroc PME) pour financer un projet digital ?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "NEW guide",
+   "serp_format": "guide",
+   "language": "fr"
+  },
+  {
+   "question": "Qui détient le code source après la livraison ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "decision",
+   "answered_on_site": "no",
+   "target_url": "contact/services FAQ",
+   "serp_format": "FAQ",
+   "language": "fr"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Recurring organic/directory-adjacent results on the 10 WebSearch queries; Moroccan agencies with own sites and content on target terms. Verify live before acting; not fetched.",
+  "competitors": [
+   {
+    "name": "Kolonell (Casablanca; kolonell.com)",
+    "seen_for": "site cost, MVP cost, SaaS, e-commerce guides",
+    "notes": [
+     "Dozens of localized MAD price/timeline guides per niche and city (FR+EN)",
+     "Pricing clarity: explicit MAD ranges",
+     "Proof: no case studies observed in results",
+     "Strength: programmatic long-tail on cost queries"
+    ]
+   },
+   {
+    "name": "Digital Nova (Casablanca)",
+    "seen_for": "mobile apps, custom web dev (Clutch, Sortlist)",
+    "notes": [
+     "Directory reviews give third-party proof",
+     "No-code/low-code focus, 1-2 month delivery stated",
+     "Present across Clutch/Sortlist profiles"
+    ]
+   },
+   {
+    "name": "1K Bytes / Codingart / Agadir Concept (Tangier/Agadir)",
+    "seen_for": "custom software, dedicated teams, SaaS",
+    "notes": [
+     "Clutch profiles with reviews",
+     "1K Bytes: dedicated teams + 2-3 week discovery phase",
+     "Agadir Concept: min project size listed"
+    ]
+   }
+  ],
+  "makraz_vs": {
+   "landing_pages": "Strong: ~20 service pages x3 languages, but no pricing/cost pages and no city pages",
+   "depth": "6 blog posts, 3 of 6 off-ICP developer-tool topics (Claude Code, ddev, Kiri vs OrbStack)",
+   "proof": "4 case studies; no third-party review profiles seen (Clutch/Sortlist/Google)",
+   "schema": "Not assessed here; see schema findings",
+   "pricing_clarity": "None published vs. competitors giving MAD ranges",
+   "assets": "No calculator or cost tool"
+  }
+ },
+ "content_gaps": [
+  {
+   "topic": "Website cost in Morocco (MAD ranges)",
+   "gap_type": "commercial/pricing",
+   "funnel_stage": "consideration",
+   "why_it_matters": "High-intent query; competitors publish ranges, MAKRAZ does not",
+   "recommended_format": "Guide + table, FR then EN/AR",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "MVP / SaaS / mobile app budget and timeline in MAD",
+   "gap_type": "commercial/pricing",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Core offer; competitors dominate long-tail cost queries",
+   "recommended_format": "3 guides or one hub with calculator",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Fractional CTO in Morocco",
+   "gap_type": "uncontested niche",
+   "funnel_stage": "awareness/consideration",
+   "why_it_matters": "No Moroccan provider surfaced; chance to own term",
+   "recommended_format": "Pillar guide + service page tuning",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "E-commerce for Morocco (CMI, COD, carriers, Shopify vs custom)",
+   "gap_type": "commercial",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Localization is a differentiator; no source found covering it",
+   "recommended_format": "Guide + FAQ",
+   "priority": "medium",
+   "effort": "medium"
+  },
+  {
+   "topic": "How to choose a web agency in Morocco",
+   "gap_type": "commercial comparison",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Evaluation-stage; fr slug choisir-agence is unused by content",
+   "recommended_format": "Checklist guide",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Third-party proof (Clutch/Sortlist/Google reviews)",
+   "gap_type": "trust",
+   "funnel_stage": "decision",
+   "why_it_matters": "Competitors rank via directory profiles",
+   "recommended_format": "Profiles + review collection",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Arabic commercial content",
+   "gap_type": "language",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Few agencies publish native Arabic pages; AR pages exist but no AR blog depth",
+   "recommended_format": "Native AR guides",
+   "priority": "medium",
+   "effort": "high"
+  },
+  {
+   "topic": "Funding aids (Innov Invest, Maroc PME)",
+   "gap_type": "informational",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Startup-targeted, reduces budget objection",
+   "recommended_format": "Guide",
+   "priority": "low",
+   "effort": "medium"
+  }
+ ],
+ "hub_spoke": {
+  "note": "Site has blog (6 posts) and service pillars. Existing posts: multilingual SEO, MVP, vitrine vs platform, Claude Code skills, ddev-claude, Kiri vs OrbStack.",
+  "hubs": [
+   {
+    "hub": "https://makraz.com/fr/services/sites-internet",
+    "spokes": [
+     "cout-site-web-maroc (new)",
+     "vitrine-ou-plateforme (exists)",
+     "choisir-agence-web-maroc (new)",
+     "seo-multilingue-maroc (exists)"
+    ]
+   },
+   {
+    "hub": "https://makraz.com/fr/services/mvp-lancement-rapide",
+    "spokes": [
+     "mvp-without-technical-debt (exists)",
+     "budget-mvp-saas-maroc (new)",
+     "cout-application-mobile-maroc (new)",
+     "no-code-vs-sur-mesure (new)"
+    ]
+   },
+   {
+    "hub": "https://makraz.com/fr/services/cto-a-la-demande",
+    "spokes": [
+     "quand-recruter-un-cto-a-temps-partage (new)",
+     "audit-ingenierie link",
+     "equipe-produit-dediee link"
+    ]
+   },
+   {
+    "hub": "https://makraz.com/fr/services/e-commerce",
+    "spokes": [
+     "prix-boutique-en-ligne-maroc (new)",
+     "paiement-cmi-cod-maroc (new)",
+     "shopify-vs-sur-mesure (new)"
+    ]
+   },
+   {
+    "hub": "/blog (dev-tools)",
+    "spokes": [
+     "claude-code-skills",
+     "ddev-claude",
+     "kiri-vs-orbstack"
+    ],
+    "note": "Off-ICP for buyers; keep as engineering-credibility cluster, link to dedicated-team/CTO pages, do not make it primary content investment"
+   }
+  ],
+  "cannibalization": [
+   "FR blog slug choisir-agence has title of the MVP post (slug/title mismatch; EN/AR slugs differ)",
+   "services/development vs web-apps-saas vs websites vs mobile-apps overlap on 'développement web sur mesure': keep development as umbrella hub, differentiate H1s",
+   "services/design vs ux-ui-design and technical-leadership vs cto-a-la-demande vs dedicated team: near-duplicate titles, differentiate intent",
+   "FR homepage title says 'Agence de communication' while EN says 'Digital agency'; misaligned with software positioning"
+  ],
+  "internal_links": "Each new spoke links to its hub; each hub links back; cross-link MVP<->CTO<->dedicated team."
+ }
+}

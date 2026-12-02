@@ -1,0 +1,61 @@
+{
+  "target": "https://makraz.com",
+  "robots_url": "https://makraz.com/robots.txt",
+  "declared": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://makraz.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://makraz.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://makraz.com/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null
+}

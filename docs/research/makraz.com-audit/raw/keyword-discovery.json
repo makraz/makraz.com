@@ -1,0 +1,2312 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "au maroc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 13,
+      "relevance_score": 191.25,
+      "cluster": "au",
+      "urls": [
+        "https://makraz.com/fr",
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/mentions-legales",
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/services/applications-mobiles",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "keyword": "claude code",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 21,
+      "doc_frequency": 6,
+      "relevance_score": 120.0,
+      "cluster": "code",
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ]
+    },
+    {
+      "keyword": "morocco makraz",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 87.75,
+      "cluster": "makraz",
+      "urls": [
+        "https://makraz.com/ar/portfolio/phpmorocco",
+        "https://makraz.com/en/about",
+        "https://makraz.com/en/blog",
+        "https://makraz.com/en/contact",
+        "https://makraz.com/en/portfolio/phpmorocco",
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/websites",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "au maroc makraz",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 66.41,
+      "cluster": "makraz",
+      "urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "keyword": "maroc makraz",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 57.75,
+      "cluster": "makraz",
+      "urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "keyword": "ux ui",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 6,
+      "relevance_score": 57.5,
+      "cluster": "ux",
+      "urls": [
+        "https://makraz.com/ar/services/design",
+        "https://makraz.com/ar/services/ux-ui-design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ]
+    },
+    {
+      "keyword": "\u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 5,
+      "relevance_score": 41.62,
+      "cluster": "\u0645\u062d\u0631\u0643\u0627\u062a",
+      "urls": [
+        "https://makraz.com/ar/blog",
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ]
+    },
+    {
+      "keyword": "kiri vs orbstack",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 40.25,
+      "cluster": "vs",
+      "urls": [
+        "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ]
+    },
+    {
+      "keyword": "ui design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 4,
+      "relevance_score": 40.0,
+      "cluster": "design",
+      "urls": [
+        "https://makraz.com/ar/services/ux-ui-design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ]
+    },
+    {
+      "keyword": "ddev claude",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 39.38,
+      "cluster": "ddev",
+      "urls": [
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ]
+    },
+    {
+      "keyword": "ux ui design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 39.1,
+      "cluster": "design",
+      "urls": [
+        "https://makraz.com/ar/services/ux-ui-design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ]
+    },
+    {
+      "keyword": "en ligne",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 4,
+      "relevance_score": 38.0,
+      "cluster": "en",
+      "urls": [
+        "https://makraz.com/fr/services",
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ]
+    },
+    {
+      "keyword": "matt pocock",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 36.75,
+      "cluster": "pocock",
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ]
+    },
+    {
+      "keyword": "kiri vs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 35.0,
+      "cluster": "vs",
+      "urls": [
+        "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ]
+    },
+    {
+      "keyword": "vs orbstack",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 35.0,
+      "cluster": "vs",
+      "urls": [
+        "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ]
+    },
+    {
+      "keyword": "\u0628\u0627\u0644\u0645\u063a\u0631\u0628 makraz",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 33.75,
+      "cluster": "makraz",
+      "urls": [
+        "https://makraz.com/ar/blog",
+        "https://makraz.com/ar/contact",
+        "https://makraz.com/ar/services/development",
+        "https://makraz.com/ar/services/e-commerce",
+        "https://makraz.com/ar/services/websites"
+      ]
+    },
+    {
+      "keyword": "palmarena soccer club",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 33.21,
+      "cluster": "soccer",
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ]
+    },
+    {
+      "keyword": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 31.19,
+      "cluster": "\u0645\u062d\u0631\u0643\u0627\u062a",
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ]
+    },
+    {
+      "keyword": "palmarena soccer",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 28.88,
+      "cluster": "soccer",
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ]
+    },
+    {
+      "keyword": "soccer club",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 28.88,
+      "cluster": "soccer",
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ]
+    },
+    {
+      "keyword": "development in morocco",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "morocco",
+      "urls": [
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/mobile-apps",
+        "https://makraz.com/en/services/websites"
+      ]
+    },
+    {
+      "keyword": "\u00e9tude de cas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "de",
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 27.12,
+      "cluster": "\u0645\u062d\u0631\u0643\u0627\u062a",
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ]
+    },
+    {
+      "keyword": "claude code skills",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 26.16,
+      "cluster": "code",
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ]
+    },
+    {
+      "keyword": "fractional cto",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 25.38,
+      "cluster": "fractional",
+      "urls": [
+        "https://makraz.com/ar/services/fractional-cto",
+        "https://makraz.com/en/services/fractional-cto",
+        "https://makraz.com/fr/services/cto-a-la-demande"
+      ]
+    },
+    {
+      "keyword": "technical leadership",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 24.5,
+      "cluster": "technical",
+      "urls": [
+        "https://makraz.com/ar/services/technical-leadership",
+        "https://makraz.com/en/services/fractional-cto",
+        "https://makraz.com/en/services/technical-leadership"
+      ]
+    },
+    {
+      "keyword": "case study",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "study",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/en/portfolio/farblieferant",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "de cas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "de",
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "\u00e9tude de",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "de",
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "\u062f\u0631\u0627\u0633\u0629",
+      "urls": [
+        "https://makraz.com/ar/portfolio/aya",
+        "https://makraz.com/ar/portfolio/farblieferant",
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/ar/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "keyword": "google ads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 23.62,
+      "cluster": "google",
+      "urls": [
+        "https://makraz.com/ar/services/online-advertising-sea",
+        "https://makraz.com/en/services/online-advertising-sea",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ]
+    },
+    {
+      "keyword": "code skills",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 22.75,
+      "cluster": "code",
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ]
+    },
+    {
+      "keyword": "social media",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 21.88,
+      "cluster": "social",
+      "urls": [
+        "https://makraz.com/ar/services/social-media",
+        "https://makraz.com/en/services/communication",
+        "https://makraz.com/en/services/social-media"
+      ]
+    },
+    {
+      "keyword": "sur mesure",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 20.12,
+      "cluster": "sur",
+      "urls": [
+        "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+        "https://makraz.com/fr/services/applications-web-saas",
+        "https://makraz.com/fr/services/developpement"
+      ]
+    },
+    {
+      "keyword": "devops cloud",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 19.25,
+      "cluster": "devops",
+      "urls": [
+        "https://makraz.com/ar/services/devops-cloud",
+        "https://makraz.com/en/services/devops-cloud",
+        "https://makraz.com/fr/services/devops-cloud"
+      ]
+    },
+    {
+      "keyword": "digital strategy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 19.25,
+      "cluster": "digital",
+      "urls": [
+        "https://makraz.com/ar/services/digital-strategy",
+        "https://makraz.com/en/blog",
+        "https://makraz.com/en/services/digital-strategy"
+      ]
+    },
+    {
+      "keyword": "maintenance optimisation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 19.25,
+      "cluster": "optimisation",
+      "urls": [
+        "https://makraz.com/ar/services/maintenance-optimisation",
+        "https://makraz.com/en/services/maintenance-optimisation",
+        "https://makraz.com/fr/services/maintenance-optimisation"
+      ]
+    },
+    {
+      "keyword": "alaoui el hadari",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.97,
+      "cluster": "hadari",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "aya alaoui el",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.97,
+      "cluster": "aya",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "cabinet aya alaoui",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.97,
+      "cluster": "aya",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "web et",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 18.38,
+      "cluster": "et",
+      "urls": [
+        "https://makraz.com/fr/services/applications-web-saas",
+        "https://makraz.com/fr/services/contenu-copywriting",
+        "https://makraz.com/fr/services/developpement"
+      ]
+    },
+    {
+      "keyword": "soccer club makraz",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "makraz",
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ]
+    },
+    {
+      "keyword": "direction technique",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 18.0,
+      "cluster": "technique",
+      "urls": [
+        "https://makraz.com/fr/services/cto-a-la-demande",
+        "https://makraz.com/fr/services/direction-technique"
+      ]
+    },
+    {
+      "keyword": "online advertising",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 16.62,
+      "cluster": "online",
+      "urls": [
+        "https://makraz.com/ar/services/online-advertising-sea",
+        "https://makraz.com/en/services/communication",
+        "https://makraz.com/en/services/online-advertising-sea"
+      ]
+    },
+    {
+      "keyword": "legal notice",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "notice",
+      "urls": [
+        "https://makraz.com/ar/legal-notice",
+        "https://makraz.com/en/legal-notice"
+      ]
+    },
+    {
+      "keyword": "alaoui el",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "el",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "aya alaoui",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "aya",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "cabinet aya",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "aya",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "el hadari",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "hadari",
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ]
+    },
+    {
+      "keyword": "dedicated product team",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.39,
+      "cluster": "team",
+      "urls": [
+        "https://makraz.com/ar/services/dedicated-product-team",
+        "https://makraz.com/en/services/dedicated-product-team"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does au maroc work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr",
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/mentions-legales",
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/services/applications-mobiles",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "What is au maroc?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr",
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/mentions-legales",
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/services/applications-mobiles",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "How does morocco makraz work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/portfolio/phpmorocco",
+        "https://makraz.com/en/about",
+        "https://makraz.com/en/blog",
+        "https://makraz.com/en/contact",
+        "https://makraz.com/en/portfolio/phpmorocco",
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/websites",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "question": "What is morocco makraz?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/portfolio/phpmorocco",
+        "https://makraz.com/en/about",
+        "https://makraz.com/en/blog",
+        "https://makraz.com/en/contact",
+        "https://makraz.com/en/portfolio/phpmorocco",
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/websites",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ]
+    },
+    {
+      "question": "How does au maroc makraz work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "How does maroc makraz work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "What is au maroc makraz?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "What is maroc makraz?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ]
+    },
+    {
+      "question": "How does claude code work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ]
+    },
+    {
+      "question": "How does ux ui work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/services/design",
+        "https://makraz.com/ar/services/ux-ui-design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ]
+    },
+    {
+      "question": "What is claude code?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ]
+    },
+    {
+      "question": "What is ux ui?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/services/design",
+        "https://makraz.com/ar/services/ux-ui-design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ]
+    },
+    {
+      "question": "How does \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog",
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ]
+    },
+    {
+      "question": "What is \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog",
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ]
+    },
+    {
+      "question": "How does kiri vs orbstack work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ]
+    },
+    {
+      "question": "What is kiri vs orbstack?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/ar/blog/kiri-vs-orbstack",
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ]
+    },
+    {
+      "question": "What we learn while building.?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://makraz.com/en/blog"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "au maroc",
+      "page_count": 10,
+      "urls": [
+        "https://makraz.com/fr",
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/applications-mobiles",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "morocco makraz",
+      "page_count": 9,
+      "urls": [
+        "https://makraz.com/ar/portfolio/phpmorocco",
+        "https://makraz.com/en/about",
+        "https://makraz.com/en/blog",
+        "https://makraz.com/en/contact",
+        "https://makraz.com/en/portfolio/phpmorocco",
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/websites",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "au maroc makraz",
+      "page_count": 7,
+      "urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maroc makraz",
+      "page_count": 7,
+      "urls": [
+        "https://makraz.com/fr/a-propos",
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/contact",
+        "https://makraz.com/fr/services/developpement",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/referencement-naturel-seo",
+        "https://makraz.com/fr/services/sites-internet"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "claude code",
+      "page_count": 6,
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ux ui",
+      "page_count": 5,
+      "urls": [
+        "https://makraz.com/ar/services/design",
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0628\u0627\u0644\u0645\u063a\u0631\u0628 makraz",
+      "page_count": 5,
+      "urls": [
+        "https://makraz.com/ar/blog",
+        "https://makraz.com/ar/contact",
+        "https://makraz.com/ar/services/development",
+        "https://makraz.com/ar/services/e-commerce",
+        "https://makraz.com/ar/services/websites"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "case study",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/en/portfolio/farblieferant",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "de cas",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "development in morocco",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/e-commerce",
+        "https://makraz.com/en/services/mobile-apps",
+        "https://makraz.com/en/services/websites"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "en ligne",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/fr/services",
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u00e9tude de",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u00e9tude de cas",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/fr/portfolio/aya",
+        "https://makraz.com/fr/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062f\u0631\u0627\u0633\u0629 \u062d\u0627\u0644\u0629",
+      "page_count": 4,
+      "urls": [
+        "https://makraz.com/ar/portfolio/aya",
+        "https://makraz.com/ar/portfolio/farblieferant",
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/ar/portfolio/phpmorocco"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "club makraz",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ddev claude",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/en/blog/ddev-claude",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u00e9veloppement web",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/fr/blog",
+        "https://makraz.com/fr/services",
+        "https://makraz.com/fr/services/developpement"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "farblieferant makraz",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/farblieferant",
+        "https://makraz.com/en/portfolio/farblieferant",
+        "https://makraz.com/fr/portfolio/farblieferant"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "fractional cto",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/services/fractional-cto",
+        "https://makraz.com/en/services/fractional-cto",
+        "https://makraz.com/fr/services/cto-a-la-demande"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "google ads",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/services/online-advertising-sea",
+        "https://makraz.com/en/services/online-advertising-sea",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "matt pocock",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/en/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "palmarena soccer",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "palmarena soccer club",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "soccer club",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "soccer club makraz",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/portfolio/palmarena",
+        "https://makraz.com/en/portfolio/palmarena",
+        "https://makraz.com/fr/portfolio/palmarena"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sur mesure",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/fr/blog/vitrine-ou-plateforme",
+        "https://makraz.com/fr/services/applications-web-saas",
+        "https://makraz.com/fr/services/developpement"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ui design",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ux ui design",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/en/services/design",
+        "https://makraz.com/en/services/ux-ui-design",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "web et",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/fr/services/applications-web-saas",
+        "https://makraz.com/fr/services/contenu-copywriting",
+        "https://makraz.com/fr/services/developpement"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062a\u062d\u0633\u064a\u0646 \u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0645\u062d\u0631\u0643\u0627\u062a \u0627\u0644\u0628\u062d\u062b",
+      "page_count": 3,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/communication",
+        "https://makraz.com/ar/services/seo"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "alaoui el",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "alaoui el hadari",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "android makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/mobile-apps",
+        "https://makraz.com/fr/services/applications-mobiles"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "aya alaoui",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "aya alaoui el",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "brand identity",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/branding-identity",
+        "https://makraz.com/en/services/design"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "cabinet aya",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cabinet aya alaoui",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "communication makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services",
+        "https://makraz.com/fr/services"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "content makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/content-copywriting",
+        "https://makraz.com/en/services/motion-visual-content"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "cr\u00e9ation de",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/e-commerce",
+        "https://makraz.com/fr/services/sites-internet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "custom web",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/development",
+        "https://makraz.com/en/services/web-apps-saas"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ddev makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/ddev-claude",
+        "https://makraz.com/fr/blog/ddev-claude"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "de marque",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/strategie-digitale"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "de marque makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/strategie-digitale"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "design et",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/equipe-produit-dediee",
+        "https://makraz.com/fr/services/motion-contenu-visuel"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "devops cloud",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/devops-cloud",
+        "https://makraz.com/fr/services/devops-cloud"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "direction technique",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/cto-a-la-demande",
+        "https://makraz.com/fr/services/direction-technique"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "direction technique externalis\u00e9e",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/cto-a-la-demande",
+        "https://makraz.com/fr/services/direction-technique"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "d\u00e9veloppement application",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/applications-mobiles",
+        "https://makraz.com/fr/services/applications-web-saas"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "el hadari",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "el hadari makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "et de",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/branding-identite",
+        "https://makraz.com/fr/services/ux-ui-design"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "et r\u00e9seaux",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/reseaux-sociaux"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "et r\u00e9seaux sociaux",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/reseaux-sociaux"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "hadari makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/portfolio/aya",
+        "https://makraz.com/fr/portfolio/aya"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "kiri vs",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "kiri vs orbstack",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lancer vite",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/blog/choisir-agence",
+        "https://makraz.com/fr/services/mvp-lancement-rapide"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "launch fast",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/blog/mvp-without-technical-debt",
+        "https://makraz.com/en/services/mvp-fast-launch"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "maintenance optimisation",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/maintenance-optimisation",
+        "https://makraz.com/fr/services/maintenance-optimisation"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "marque makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/design",
+        "https://makraz.com/fr/services/strategie-digitale"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "matt pocock makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "mobile development",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services",
+        "https://makraz.com/en/services/development"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "motion design",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/motion-visual-content",
+        "https://makraz.com/fr/services/motion-contenu-visuel"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "online advertising",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/communication",
+        "https://makraz.com/en/services/online-advertising-sea"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "pocock makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/claude-code-skills",
+        "https://makraz.com/fr/blog/claude-code-skills"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "publicit\u00e9 en",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "publicit\u00e9 en ligne",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "qa makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/dedicated-product-team",
+        "https://makraz.com/fr/services/equipe-produit-dediee"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "r\u00e9seaux sociaux",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/reseaux-sociaux"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "r\u00e9seaux sociaux makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/reseaux-sociaux"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "seo au",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/services/referencement-naturel-seo"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "seo au maroc",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/blog/seo-multilingue-maroc",
+        "https://makraz.com/fr/services/referencement-naturel-seo"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "social media",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/communication",
+        "https://makraz.com/en/services/social-media"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sociaux makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/communication",
+        "https://makraz.com/fr/services/reseaux-sociaux"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "technical leadership",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/fractional-cto",
+        "https://makraz.com/en/services/technical-leadership"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "technique externalis\u00e9e",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/fr/services/cto-a-la-demande",
+        "https://makraz.com/fr/services/direction-technique"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "tiktok makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services/online-advertising-sea",
+        "https://makraz.com/fr/services/publicite-en-ligne-sea"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "vs orbstack",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/blog/kiri-vs-orbstack",
+        "https://makraz.com/fr/blog/kiri-vs-orbstack"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "web mobile",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/en/services",
+        "https://makraz.com/fr/services"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0628\u0627\u0644\u0645\u063a\u0631\u0628",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/e-commerce",
+        "https://makraz.com/ar/services/websites"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0628\u0627\u0644\u0645\u063a\u0631\u0628 makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/e-commerce",
+        "https://makraz.com/ar/services/websites"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0627\u0644\u062a\u062c\u0627\u0631\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/portfolio",
+        "https://makraz.com/ar/services/e-commerce"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0627\u0644\u0639\u0644\u0627\u0645\u0629 makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/design",
+        "https://makraz.com/ar/services/digital-strategy"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0627\u0644\u0645\u0648\u0627\u0642\u0639 \u0648\u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services",
+        "https://makraz.com/ar/services/development"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0628\u062b\u0644\u0627\u062b \u0644\u063a\u0627\u062a",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/content-copywriting"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0628\u062b\u0644\u0627\u062b \u0644\u063a\u0627\u062a makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/content-copywriting"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services",
+        "https://makraz.com/ar/services/development"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639 \u0648\u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services",
+        "https://makraz.com/ar/services/development"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062a\u0637\u0648\u064a\u0631 \u062a\u0637\u0628\u064a\u0642\u0627\u062a",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/mobile-apps",
+        "https://makraz.com/ar/services/web-apps-saas"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u062d\u0633\u0628 \u0627\u0644\u0637\u0644\u0628",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/development",
+        "https://makraz.com/ar/services/web-apps-saas"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0641\u064a \u0627\u0644\u0645\u063a\u0631\u0628",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar",
+        "https://makraz.com/ar/services/seo"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0642\u064a\u0627\u062f\u0629 \u062a\u0642\u0646\u064a\u0629",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/services/fractional-cto",
+        "https://makraz.com/ar/services/technical-leadership"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0644\u063a\u0627\u062a makraz",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/multilingual-seo-morocco",
+        "https://makraz.com/ar/services/content-copywriting"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0645\u062e\u0635 \u0635\u0629",
+      "page_count": 2,
+      "urls": [
+        "https://makraz.com/ar/blog/website-or-platform",
+        "https://makraz.com/ar/services/technical-leadership"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

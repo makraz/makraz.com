@@ -1,0 +1,15 @@
+{"category":"Local SEO","score":58,"business_type":"hybrid","vertical":"professional services",
+"dimensions":{"gbp":13,"reviews":4,"on_page":14,"nap_citations":9,"schema":7,"links":5},
+"findings":[
+{"id":"L1","severity":"high","effort":"low","surface":"JSON-LD index.astro","issue":"No geo/postalCode/region/hours/hasMap","verify":"validator.schema.org"},
+{"id":"L2","severity":"high","effort":"low","surface":"JSON-LD sameAs","issue":"GBP only as share.google shortlink","verify":"curl -I resolves to maps place URL"},
+{"id":"L3","severity":"high","effort":"low","surface":"contact page","issue":"No Maps link/embed","verify":"grep google.com/maps"},
+{"id":"L4","severity":"medium","effort":"low","surface":"contact JSON-LD","issue":"No org reference"},
+{"id":"L5","severity":"medium","effort":"low","surface":"footer/contact","issue":"Short address vs full in schema/legal"},
+{"id":"L6","severity":"medium","effort":"low","surface":"mycard/vcf","issue":"Phone format and 5eme/5e variance"},
+{"id":"L7","severity":"medium","effort":"medium","surface":"reviews","issue":"No reviews shown or verifiable"},
+{"id":"L8","severity":"medium","effort":"medium","surface":"citations","issue":"Unverified (no search tool)"},
+{"id":"L9","severity":"medium","effort":"medium","surface":"on-page","issue":"No Marrakech local content section"},
+{"id":"L10","severity":"low","effort":"low","surface":"schema","issue":"priceRange absent, areaServed Europe as Place"},
+{"id":"L11","severity":"low","effort":"info","surface":"GBP","issue":"Category/posts/photos unobservable"}],
+"limitations":"No DataForSEO, no WebSearch; GBP, reviews, citations not assessed."}

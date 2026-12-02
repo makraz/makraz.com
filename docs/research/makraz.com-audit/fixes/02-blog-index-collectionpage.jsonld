@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://makraz.com/fr/blog#webpage",
+  "url": "https://makraz.com/fr/blog",
+  "name": "Blog MAKRAZ",
+  "inLanguage": "fr",
+  "isPartOf": { "@id": "https://makraz.com/#website" },
+  "publisher": { "@id": "https://makraz.com/#organization" }
+}

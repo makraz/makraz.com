@@ -26,20 +26,19 @@
       "Moz",
       "Bing Webmaster",
       "DataForSEO"
-    ]
+    ],
+    "recheck_date": "2026-12-02"
   },
   "summary": {
-    "health_score": 80.6,
+    "health_score": 82.5,
     "business_type": "Agency (hybrid local: Marrakech office, serves Morocco and Europe)",
     "top_findings": [
       "No entity footprint: brand and founder absent from all 6 grounding queries; no LinkedIn/GitHub/directory profiles; sameAs is one share.google shortlink",
-      "Positioning contradiction: FR \"Agence de communication\" vs EN \"Digital agency\" vs software-engineering content (title, meta, schema, llms.txt)",
       "Anonymous proof: unnamed testimonials, case studies without outcomes, no reviews; SERPs are dominated by Clutch/Sortlist/GoodFirms",
       "No pricing/cost content while competitors rank with MAD price and timeline guides",
-      "HSTS not live; sitemap lastmod identical on all 123 URLs (shallow-clone build)"
+      "Sitemap lastmod identical on all 123 URLs (shallow checkout in deploy.yml; fix pending deploy)"
     ],
     "quick_wins": [
-      "Enable HSTS in Cloudflare",
       "Point makraz.ma straight to https://makraz.com{uri}",
       "Fetch full git history in the deploy build so lastmod varies",
       "Add fetchpriority=\"high\" to case-study hero images",
@@ -49,24 +48,16 @@
   "categories": [
     {
       "name": "Technical SEO",
-      "score": 88,
+      "score": 92,
       "weight": 22,
       "what_works": [
         "123/123 pages 200, 0 broken links or orphans",
         "Self-canonicals and reciprocal fr/en/ar + x-default hreflang",
         "HTTP→HTTPS 301 in one hop",
-        "Sitemap matches crawl exactly (123 URLs)"
+        "Sitemap matches crawl exactly (123 URLs)",
+        "HSTS live (max-age=31536000; includeSubDomains), rechecked 2026-12-02"
       ],
       "findings": [
-        {
-          "title": "HSTS not sent despite owner report",
-          "severity": "Medium",
-          "description": "curl -sI https://makraz.com/fr and transport_check.py: no Strict-Transport-Security header (finding hsts-missing). Always Use HTTPS works: http://makraz.com/ -> 301 https://makraz.com/",
-          "recommendation": "See findings file",
-          "effort": "Highow",
-          "surface": "Hosting/DNS",
-          "verify_check": "curl -sI https://makraz.com/fr | grep -i strict-transport"
-        },
         {
           "title": "makraz.ma 3-hop redirect chain, first hop off Cloudflare",
           "severity": "Medium",
@@ -226,22 +217,14 @@
     },
     {
       "name": "On-Page SEO",
-      "score": 84,
+      "score": 89,
       "weight": 20,
       "what_works": [
         "Titles ≤69 chars, unique",
-        "Real H2/H3 outline on service pages"
+        "Real H2/H3 outline on service pages",
+        "One descriptor per language: agence digitale / digital agency / وكالة رقمية (titles, meta, llms.txt), rechecked 2026-12-02"
       ],
       "findings": [
-        {
-          "title": "Home title/meta say \"Agence de communication\" while content and SERP intent are web/app development",
-          "severity": "High",
-          "description": "SXO primary mismatch on /fr; EN says \"Digital agency\".",
-          "recommendation": "Pick one descriptor and apply it to seo.home_title/home_desc in fr/en/ar, JSON-LD description and llms.txt.",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "Crawl titles: one descriptor per language"
-        },
         {
           "title": "/en/services/development H1 is a single word and lacks nearshore/rates/time-zone answers",
           "severity": "High",
@@ -1190,9 +1173,7 @@
         "notes": "Shortlink only; replace with Maps place URL"
       }
     ],
-    "fact_contradictions": [
-      "Descriptor split: 'Agence de communication' (FR meta, schema, llms.txt) vs 'Digital agency' (EN meta) vs 'agence digitale' (legal) vs software-engineering service content"
-    ]
+    "fact_contradictions": []
   },
   "fix_kit": {
     "fixes_dir": "fixes/",
@@ -1203,7 +1184,6 @@
       "opening hours",
       "logo dimensions",
       "per-post images",
-      "TO CONFIRM: French business descriptor",
       "TO CONFIRM: testimonial client names and permission",
       "TO CONFIRM: measurable case-study outcomes"
     ],
@@ -1328,10 +1308,8 @@
         "name": "Phase 1: Critical Fixes",
         "timeframe": "Week 1",
         "items": [
-          "Enable HSTS",
           "makraz.ma single-hop redirect",
-          "Full git history in deploy build (lastmod)",
-          "Decide the French descriptor and apply it everywhere"
+          "Deploy the fetch-depth: 0 workflow change (lastmod)"
         ]
       },
       {

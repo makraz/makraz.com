@@ -4,10 +4,10 @@ Each task: Priority · Surface · Effort · Depends on / unblocks · Verify/fals
 
 ## Quick wins (days 1–7)
 
-1. **Enable HSTS**: High · Hosting/DNS · Low · none · `curl -sI https://makraz.com/fr | grep -i strict` returns max-age=15552000 · header present on every route.
-2. **Pick the French descriptor and apply it everywhere** (seo.home_title/home_desc in fr/en/ar, JSON-LD description, llms.txt, legal page): High · Codebase/CMS · Low · unblocks off-site bios (task 6) and the title CSV · crawl shows one descriptor per language · GSC queries shift toward development terms.
-3. **Full git history in the deploy build**: Medium · Hosting/DNS · Low · none · sitemap-0.xml has more than one distinct lastmod · GSC sitemap "last read" follows real edits.
-4. **makraz.ma → https://makraz.com{uri} in one hop**: Low · Hosting/DNS · Low · none · `curl -sIL http://makraz.ma` shows one 301 · none.
+1. ✅ **Done 2026-12-02.** **Enable HSTS**: High · Hosting/DNS · Low · none · `curl -sI https://makraz.com/fr | grep -i strict` returns max-age=15552000 · header present on every route.
+2. ✅ **Done 2026-12-02.** **Pick the French descriptor and apply it everywhere** (seo.home_title/home_desc in fr/en/ar, JSON-LD description, llms.txt, legal page): High · Codebase/CMS · Low · unblocks off-site bios (task 6) and the title CSV · crawl shows one descriptor per language · GSC queries shift toward development terms.
+3. 🔧 **Code change made 2026-12-02; deploy pending.** **Full git history in the deploy build** (`fetch-depth: 0`): Medium · Hosting/DNS · Low · none · sitemap-0.xml has more than one distinct lastmod · GSC sitemap "last read" follows real edits.
+4. 🔧 **Cloudflare redirect rules set 2026-12-02; registrar name-server switch pending.** **makraz.ma → https://makraz.com{uri} in one hop**: Low · Hosting/DNS · Low · none · `curl -sIL http://makraz.ma` shows one 301 · none.
 5. **fetchpriority="high" on case-study hero images**: Low · Codebase/CMS · Low · none · Lighthouse LCP request discovery passes · lab LCP stable.
 6. **Ask the 4 client sites for a "Site by MAKRAZ" link**: High · Off-Site Accounts · Low · none · links visible in client footers · referring domains in GSC Links.
 7. **Mobile CTA above the fold on inner pages**: Medium · Codebase/CMS · Low · none · 390 px screenshot shows the CTA without scrolling · contact form starts from inner pages.

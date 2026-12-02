@@ -19,7 +19,6 @@ None of these files is ready to paste blind (`ready_to_paste: false`) because of
 - Opening hours.
 - Logo pixel dimensions (`/logo.png`).
 - One image per blog post (1200×675).
-- The French business descriptor (and its EN/AR equivalents).
 - Testimonial client names, and their permission to publish.
 - Measurable case-study outcomes each client approves.
 - Certifications or awards, if any (none are claimed in the files).

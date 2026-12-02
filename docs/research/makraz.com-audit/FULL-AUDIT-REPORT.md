@@ -1,4 +1,16 @@
-# makraz.com SEO Audit (2026-12-01)
+# makraz.com SEO Audit (2026-12-01, rechecked 2026-12-02)
+
+## Recheck 2026-12-02
+
+| Item | 2026-12-01 | 2026-12-02 |
+|---|---|---|
+| HSTS | Missing | **Fixed**: `max-age=31536000; includeSubDomains` |
+| Descriptor | FR "agence de communication" vs EN "digital agency" | **Fixed**: agence digitale / digital agency / وكالة رقمية in titles, meta and llms.txt |
+| Sitemap lastmod | 123 identical dates | Still identical. Cause: `actions/checkout` fetches only one commit, so every page gets HEAD's date. Fix: `fetch-depth: 0` in `.github/workflows/deploy.yml` (not deployed yet) |
+| makraz.ma | 3 hops | Still 3 hops (makraz.ma → www → apex → /fr) |
+
+Re-scored: Technical 88 → 92, On-Page 84 → 89, **health 80.6 → 82.5**. Every other category is unchanged from 2026-12-01; the specialist agents weren't run again.
+
 
 ## 1. Executive verdict
 

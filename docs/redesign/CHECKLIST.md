@@ -1,86 +1,149 @@
 # MAKRAZ V2: checklist
 
-Tick an item only when it is implemented **and** verified. IDs match ROADMAP.md.
+Status on 2026-12-17. `[x]` = implemented **and** verified. `[~]` = done as far as the facts allow; the rest is waiting on you (decision ID in brackets). `[ ]` = not done.
 
-## Phase 0: discovery and baseline
+Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` (0 errors, was 2), Playwright e2e in Chromium, Firefox and WebKit (123 tests each, all passing), `scripts/redesign-baseline.mjs` re-run into `after/` (127 routes × 9 widths, axe WCAG 2.2 AA, links), Lighthouse on 7 pages, and a head-tag diff of all 123 sitemap URLs against production.
 
-- [x] Stack and architecture inventoried (AUDIT §2)
-- [x] 127 routes inventoried, all 200
-- [x] Design tokens, type, spacing, breakpoints documented (DESIGN_SYSTEM.md)
-- [x] Duplicated components identified (FAQ ×3, case-study meta ×4, project card ×2, text link ×~20)
-- [x] Translation parity fr/en/ar: 418/418/418, none missing
-- [x] Screenshots: 10 templates × fr 375/768/1440, en and ar 375/1440 (70 files, `baseline/screenshots/`)
-- [x] Responsive metrics at 9 widths for all routes (`baseline/metrics.json`)
-- [x] axe-core WCAG 2.2 AA run at 1440 and 375 on all routes
-- [x] Lighthouse mobile on 7 production pages
-- [x] Links: 141 unique, none broken
-- [x] Analytics reviewed (Umami + GTM, no conversion events)
-- [ ] Manual keyboard pass (mobile menu, FAQ, form): Increment 3 / N3
-- [ ] Decisions D-004 to D-013 answered
+## Phase 0: audit & baseline
 
-## Increment 1: fixes
+- [x] Audit, design system, roadmap, decisions (AUDIT.md, DESIGN_SYSTEM.md, ROADMAP.md, DECISIONS.md)
+- [x] Baseline metrics and 70 screenshots (`baseline/`)
 
-- [ ] R1 `StepList` responsive
-- [ ] R2 code blocks and tables scroll inside the article
-- [ ] P1 portfolio and case-study LCP images eager + `fetchpriority`
-- [ ] A1 placeholder contrast
-- [ ] A2 24 px targets in footer and back links
-- [ ] A3 CTA band inside a landmark
-- [ ] A4 logo alt
-- [ ] A5 empty `th`
-- [ ] A6 reduced motion
-- [ ] C6 autocomplete
-- [ ] V8 hard-coded colour
-- [ ] V4 one `Faq` component, JSON-LD unchanged
-- [ ] V5 home pillar cards are links
+## Phase 1: design system
 
-## Increment 2: design system
+- [x] Logo and colours preserved (no token changed; one `--color-danger` added for form errors)
+- [x] Typography hierarchy (D-004): display, h1, h2, h2-sub, h3, meta
+- [x] Spacing and grid: `mk-section` 48 px on phones, unchanged container and 900 px breakpoint
+- [x] Tokens documented (DESIGN_SYSTEM.md)
+- [x] Buttons and links: `.mk-link`, `.btn:disabled`, global `:focus-visible`
+- [x] Cards and section headings: one label style (D-005), linked pillar cards
+- [x] Form components: invalid, error, disabled states
+- [x] Documentation updated to what was built
 
-- [ ] DS1 type scale (D-004)
-- [ ] DS2 one label style (D-005)
-- [ ] DS3 `TextLink`, `MetaRow`, `ProjectCard`
-- [ ] DS4 hero balance
-- [ ] DS5 breakpoints normalised
+## Phase 2: global components
 
-## Increment 3: navigation and conversion
+- [x] Header
+- [x] Desktop navigation (Blog added, D-008)
+- [x] Mobile navigation (Escape, focus return, CTA inside, auto-close on resize)
+- [x] Language switcher (D-011, one click to any language)
+- [x] Footer (24 px+ targets, Blog follows the flag)
+- [x] Breadcrumbs (services, case studies, blog; matches the existing BreadcrumbList JSON-LD)
+- [x] Reusable CTA (CTA band moved inside `<main>`, per-service CTA title)
 
-- [ ] N1 language switcher (D-011)
-- [ ] N2 blog flag in both menus (D-008)
-- [ ] N3 mobile menu keyboard behaviour
-- [ ] N4 profile links (D-013)
-- [ ] N5 booking path (D-006)
-- [ ] N6 form states
-- [ ] N7 conversion events
+## Phase 3: homepage
 
-## Increment 4: content and trust
+- [x] Hero (display size, tighter measure, LCP image `fetchpriority`)
+- [x] CTA hierarchy (one primary, one ghost; header CTA kept)
+- [x] Methodology (`StepList`, responsive)
+- [x] Service cards (now links, with sub-service pills)
+- [x] Portfolio (consistent 16/10 covers, hover state)
+- [x] Target customers (h3 scale)
+- [~] Testimonials: styling aligned; content untouched until you confirm the quotes are real and whether clients can be named (D-007)
+- [x] Final CTA
 
-- [ ] T1 testimonials confirmed (D-007)
-- [ ] T2 case-study related links
-- [ ] T3 blog covers
-- [ ] C5 remove placeholder project (D-009)
-- [ ] T4 related articles per service
-- [ ] AI1 AI & Automation page (D-010)
+## Phase 4: services
 
-## Per-increment verification (repeat every time)
+- [x] Listing page (numbering removed, pillar anchors)
+- [x] Quick navigation (4 pillar anchors + 9 service chips, all tested to resolve)
+- [x] Detail template (breadcrumbs, prose scale, `StepList`, `Faq`)
+- [x] Related services (existing block kept)
+- [x] Related case studies (existing block kept, ratio aligned)
+- [~] AI & Automation: proposal written (AI_AUTOMATION_PROPOSAL.md), not published (D-010)
+- [x] Service-specific CTAs ("Sites internet : parlons de votre projet.")
 
-- [ ] `pnpm test` green (64+ tests)
-- [ ] `pnpm check`: no new errors beyond the 2 that predate this work
-- [ ] Playwright e2e green (needs port 4331 free)
-- [ ] `node scripts/redesign-baseline.mjs` re-run; diff against `baseline/metrics.json`: no new overflow, small targets, axe violations or console errors
-- [ ] Screenshots of affected pages in `after/<increment>/` at 375/768/1440, compared with the baseline
-- [ ] fr, en and ar checked; ar right-to-left layout correct
-- [ ] Keyboard: tab order, visible focus, no traps
-- [ ] Lighthouse on the 7 pages: perf, a11y, SEO not lower than baseline
-- [ ] Titles, descriptions, canonicals, hreflang, JSON-LD and `llms.txt` unchanged unless the increment says otherwise
-- [ ] One-line commit per increment
+## Phase 5: portfolio
 
-## Definition of done (from the brief)
+- [x] Cover consistency (16/10 everywhere)
+- [x] Card refinement (Marrakech PHP row reworked)
+- [x] Case-study template (`CaseStudy.astro`, one source for 4 pages)
+- [x] Real screenshots (all existing; none generated)
+- [~] Verified outcomes: none added; needs figures you can stand behind
+- [x] Related projects and services ("Services mobilisés" + "Projet suivant")
+- [x] Placeholders removed (D-009)
 
-- [ ] Recognisably MAKRAZ: logo, ink-on-white, layouts unchanged
-- [ ] Stronger hierarchy, consistent components
-- [ ] Mobile: no overflow at 320–1920 px, targets ≥ 24 px
-- [ ] Accessibility: axe clean + manual keyboard pass
-- [ ] Performance ≥ baseline (LCP ≤ 2.5 s on every audited page)
-- [ ] SEO structure and URLs unchanged
-- [ ] Clear conversion paths with tracking
-- [ ] No unconfirmed claims or testimonials
+## Phase 6: about
+
+- [x] Founder profile (name on the h2-sub scale; hero facts panel from facts already on the site)
+- [~] Professional photography: current photo kept (D-012)
+- [x] Team (existing copy, no invented people)
+- [x] History (journey section, h3 scale)
+- [x] Values (numbering removed)
+- [x] Community (PHP Morocco and Marrakech PHP, both real projects)
+
+## Phase 7: blog
+
+- [x] Branded covers (`BlogCover`, typographic, no stock)
+- [x] Listing
+- [x] Detail typography (`.mk-article`)
+- [x] Author and reading time (author links to About)
+- [x] Syntax highlighting (Shiki, already on; code scrolls inside the column)
+- [x] Table of contents (articles with 4+ sections)
+- [x] Related content (2 posts, same category first)
+
+## Phase 8: conversion
+
+- [x] Form enhancement (labels, autocomplete, `inputmode`, optional project type)
+- [x] Validation and feedback (inline errors, focus to first error, submitting state, live region)
+- [~] Booking journey: the button still opens the form; no booking tool exists in the repo (D-006)
+- [x] WhatsApp interaction (prefilled message in each language)
+- [x] Optional qualification (project type, allow-listed on the server, unit-tested)
+- [x] CRM assessment (CRM_ASSESSMENT.md; nothing connected, D-014)
+- [x] Conversion tracking (`generate_lead`, `contact_click`, `cta_click` to dataLayer and Umami; no personal data)
+
+## Phase 9: responsive
+
+- [x] Small mobile 320: horizontal overflow on 0 routes (was 29)
+- [x] Mobile 375/390/430: 0 (was 13/12/4)
+- [x] Tablet 768, desktop 1024–1440, large 1920: 0
+- [x] Touch: targets under 24 px down from 619 to 22 per width; what remains is inline links inside sentences (exempt under WCAG 2.5.8)
+
+## Phase 10: accessibility
+
+- [x] Semantics (CTA in landmark, breadcrumbs `nav`/`ol`, `dl` facts, decorative logo `alt=""`)
+- [x] Keyboard (scripted pass: skip link, nav, switcher, FAQ, mobile menu, form)
+- [x] Focus (visible ring on every stop)
+- [x] Contrast (placeholder failure gone with the placeholders)
+- [x] Forms (`for`/`id`, `aria-invalid`, `aria-describedby`)
+- [x] Reduced motion (smooth scroll and transitions off)
+- [x] axe WCAG 2.2 AA: clean on all routes at 1440 and 375 (was 4 rules on up to 246 pages)
+- [ ] Screen-reader pass with VoiceOver/NVDA: needs a person
+
+## Phase 11: performance
+
+- [x] Responsive images (existing `Screenshot` srcset)
+- [x] Image optimisation (eager + `fetchpriority` on LCP images only)
+- [x] Fonts (unchanged, self-hosted)
+- [x] CSS (no new dependency; Tailwind only)
+- [x] JS (small inline scripts only; no library)
+- [x] Core Web Vitals, Lighthouse mobile: portfolio 88 → 98, case study 91 → 100, others 97–98 → 99–100, CLS ≤ 0.001. Caveat: the baseline ran on production (with GTM and the Umami recorder), the new run on the local build without them, so the absolute LCP gain is overstated. The portfolio LCP fix (eager first image) is real either way.
+
+## Phase 12: SEO and localisation
+
+- [x] URL preservation: no route added, removed or renamed
+- [x] Metadata: title, description, canonical, robots identical on all 123 sitemap URLs
+- [x] Structured data: JSON-LD types identical
+- [x] Sitemap and hreflang identical
+- [x] fr/en/ar: every new key in all three (unit test enforces parity)
+- [x] Redirects: `_redirects` untouched
+
+## Phase 13: final QA
+
+- [x] Automated tests (unit, type check, e2e)
+- [x] Visual regression: before `baseline/screenshots/`, after `after/screenshots/`, same 70 views
+- [x] Cross-browser: Chromium, Firefox, WebKit
+- [x] Before/after comparison (this file and `after/metrics.json`)
+- [x] Performance regression: none
+- [x] Final documentation
+- [~] Deployment readiness: ready; not deployed. Pushing to main deploys production, so that waits for your yes.
+
+## Waiting on you
+
+| ID | Needed |
+|---|---|
+| D-006 | Booking tool URL, or OK to relabel the button "Demander un appel" |
+| D-007 | Are the 3 testimonials real; may any client be named |
+| D-010 | Do you sell AI & automation; one project to cite |
+| D-012 | A different founder photo, if one exists |
+| D-013 | LinkedIn / GitHub URLs for the footer and `sameAs` |
+| D-014 | Whether to send leads to a CRM, and which |
+| — | Verified client outcomes (figures) for case studies |

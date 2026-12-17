@@ -14,7 +14,7 @@ The brief says to propose Arabic separately. Arabic is already live, indexed, ri
 
 The brief mentions Matomo. The site runs Umami (self-hosted) and GTM `GTM-KM842VH5` (GA4). Conversion events (Phase 13) are sent as GTM `dataLayer` events, and as Umami events if you want them in both. No personal form data goes into any event.
 
-## D-004 Type scale · Proposed
+## D-004 Type scale · Applied
 
 The current system deliberately keeps every h1 at 28 px ("weight and whitespace carry hierarchy, not size"). The brief asks for 56–80 px heroes and 32–40 px section headings. The audit supports part of the brief: the home hero looks underweight next to its illustration (V2), and case studies already break the rule with 42 px h2s (V1).
 
@@ -27,9 +27,13 @@ Recommendation: a measured step, not the brief's full range.
 
 Full table in DESIGN_SYSTEM.md. The alternative is to keep the 28 px scale and only fix V1, which is the smallest change but leaves the hero issue.
 
-## D-005 One label style · Proposed
+Applied 2026-12-17 as recommended: `.text-display`, `.text-h1`, `.text-h2`, `.text-h2-sub`, `.text-h3`, `.text-meta` in `global.css`.
+
+## D-005 One label style · Applied
 
 Drop the 12 px uppercase tracked label (18 uses) in favour of the sentence-case 13 px meta style. This matches the system's own rule; uppercase also tracks badly in Arabic.
+
+Applied 2026-12-17: every uppercase label is now `.text-meta` (the business card keeps its own print-style label).
 
 ## D-006 Booking path for "Réserver un appel découverte" · Blocked
 
@@ -39,21 +43,27 @@ Today the button opens the contact form. The brief asks for a real booking step 
 
 The three home testimonials are anonymous. Needed from you: confirmation that each is a real client quote, and whether any client agrees to be named (name, role, company, logo). Unconfirmed quotes are removed rather than kept; none will be written.
 
-## D-008 Blog in the header · Proposed
+## D-008 Blog in the header · Applied
 
 The footer already shows Blog; the header hides it (`BLOG_IN_MENUS = false`), and README says both should follow that flag. Option A: set `BLOG_IN_MENUS = true`, so Blog appears in the header and the nav goes from 5 to 6 items (fits at 1024 px+; to verify). Option B: keep it out of the header and make the footer follow the flag too. Recommendation: A, once the six articles have covers (T3), since grey placeholders are the weakest page on the site.
 
-## D-009 Remove the "Projet à venir" card · Proposed
+Applied 2026-12-17 (option A): articles have typographic covers, `BLOG_IN_MENUS = true`; header and footer both follow `SHOW_BLOG_IN_MENUS`.
+
+## D-009 Remove the "Projet à venir" card · Applied
 
 The brief asks to remove unfinished placeholders from public pages. Recommendation: remove the card until the project launches. Marrakech PHP then sits alone in the secondary row, full width.
+
+Applied 2026-12-17: the card and its `portfolio.soon_*` keys are gone; Marrakech PHP is a full-width row.
 
 ## D-010 AI & Automation as an expertise · Blocked
 
 The home hero and about page already say "l'IA", but there is no service page for it. Adding a pillar changes the service taxonomy, `routes.mjs`, the sitemap, `llms.txt`, JSON-LD and three translations. Needed from you: whether you sell this, what it covers, and any delivered project to point to. The brief's other proposed categories (cloud, consulting, maintenance, dedicated teams) already exist as leaves: devops-cloud, conseil-accompagnement / cto-a-la-demande, maintenance-optimisation, equipe-produit-dediee.
 
-## D-011 Language switcher · Proposed
+## D-011 Language switcher · Applied
 
 Replace the cycling pill with the two *other* languages shown side by side ("EN · عربي" on French pages), so every language is one click away. Same width budget at 900 px and up; inside the mobile menu on phones.
+
+Applied 2026-12-17: "EN عربي" on French pages, with `hreflang` and `lang` on each link; pills inside the mobile menu.
 
 ## D-012 Founder photo · Blocked
 

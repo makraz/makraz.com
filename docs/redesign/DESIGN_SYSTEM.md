@@ -77,38 +77,31 @@ That is seven roles instead of fourteen ad hoc sizes. Arabic keeps `letter-spaci
 
 ## Components
 
-| Component | Status | Notes |
+As implemented on 2026-12-17 (V2 Phases 1–8). The "before" column is the Phase 0 state.
+
+| Component | Now | Before |
 |---|---|---|
-| Header + desktop nav | Exists | Active underline, 900 px switch to burger |
-| Mobile nav | Exists | `hidden` toggle with `aria-expanded`; keyboard pass to verify |
-| Language switcher | Exists | One pill that cycles fr → en → ar → fr, so Arabic is two clicks from French (C8) |
-| Buttons `.btn-primary/-ghost/-ondark` | Exists | 48 px, 8 px radius, focus ring |
-| Text link (underlined, `border-b-2`) | Ad hoc | Repeated inline about 20 times → extract `TextLink` |
-| Kicker | Exists | |
-| SectionIntro | Exists | Kicker + h2 |
-| ServiceCard | Exists | Clickable card with `mk-float` hover |
-| Home pillar card | Ad hoc | Looks like ServiceCard, but not a link (V5) |
-| Project card | Ad hoc ×2 | Home grid and portfolio list each roll their own |
-| Case-study meta row | Duplicated ×4 | Same block copied into four page files |
-| Article card | Ad hoc | Blog index |
-| Testimonial card | Ad hoc | Home only |
-| Team profile | Ad hoc | About only |
-| Contact rows | Ad hoc | Contact page |
-| Form fields `.mk-field` | Exists | 56 px, inset focus ring; no error state yet |
-| FAQ accordion | Duplicated ×3 | Two styles (V4) → one `Faq` component |
-| CTA band | Exists | Outside landmarks (A3) |
-| Footer | Exists | |
-| Screenshot / ImagePlaceholder | Exist | Screenshot defaults to lazy (P1) |
-| Breadcrumbs | Missing | Back links only ("← Tous les services") |
-| Empty / loading / error / success | Partial | Form status text only |
+| Header + desktop nav | `Header.astro`; Blog included via `SHOW_BLOG_IN_MENUS` | 5 items |
+| Mobile nav | 44 px burger, `aria-expanded`, Escape closes and refocuses, closes above 900 px, primary CTA and language pills inside | toggle only |
+| Language switcher | The two other languages side by side, `hreflang` + `lang` | one cycling pill |
+| Buttons `.btn-*` | unchanged, plus `:disabled` | |
+| Text link | `.mk-link` (underlined, 24 px min height) | ~20 inline copies |
+| Labels | `.text-meta` (13 px sentence case) | 12 px uppercase |
+| Headings | `.text-display`, `.text-h1`, `.text-h2`, `.text-h2-sub`, `.text-h3` | all h1 28 px, case h2 42 px |
+| Home pillar card | link card with arrow and sub-service pills | not a link |
+| `StepList` | `<ol>`, 1 → 2 → N columns at 600 / 900 px | inline grid, overflowed at 320 px |
+| `Faq` | native `<details>`, one style, optional backtick → `<code>` | 3 copies, 2 styles |
+| `CaseStudy` | one template: hero, facts `<dl>`, eager hero image, prose, gallery, services used, next project | 4 page copies |
+| `Breadcrumbs` | `<nav><ol>`, `aria-current`; pairs with BreadcrumbList JSON-LD | back links |
+| `BlogCover` | typographic ink-on-white cover from category + title, decorative | grey placeholder |
+| Article prose `.mk-article` | site type scale, scrollable tables/code, wrapping inline code, TOC from 4 h2s, related posts | 16 px h2, `#3a3a3a` text |
+| Form fields `.mk-field` | `aria-invalid` danger border, `.mk-field-error`, disabled | no error state |
+| `ContactForm` | labels with `for`, autocomplete, inline errors with `aria-describedby`, submitting state, live region, optional project type | status text only |
+| CTA band | inside `<main>` | outside landmarks |
+| Footer | 32 px link rows, Blog via flag | Blog always |
+| `Screenshot` | `fetchpriority="high"` when eager | |
 
-**Proposed consolidation (Phase 1):**
-
-- Extract `Faq`, `TextLink`, `MetaRow` (case studies), `ProjectCard` and `StepList` (responsive, replaces the inline grid in R1).
-- Make the home pillar cards links by reusing `ServiceCard`.
-- Add form states (error, success, submitting) to `.mk-field` and `ContactForm`.
-
-Everything stays an Astro component styled with Tailwind; no new dependency.
+Not extracted on purpose: a shared `ProjectCard`. The home grid (compact, 3 up) and the portfolio list (alternating rows with bullets and two links) share only the image, so one component would be all props.
 
 ## States every interactive component must have
 

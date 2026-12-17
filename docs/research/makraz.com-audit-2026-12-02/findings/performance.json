@@ -1,0 +1,26 @@
+{
+  "category": "Performance",
+  "date": "2026-12-02",
+  "method": "lab only, Lighthouse 13.5.0 local, no CrUX/PSI; per-metric values not exposed by wrapper",
+  "score": 95,
+  "lab_scores": {
+    "/fr": {"mobile": 100, "desktop": 100},
+    "/ar": {"mobile": 99, "desktop": 100},
+    "/en/services/websites": {"mobile": 100, "desktop": 100},
+    "/fr/portfolio/palmarena": {"mobile": 99, "desktop": 99}
+  },
+  "cwv": {"LCP": "not measured", "INP": "not measurable in lab", "CLS": "not measured"},
+  "ttfb_s": "0.12-0.14",
+  "third_party": [
+    {"url": "umami.codestika.com/script.js", "br_kb": 4.2, "raw_kb": 9.3, "loading": "defer"},
+    {"url": "umami.codestika.com/recorder.js", "br_kb": 44, "raw_kb": 191, "loading": "injected async at parse"}
+  ],
+  "findings": [
+    {"id": 1, "severity": "medium", "title": "Replay recorder (191 KB JS) on every visit, INP risk", "fix_location": "src/components/seo/Analytics.astro", "fix": "sample sessions, load on idle", "verify": "DevTools trace of clicks/typing with and without recorder, INP < 200ms; check CrUX later"},
+    {"id": 2, "severity": "low", "title": "Portfolio hero LCP image lacks fetchpriority=high", "fix_location": "src/pages/[lang]/portfolio/*.astro, Screenshot component", "fix": "fetchpriority=high on eager heroes", "verify": "Lighthouse LCP priority insight clears"},
+    {"id": 3, "severity": "low", "title": "No font preload, 24 swap faces", "fix_location": "src/styles/global.css, base layout head", "fix": "preload critical woff2, trim weights, size-adjust fallback", "verify": "CLS < 0.1, font fetched at parse"},
+    {"id": 4, "severity": "low", "title": "56 KB render-blocking CSS with inlined base64 Arabic fonts", "fix_location": "src/styles/global.css", "fix": "import only needed subsets", "verify": "CSS < 12 KB br"},
+    {"id": 5, "severity": "info", "title": "Umami assets cache 24h", "fix": "optional self-host/proxy", "verify": "no revalidation on repeat view"},
+    {"id": 6, "severity": "low", "title": "Logo PNG at 30-40px", "fix": "SVG/WebP", "verify": "< 5 KB"}
+  ]
+}

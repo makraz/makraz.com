@@ -1,0 +1,16 @@
+{
+ "category": "AI Search Readiness",
+ "lighthouse_agentic": "unavailable (PSI 429, mobile and desktop)",
+ "agent_ux": {"score": 100, "status": "complete"},
+ "access_policy": {"training": "allowed (no group, no Content-Signal)", "search": "allowed", "user_triggered": "allowed"},
+ "verified_ok": ["llms.txt (121 URLs all 200)", "markdown copies fr/en/ar", "per-locale RSS valid", "agent-skills index and sha256", "Link headers on /, /fr, /en, /ar", "og:image 1200x630 and twitter:image"],
+ "findings": [
+  {"title": "WebMCP registration unverified; navigator.modelContext only", "severity": "P2", "description": "Component uses provideContext; static scan sees 0 registerTool; document.modelContext not used. Draft spec, checked 2026-09-23.", "recommendation": "In src/components/seo/WebMcp.astro feature-detect document.modelContext ?? navigator.modelContext and use the current registration method; verify with Lighthouse webmcp-registered-tools (expect 5 tools).", "verify": "Lighthouse webmcp-registered-tools lists the tools"},
+  {"title": "No Content-Signal in robots.txt", "severity": "P2", "description": "Single * group, no AI preference (draft, not enforcement). Open since previous audit.", "recommendation": "Add Content-Signal line to public/robots.txt after policy decision.", "verify": "curl robots.txt | grep -i content-signal"},
+  {"title": "Lighthouse Agentic fraction unavailable", "severity": "P3", "description": "PSI HTTP 429 quota.", "recommendation": "Configure a Google API key and re-run.", "verify": "lighthouse_agentic.py returns X/N"},
+  {"title": "Markdown content negotiation absent", "severity": "P3", "description": "Accept: text/markdown returns HTML, no Vary: Accept; .md siblings work.", "recommendation": "Optional: negotiate or leave as is.", "verify": "curl -H 'Accept: text/markdown' https://makraz.com/fr"},
+  {"title": "Blog posts do not advertise their .md copy", "severity": "P3", "description": "/fr/blog/<slug> has no rel=alternate text/markdown link though <slug>.md exists.", "recommendation": "Add alternate link in the blog layout and public/_headers.", "verify": "curl -sI blog URL | grep -i markdown"},
+  {"title": "RSS channel link has trailing slash", "severity": "P3", "description": "channel link is /fr/blog/ while canonical is slashless.", "recommendation": "Fix in src/pages/[lang]/rss.xml.ts.", "verify": "curl rss.xml | grep '<link>'"},
+  {"title": "Contact form gated by Turnstile", "severity": "P3", "description": "Agents cannot submit; email and WhatsApp are in contact.md and llms.txt.", "recommendation": "Keep.", "verify": "n/a"}
+ ]
+}

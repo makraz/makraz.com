@@ -1,0 +1,23 @@
+{"date":"2026-12-02","score":71,"dimensions":{"citability":15,"structure":16,"multimodal":8,"authority":12,"technical":20},
+"crawlers":{"OAI-SearchBot":"allowed","Claude-SearchBot":"allowed","PerplexityBot":"allowed (robots; CF unverified)","GPTBot":"allowed","ClaudeBot":"allowed","Google-Extended":"allowed","Applebot-Extended":"allowed"},
+"llms_txt":{"status":"present","http":200,"descriptor":"agence digitale","ai_directives":false},
+"assistant_visibility":{"label":"Search & Entity Grounding Check (WebSearch Proxy)","recheck_date":"2026-12-31","queries":[
+{"query":"MAKRAZ agence digitale Maroc","query_type":"brand","appeared":false,"domain_cited":false},
+{"query":"Hamza Makraz founder MAKRAZ SARLAU","query_type":"brand","appeared":false,"domain_cited":false},
+{"query":"makraz.com","query_type":"brand","appeared":false,"domain_cited":false},
+{"query":"agence digitale Maroc création site web et applications sur mesure","query_type":"category","appeared":false,"domain_cited":false},
+{"query":"best digital agency in Morocco for web apps and SEO","query_type":"category","appeared":false,"domain_cited":false}]},
+"offsite_entity":{"offsite_mentions_changed_since_2026-11-23":false,"matrix":[
+{"platform":"GitHub","url":"https://github.com/makraz","links_to_site":"partial (repo homepages only)","name_match":true,"facts_status":"mismatch: company TechMyTeam","notes":"no makraz.com in profile"},
+{"platform":"LinkedIn company","url":"https://www.linkedin.com/company/makraz","links_to_site":"unverified","name_match":true,"facts_status":"unverified","notes":"not in sameAs"},
+{"platform":"Google Business Profile","url":"https://share.google/WllPHd9fKnFBdVmS0","links_to_site":"unverified","name_match":null,"facts_status":"unverified","notes":"only sameAs entry"},
+{"platform":"Directories","url":null,"links_to_site":false,"name_match":null,"facts_status":"not found","notes":"Clutch/Sortlist/GoodFirms/Kerix"}],
+"fact_contradictions":["GitHub company TechMyTeam vs MAKRAZ founder"]},
+"findings":[
+{"id":"G1","severity":"high","title":"sameAs only share.google","fix":"add LinkedIn, GitHub, GBP","verify":"view-source"},
+{"id":"G2","severity":"high","title":"no directory presence; absent in category queries","fix":"claim Clutch/Sortlist/GoodFirms/Kerix/GBP","verify":"re-run queries by 2026-12-31"},
+{"id":"G3","severity":"medium","title":"GitHub profile names TechMyTeam, no site link","fix":"update bio/company/blog","verify":"profile shows makraz.com"},
+{"id":"G4","severity":"medium","title":"LinkedIn unverified/not linked","fix":"link site, align descriptor","verify":"About page shows domain"},
+{"id":"G5","severity":"medium","title":"case studies lack schema/dates/outcomes","fix":"add Article schema, verified figures","verify":"schema validator"},
+{"id":"G6","severity":"low","title":"Cloudflare bot pass-through unverified","fix":"check Security Events","verify":"200 for real bots"},
+{"id":"G7","severity":"info","title":"descriptor consistency resolved","fix":"none","verify":"titles/llms.txt"}]}

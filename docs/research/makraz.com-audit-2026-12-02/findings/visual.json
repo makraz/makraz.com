@@ -1,0 +1,9 @@
+{"date":"2026-12-02","sandbox":true,"pages_checked":5,
+"supplementary":{"visual_mobile":{"horizontal_scroll":false,"overlaps":0,"text_overflow":0,"viewport_meta":true,"base_font_px":16,"rtl_correct":true,"header_tap_target_px":40,"wcag_2_5_8_pass":true,"mobile_48px_guideline_pass":false}},
+"vs_previous":"all 6 prior findings unchanged, no regressions",
+"findings":[
+{"id":1,"severity":"medium","title":"No CTA above fold on mobile inner pages","evidence":["screenshots/en_services_development_mobile.png","screenshots/fr_portfolio_palmarena_mobile.png","screenshots/fr_a-propos_mobile.png"],"fix":"Mobile header CTA or sticky bar","verify":"/contact link visible at 375x812 without scrolling"},
+{"id":2,"severity":"low","title":"Header controls 40px < 48px","evidence":["screenshots/fr_mobile.png"],"fix":"Min 44-48px","verify":"bounding box >= 44"},
+{"id":3,"severity":"low","title":"Lang switcher code only, no aria-label (confirmed in HTML)","evidence":["screenshots/en_services_development_mobile.png"],"fix":"aria-label full language name","verify":"a11y tree"},
+{"id":4,"severity":"low","title":"Founder JPG unoptimized, max-age=0","evidence":["screenshots/fr_a-propos_desktop.png"],"fix":"Astro Image or immutable cache","verify":"webp srcset, cache header"},
+{"id":5,"severity":"info","title":"Logo img lacks width/height","evidence":[],"fix":"Add attributes","verify":"attrs present"}]}

@@ -1,0 +1,99 @@
+{
+ "category": "Local SEO",
+ "date": "2026-12-02",
+ "score": 57,
+ "business_type": "hybrid",
+ "nap_consistent": true,
+ "findings": [
+  {
+   "id": "L1",
+   "severity": "high",
+   "title": "Local JSON-LD lacks postalCode, addressRegion, geo, hasMap, openingHoursSpecification",
+   "evidence": "Homepage PostalAddress has only streetAddress, addressLocality, addressCountry",
+   "fix": "Add the missing properties (geo 5 decimals)",
+   "verify": "validator.schema.org on /fr/ shows them",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L2",
+   "severity": "high",
+   "title": "GBP referenced only by share.google shortlink",
+   "evidence": "sameAs is share.google/WllPHd9fKnFBdVmS0; 302 to google.com/share.google?q=...",
+   "fix": "Use canonical Maps place URL for hasMap and sameAs; add LinkedIn/GitHub",
+   "verify": "curl -sI resolves to google.com/maps",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L3",
+   "severity": "high",
+   "title": "No Maps/directions link on contact or footer",
+   "evidence": "google.com/maps only on /fr/mycard",
+   "fix": "Add directions link/embed on contact and footer",
+   "verify": "grep google.com/maps /fr/contact",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L4",
+   "severity": "medium",
+   "title": "Footer/contact show short address, schema/legal/mycard show full",
+   "evidence": "Itrane, Marrakech vs Bureau B52, 5e étage, Bab Doukkala",
+   "fix": "Show full address in <address> on contact",
+   "verify": "Visible text matches JSON-LD",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L5",
+   "severity": "medium",
+   "title": "No JSON-LD on contact page",
+   "evidence": "0 ld+json blocks on /fr/contact",
+   "fix": "ContactPage referencing #organization",
+   "verify": "@id ref present",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L6",
+   "severity": "low",
+   "title": "Phone/address format drift",
+   "evidence": "+212 661 764 392 vs +212 6 61 76 43 92; vcf '5eme etage'",
+   "fix": "Single phone constant; fix vcf",
+   "verify": "One format via grep",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L7",
+   "severity": "medium",
+   "title": "No reviews or review link on site",
+   "evidence": "No testimonials, no aggregateRating",
+   "fix": "Collect GBP reviews, add review link, show real ones",
+   "verify": "Manual GBP check",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L8",
+   "severity": "medium",
+   "title": "Citations unverifiable",
+   "evidence": "No search tool; Yelp blocked",
+   "fix": "Owner claims Tier 1/2 listings with exact NAP",
+   "verify": "Manual name searches",
+   "vs_previous": "unchanged"
+  },
+  {
+   "id": "L9",
+   "severity": "low",
+   "title": "Maroc-not-Marrakech copy trade-off",
+   "evidence": "Address and schema locality still carry Marrakech",
+   "fix": "Optional non-doorway Marrakech section",
+   "verify": "n/a",
+   "vs_previous": "deliberate"
+  },
+  {
+   "id": "L10",
+   "severity": "low",
+   "title": "GBP category/hours/posts/photos unobservable",
+   "evidence": "Not visible from site",
+   "fix": "Owner checklist, primary category matches services",
+   "verify": "Manual GBP review",
+   "vs_previous": "unchanged"
+  }
+ ]
+}

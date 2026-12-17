@@ -1,0 +1,11 @@
+Crawled 123 page(s) on makraz.com
+  Status counts:         {'200': 123}
+  Robots skipped:        0
+  Robots.txt fetch:      ok
+  Errors:                0
+  Missing titles:        0
+  Missing descriptions:  0
+  Thin pages (<300w):    15
+  Broken internal links: 0
+  Orphan sitemap URLs:   0
+  AI directive pages:    0

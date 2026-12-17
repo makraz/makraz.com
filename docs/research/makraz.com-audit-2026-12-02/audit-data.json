@@ -1,0 +1,1360 @@
+{
+  "meta": {
+    "domain": "makraz.com",
+    "url": "https://www.makraz.com",
+    "audit_date": "2026-12-02",
+    "pages_crawled": 123,
+    "html_pages": 123,
+    "sitemap_urls": 123,
+    "data_sources": [
+      "HTTP crawl (123 URLs)",
+      "Lighthouse lab via local Chrome",
+      "Playwright screenshots (10)",
+      "WebSearch proxy (grounding, SERP)",
+      "Common Crawl web graph",
+      "Manual backlink verification"
+    ],
+    "unavailable": [
+      "Google Search Console",
+      "GA4",
+      "CrUX field data",
+      "Moz / Ahrefs / DataForSEO",
+      "PageSpeed Insights API (HTTP 429)"
+    ],
+    "recheck_date": "2026-12-31"
+  },
+  "summary": {
+    "health_score": 82.7,
+    "business_type": "Agency / professional services (hybrid local: Marrakech office + remote clients)",
+    "top_findings": [
+      "No third-party entity presence: no directory profiles, sameAs is only a share.google shortlink",
+      "0 verified backlinks from 6 client/community sites + 5 codestika work pages",
+      "Anonymous testimonials and case studies without figures",
+      "LocalBusiness schema lacks postalCode, geo, hasMap, openingHours; no Maps link on site",
+      "No page targets 'web development agency Morocco' (EN SERP is 100% directories)"
+    ],
+    "quick_wins": [
+      "Add LinkedIn, GitHub and the Google Maps place URL to sameAs",
+      "Paste fixes/01–04 JSON-LD",
+      "Add geo, postalCode, hasMap, openingHours to the Organization node",
+      "Single-hop makraz.ma redirect",
+      "Apply fixes/05 titles CSV"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 91,
+      "weight": 0.22,
+      "what_works": [
+        "HTTPS + HSTS max-age=31536000; includeSubDomains live (fixed since 2026-11-23)",
+        "123/123 crawled URLs return 200; 44/44 old-slug URLs 301 to translated slugs",
+        "Sitemap lastmod now follows each page's last commit",
+        "Full fr/en/ar/x-default hreflang reciprocity"
+      ],
+      "findings": [
+        {
+          "title": "makraz.ma redirects in 3 hops",
+          "severity": "Medium",
+          "description": "http://makraz.ma → https://makraz.ma → www → makraz.com/fr chain.",
+          "recommendation": "Single 301 from every makraz.ma variant straight to https://makraz.com/fr in Cloudflare redirect rules.",
+          "effort": "Low",
+          "surface": "Cloudflare",
+          "verify_check": "curl -sIL http://makraz.ma | grep -ci '^location' → 1"
+        },
+        {
+          "title": "307 on trailing-slash URLs",
+          "severity": "Low",
+          "description": "drop-trailing-slash html_handling answers with 307, not 301.",
+          "recommendation": "Add a 301 redirect rule for trailing-slash paths or accept (internal links never use slashes).",
+          "effort": "Low",
+          "surface": "Cloudflare",
+          "verify_check": "curl -sI https://makraz.com/fr/services/ | head -1 → 301"
+        },
+        {
+          "title": "No CSP, X-Content-Type-Options or X-Frame-Options",
+          "severity": "Low",
+          "description": "Security headers absent beyond HSTS.",
+          "recommendation": "Add nosniff, frame-ancestors/XFO and a report-only CSP in public/_headers.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl -sI https://makraz.com/fr | grep -i x-content-type"
+        },
+        {
+          "title": "RSS channel link has trailing slash",
+          "severity": "Low",
+          "description": "<link>https://makraz.com/en/blog/</link> in rss.xml.",
+          "recommendation": "Drop the slash in src/pages/[lang]/rss.xml.ts.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl -s https://makraz.com/en/rss.xml | grep -m1 '<link>'"
+        },
+        {
+          "title": "About 8 titles over 60 characters",
+          "severity": "Low",
+          "description": "Max 69 chars on /fr/services/applications-mobiles.",
+          "recommendation": "Apply fixes/05-titles-and-descriptions.csv.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "crawl title length ≤ 60"
+        },
+        {
+          "title": "No security.txt; cert SAN lacks www",
+          "severity": "Low",
+          "description": "/.well-known/security.txt 404.",
+          "recommendation": "Add public/.well-known/security.txt with contact@makraz.com and an Expires date.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl -sI https://makraz.com/.well-known/security.txt → 200"
+        },
+        {
+          "title": "HSTS preload not set (intentional)",
+          "severity": "Info",
+          "description": "User chose no preload on 2026-12-02.",
+          "recommendation": "None. Revisit only if makraz.com subdomains are all HTTPS-ready long term.",
+          "effort": "Low",
+          "surface": "Cloudflare",
+          "verify_check": "n/a"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 74,
+      "weight": 0.23,
+      "what_works": [
+        "Descriptor agence digitale / digital agency / وكالة رقمية consistent everywhere (fixed since 2026-11-23)",
+        "Five case studies with real production URLs",
+        "Named founder with About page"
+      ],
+      "findings": [
+        {
+          "title": "Testimonials anonymous; case studies carry no figures",
+          "severity": "High",
+          "description": "home.tm*_a testimonials have no name/company; case studies state no measurable outcome.",
+          "recommendation": "Get written consent for name + role + company on each testimonial; add one verified number per case study.",
+          "effort": "Medium",
+          "surface": "Content",
+          "verify_check": "Each testimonial on /fr shows a named person and company"
+        },
+        {
+          "title": "'Dix ans' and 'certified network' claims are unevidenced",
+          "severity": "High",
+          "description": "About/home claims with no supporting link or credential.",
+          "recommendation": "Link to LinkedIn/past employers for the ten years; name or drop the certified network.",
+          "effort": "Low",
+          "surface": "Content",
+          "verify_check": "Claim sentences link to a verifiable source"
+        },
+        {
+          "title": "Thin service pages and posts",
+          "severity": "Medium",
+          "description": "Design, communication and direction-technique under 500 words; MVP article ~295 words; 15 pages under 300 words in crawl.",
+          "recommendation": "Expand each service with process, deliverables, price range, FAQ; expand short posts past 600 words.",
+          "effort": "Medium",
+          "surface": "Content",
+          "verify_check": "Word count > 600 on each listed URL"
+        },
+        {
+          "title": "/fr/blog/choisir-agence serves the MVP article",
+          "severity": "Medium",
+          "description": "Slug promises an agency-choice guide; body is the MVP post.",
+          "recommendation": "Rename slug to match the MVP topic with a 301, then write the real choose-an-agency guide.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl -sI old slug → 301; title matches slug"
+        },
+        {
+          "title": "Author depth thin",
+          "severity": "Medium",
+          "description": "Founder bio short, few credentials, no per-post author box with links.",
+          "recommendation": "Expand the About bio, add an author box linking LinkedIn/GitHub on every post.",
+          "effort": "Low",
+          "surface": "Content",
+          "verify_check": "Author box present on all posts"
+        },
+        {
+          "title": "No dateModified on posts",
+          "severity": "Low",
+          "description": "Only datePublished shown and marked up.",
+          "recommendation": "Expose updatedDate in frontmatter, Article schema and visible byline.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Rich Results Test shows dateModified"
+        },
+        {
+          "title": "Arabic parity gaps",
+          "severity": "Low",
+          "description": "12 AR meta descriptions under 70 chars; some AR copy shorter than FR.",
+          "recommendation": "Write native AR descriptions 120–155 chars.",
+          "effort": "Low",
+          "surface": "Content",
+          "verify_check": "AR description length check"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 86,
+      "weight": 0.2,
+      "what_works": [
+        "Unique titles and descriptions on every page",
+        "Home title now names the descriptor and city",
+        "Clean translated slugs per locale"
+      ],
+      "findings": [
+        {
+          "title": "One-word / generic H1s",
+          "severity": "Medium",
+          "description": "Several pages use H1s like 'Services' or 'Portfolio'.",
+          "recommendation": "Put the intent in the H1, e.g. 'Développement web et mobile à Marrakech'.",
+          "effort": "Low",
+          "surface": "Content",
+          "verify_check": "H1 contains service + place"
+        },
+        {
+          "title": "No EN page targets 'web development agency Morocco'",
+          "severity": "High",
+          "description": "EN SERP is 100% directories; no EN landing aligns to it.",
+          "recommendation": "Tune /en services hub title/H1/intro to the query and add proof + price range.",
+          "effort": "Medium",
+          "surface": "Content",
+          "verify_check": "EN services title contains 'Morocco'"
+        },
+        {
+          "title": "Home does not link directly to individual service pages",
+          "severity": "Medium",
+          "description": "Services section links only to the hub.",
+          "recommendation": "Link each service card to its detail page.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Home HTML contains links to every /services/* page"
+        },
+        {
+          "title": "No price, timeline or FAQ on commercial pages",
+          "severity": "Medium",
+          "description": "Buyers on directory SERPs compare price and delay.",
+          "recommendation": "Add 'from X MAD' ranges, typical timelines and a short FAQ per service.",
+          "effort": "Medium",
+          "surface": "Content",
+          "verify_check": "Each service page shows a price range"
+        },
+        {
+          "title": "Home ambiguous against the public ADD agency; no visible city above the fold",
+          "severity": "Medium",
+          "description": "'agence digitale' also names Morocco's public Agence de Développement du Digital.",
+          "recommendation": "Show 'Marrakech' and 'agence digitale privée / studio' context in hero.",
+          "effort": "Low",
+          "surface": "Content",
+          "verify_check": "Hero text includes Marrakech"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 74,
+      "weight": 0.1,
+      "what_works": [
+        "Organization + WebSite graph with stable @ids",
+        "Article + FAQPage on posts",
+        "BreadcrumbList site-wide"
+      ],
+      "findings": [
+        {
+          "title": "Person node only on About; home founder reference dangles",
+          "severity": "Medium",
+          "description": "Home graph references PERSON_ID without declaring it.",
+          "recommendation": "Paste fixes/01-person-home-graph-node.jsonld into the home graph.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Schema validator resolves founder @id on /fr"
+        },
+        {
+          "title": "sameAs lists only the share.google shortlink",
+          "severity": "High",
+          "description": "ORG_SAME_AS has one entry.",
+          "recommendation": "Add linkedin.com/company/makraz, github.com/makraz, the Google Maps place URL and directory profiles once live.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "JSON-LD sameAs has ≥ 4 URLs"
+        },
+        {
+          "title": "LocalBusiness fields missing",
+          "severity": "High",
+          "description": "No postalCode, addressRegion, geo, hasMap or openingHoursSpecification.",
+          "recommendation": "Add them to the Organization/ProfessionalService node in src/lib/entities.ts.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Rich Results Test shows geo + hours"
+        },
+        {
+          "title": "Blog author redeclared; shared og image",
+          "severity": "Low",
+          "description": "Each post re-declares the Person instead of referencing @id.",
+          "recommendation": "Apply fixes/02-blog-author-by-reference.jsonld.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Posts reference PERSON_ID"
+        },
+        {
+          "title": "No CollectionPage on blog index or ContactPage on contact",
+          "severity": "Medium",
+          "description": "Contact page has no JSON-LD.",
+          "recommendation": "Apply fixes/03-blog-collectionpage.jsonld and fixes/04-contactpage.jsonld.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Schema validator on /fr/blog and /fr/contact"
+        },
+        {
+          "title": "Case studies lack Article/CreativeWork schema with dates",
+          "severity": "Low",
+          "description": "No structured dates or outcomes on portfolio detail pages.",
+          "recommendation": "Add CreativeWork with dateCreated, client, url.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Schema validator on a case study"
+        },
+        {
+          "title": "FAQPage on 9 posts",
+          "severity": "Info",
+          "description": "Valid; Google shows FAQ rich results only for gov/health, but AI engines still parse it.",
+          "recommendation": "Keep.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "n/a"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 95,
+      "weight": 0.1,
+      "what_works": [
+        "Lighthouse 99–100 mobile and desktop (lab)",
+        "Static HTML on Cloudflare edge; low TTFB"
+      ],
+      "findings": [
+        {
+          "title": "Umami recorder.js (191 KB) loads on every visit",
+          "severity": "Medium",
+          "description": "Session recorder from src/components/seo/Analytics.astro is an INP risk on low-end phones.",
+          "recommendation": "Drop the recorder or sample it (e.g. 10% of sessions), keep the plain tracker.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Network panel: no recorder.js on default visit"
+        },
+        {
+          "title": "No fetchpriority on portfolio hero images",
+          "severity": "Low",
+          "description": "LCP image not prioritized.",
+          "recommendation": "Add fetchpriority=high + loading=eager to the first hero.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Lighthouse LCP request priority = High"
+        },
+        {
+          "title": "No font preload; 24 font faces; 56 KB CSS with base64 Arabic fonts",
+          "severity": "Low",
+          "description": "Arabic fonts inlined into CSS for every locale.",
+          "recommendation": "Move Arabic faces to files loaded only on /ar, preload the primary Latin face.",
+          "effort": "Medium",
+          "surface": "Codebase",
+          "verify_check": "CSS size on /fr < 30 KB"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 71,
+      "weight": 0.1,
+      "what_works": [
+        "llms.txt with 121 URLs, all 200; .md copies; RSS; agent-skills; Link headers",
+        "All major AI crawlers allowed in robots.txt"
+      ],
+      "findings": [
+        {
+          "title": "No directory or third-party presence",
+          "severity": "High",
+          "description": "0/5 grounding queries surfaced MAKRAZ; competitors appear via Clutch, Sortlist, Kerix.",
+          "recommendation": "Create Clutch, Sortlist and Kerix profiles with the same name, address and descriptor; link makraz.com.",
+          "effort": "Medium",
+          "surface": "Off-site",
+          "verify_check": "Brand query returns a directory profile"
+        },
+        {
+          "title": "GitHub company field reads TechMyTeam; no makraz.com link",
+          "severity": "Medium",
+          "description": "Neutral off-site consistency item.",
+          "recommendation": "Set the github.com/makraz profile website to makraz.com and align the bio with the descriptor.",
+          "effort": "Low",
+          "surface": "Off-site",
+          "verify_check": "Profile shows makraz.com"
+        },
+        {
+          "title": "LinkedIn company page not linked from site or sameAs",
+          "severity": "Medium",
+          "description": "linkedin.com/company/makraz exists.",
+          "recommendation": "Add to sameAs and footer; put makraz.com on the page.",
+          "effort": "Low",
+          "surface": "Off-site",
+          "verify_check": "LinkedIn page shows the domain"
+        },
+        {
+          "title": "WebMCP registration unverified; no Content-Signal",
+          "severity": "Low",
+          "description": "WebMcp.astro calls only provideContext; robots.txt has no Content-Signal line.",
+          "recommendation": "Add Content-Signal: search=yes, ai-input=yes to robots.txt; test WebMCP in a supporting browser.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl robots.txt | grep Content-Signal"
+        },
+        {
+          "title": "Cloudflare pass-through for PerplexityBot unverified",
+          "severity": "Low",
+          "description": "Bot Fight / AI Crawl Control may block.",
+          "recommendation": "Check Security Events for PerplexityBot and allow it.",
+          "effort": "Low",
+          "surface": "Cloudflare",
+          "verify_check": "Security Events show 200 for PerplexityBot"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 90,
+      "weight": 0.05,
+      "what_works": [
+        "Astro-optimized WebP/AVIF with width/height",
+        "Descriptive alt text in all three languages"
+      ],
+      "findings": [
+        {
+          "title": "Founder JPG unoptimized and served with max-age=0",
+          "severity": "Low",
+          "description": "Bypasses the image pipeline.",
+          "recommendation": "Import through astro:assets so it gets hashing and long cache.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "curl -sI founder image | grep cache-control"
+        },
+        {
+          "title": "Logo PNG without explicit width/height",
+          "severity": "Low",
+          "description": "Minor CLS risk; PNG heavier than SVG.",
+          "recommendation": "Use SVG or set width/height.",
+          "effort": "Low",
+          "surface": "Codebase",
+          "verify_check": "Lighthouse: no unsized images"
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "websearch_proxy",
+    "note": "No keyword API available; volume, difficulty and position are null by design. Difficulty is a SERP-composition estimate.",
+    "items": [
+      {
+        "keyword": "prix création site web Maroc",
+        "cluster": "websites",
+        "intent": "commercial",
+        "est_difficulty": "high (Kolonell dozens of MAD pages)",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "blog guides, directories",
+        "recommended_action": "Publish MAD ranges guide, FR first",
+        "target_url": "NEW /fr/blog/prix-site-web-maroc",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "création site vitrine PME Maroc",
+        "cluster": "websites",
+        "intent": "commercial",
+        "est_difficulty": "high",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Sortlist/Clutch listings",
+        "recommended_action": "Add range, timeline, FAQ and FAQPage schema",
+        "target_url": "/fr/services/sites-internet",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "agence web Maroc",
+        "cluster": "agency",
+        "intent": "commercial",
+        "est_difficulty": "high (directories dominate)",
+        "opportunity": "low",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Clutch, Sortlist, GoodFirms",
+        "recommended_action": "Do not chase head term; get profiles on those directories",
+        "target_url": "/fr",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "comment choisir une agence web Maroc",
+        "cluster": "agency",
+        "intent": "commercial",
+        "est_difficulty": "medium",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "vendor guides, FR generic guides",
+        "recommended_action": "Checklist guide; fix choisir-agence slug",
+        "target_url": "NEW /fr/blog/choisir-agence-web-maroc",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "création boutique en ligne Maroc",
+        "cluster": "e-commerce",
+        "intent": "commercial",
+        "est_difficulty": "medium-high",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "blog, Hostinger/Shopify",
+        "recommended_action": "Add CMI, COD, carriers section",
+        "target_url": "/fr/services/e-commerce",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "intégration paiement CMI site e-commerce",
+        "cluster": "e-commerce",
+        "intent": "informational/commercial",
+        "est_difficulty": "medium (Kolonell only)",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "blog",
+        "recommended_action": "Technical CMI + COD guide",
+        "target_url": "NEW /fr/blog/paiement-cmi-cod-maroc",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "paiement à la livraison Maroc e-commerce",
+        "cluster": "e-commerce",
+        "intent": "informational",
+        "est_difficulty": "medium",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "news (Le360, Challenge)",
+        "recommended_action": "Fold into CMI/COD guide, return-rate angle",
+        "target_url": "NEW /fr/blog/paiement-cmi-cod-maroc",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "prix boutique en ligne Maroc",
+        "cluster": "e-commerce",
+        "intent": "commercial",
+        "est_difficulty": "medium",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "blog",
+        "recommended_action": "Cost guide, Shopify vs custom",
+        "target_url": "NEW /fr/blog/prix-boutique-en-ligne-maroc",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "développement application mobile Maroc",
+        "cluster": "mobile",
+        "intent": "commercial",
+        "est_difficulty": "high",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Sortlist, Clutch app-dev lists",
+        "recommended_action": "Add stack (RN/Flutter/native), proof, FAQ",
+        "target_url": "/fr/services/applications-mobiles",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "prix application mobile Maroc",
+        "cluster": "mobile",
+        "intent": "commercial",
+        "est_difficulty": "medium (no MAD source found)",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "freelance marketplaces only",
+        "recommended_action": "Cost guide with MVP and back-office",
+        "target_url": "NEW /fr/blog/prix-application-mobile-maroc",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "développement MVP startup Maroc",
+        "cluster": "mvp",
+        "intent": "commercial",
+        "est_difficulty": "medium",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "few Moroccan results",
+        "recommended_action": "Strengthen service page, link the existing MVP post",
+        "target_url": "/fr/services/mvp-lancement-rapide",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "financement MVP Innov Invest Tech Start",
+        "cluster": "mvp",
+        "intent": "informational",
+        "est_difficulty": "low",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "news (Telquel, Medias24, AllAfrica)",
+        "recommended_action": "Guide: Tamwilcom Tech Start up to 400k MAD (unverified; confirm on Tamwilcom)",
+        "target_url": "NEW /fr/blog/financer-mvp-innov-invest",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "développement SaaS sur mesure Maroc",
+        "cluster": "web-apps",
+        "intent": "commercial",
+        "est_difficulty": "medium",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "none specific",
+        "recommended_action": "Optimise SaaS page, multi-tenant/billing proof",
+        "target_url": "/fr/services/applications-web-saas",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "CTO à temps partagé Maroc",
+        "cluster": "leadership",
+        "intent": "commercial",
+        "est_difficulty": "low (no Moroccan provider surfaced)",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Malt FR profiles, thectoclub",
+        "recommended_action": "Own the term; rate model, when-to-hire guide",
+        "target_url": "/fr/services/cto-a-la-demande",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "fractional CTO Morocco",
+        "cluster": "leadership",
+        "intent": "commercial",
+        "est_difficulty": "low",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "US/EU providers",
+        "recommended_action": "EN page: Morocco/nearshore angle",
+        "target_url": "/en/services/fractional-cto (verify slug)",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "software development company Morocco nearshore",
+        "cluster": "web-apps",
+        "intent": "commercial",
+        "est_difficulty": "high",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Clutch, Kolonell EN nearshore guide",
+        "recommended_action": "EN landing for EU buyers",
+        "target_url": "/en/services/development",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "agence SEO Maroc",
+        "cluster": "seo",
+        "intent": "commercial",
+        "est_difficulty": "high",
+        "opportunity": "low-medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Sortlist, GoodFirms, llmrefs",
+        "recommended_action": "Skip head term; target multilingual SEO niche",
+        "target_url": "/fr/services/referencement-naturel-seo",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "SEO multilingue Maroc français arabe",
+        "cluster": "seo",
+        "intent": "informational/commercial",
+        "est_difficulty": "low",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "none dominant",
+        "recommended_action": "Promote existing post; link from SEO page; add AR depth",
+        "target_url": "/fr/blog/seo-multilingue-maroc",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "coût site arabe supplément langue",
+        "cluster": "seo/agency",
+        "intent": "informational",
+        "est_difficulty": "low",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "one Kolonell mention (20-35%)",
+        "recommended_action": "Add trilingual pricing note to price guide",
+        "target_url": "NEW /fr/blog/prix-site-web-maroc",
+        "language": "fr",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "تصميم موقع إلكتروني المغرب سعر",
+        "cluster": "websites",
+        "intent": "commercial",
+        "est_difficulty": "low-medium (Avito ads, Khamsat)",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "marketplace ads",
+        "recommended_action": "Native AR pricing/FAQ",
+        "target_url": "/ar/services/websites (verify slug)",
+        "language": "ar",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "متجر إلكتروني المغرب الدفع عند الاستلام",
+        "cluster": "e-commerce",
+        "intent": "commercial",
+        "est_difficulty": "low-medium",
+        "opportunity": "high",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Avito ads",
+        "recommended_action": "Native AR e-commerce page section",
+        "target_url": "/ar/services/e-commerce (verify slug)",
+        "language": "ar",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "تطوير تطبيقات المغرب",
+        "cluster": "mobile",
+        "intent": "commercial",
+        "est_difficulty": "low-medium",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "Clutch, freelancers",
+        "recommended_action": "Native AR copy, proof",
+        "target_url": "/ar/services/mobile-apps (verify slug)",
+        "language": "ar",
+        "data_source": "websearch_proxy"
+      },
+      {
+        "keyword": "maintenance / reprise application existante Maroc",
+        "cluster": "maintenance",
+        "intent": "commercial",
+        "est_difficulty": "low",
+        "opportunity": "medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": null,
+        "serp_features": "none found",
+        "recommended_action": "Rescue/takeover case and checklist",
+        "target_url": "/fr/services/maintenance-optimisation",
+        "language": "en",
+        "data_source": "websearch_proxy"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "question_mining_fallback",
+    "items": [
+      {
+        "question": "Combien coûte un site web au Maroc ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW prix-site-web-maroc",
+        "serp_format": "guide + table",
+        "language": "fr"
+      },
+      {
+        "question": "Combien coûte une boutique en ligne avec CMI ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW prix-boutique-en-ligne-maroc",
+        "serp_format": "guide + table",
+        "language": "fr"
+      },
+      {
+        "question": "Faut-il garder le paiement à la livraison (COD) ?",
+        "source_type": "autocomplete_or_forum (news titles)",
+        "intent": "informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW paiement-cmi-cod-maroc",
+        "serp_format": "article/FAQ",
+        "language": "fr"
+      },
+      {
+        "question": "Combien coûte une application mobile au Maroc ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW prix-application-mobile-maroc",
+        "serp_format": "guide",
+        "language": "fr"
+      },
+      {
+        "question": "Combien de temps pour un MVP ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "partial",
+        "target_url": "/fr/services/mvp-lancement-rapide",
+        "serp_format": "FAQ",
+        "language": "fr"
+      },
+      {
+        "question": "Comment choisir une agence web au Maroc ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW choisir-agence-web-maroc",
+        "serp_format": "checklist",
+        "language": "fr"
+      },
+      {
+        "question": "Pourquoi l'arabe ajoute-t-il au coût d'un site ?",
+        "source_type": "inferred_question",
+        "intent": "informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "partial",
+        "target_url": "seo-multilingue-maroc",
+        "serp_format": "FAQ",
+        "language": "fr"
+      },
+      {
+        "question": "Qui garde le nom de domaine et le code source ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "decision",
+        "answered_on_site": "no",
+        "target_url": "/fr/contact + services FAQ",
+        "serp_format": "FAQ",
+        "language": "fr"
+      },
+      {
+        "question": "Un CTO à temps partagé, quand et combien ?",
+        "source_type": "inferred_question",
+        "intent": "informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "partial",
+        "target_url": "/fr/services/cto-a-la-demande",
+        "serp_format": "guide",
+        "language": "fr"
+      },
+      {
+        "question": "Innov Invest peut-il financer mon MVP ?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW financer-mvp-innov-invest",
+        "serp_format": "guide",
+        "language": "fr"
+      },
+      {
+        "question": "Shopify, WooCommerce ou sur mesure au Maroc ?",
+        "source_type": "inferred_question",
+        "intent": "commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "NEW prix-boutique-en-ligne-maroc",
+        "serp_format": "comparison",
+        "language": "fr"
+      },
+      {
+        "question": "Comment être trouvé en français, arabe et anglais ?",
+        "source_type": "inferred_question",
+        "intent": "informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "yes",
+        "target_url": "/fr/blog/seo-multilingue-maroc",
+        "serp_format": "article",
+        "language": "fr"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "recurring organic hits across 10 queries; directory data self-declared; not fetched",
+    "competitors": [
+      "Kolonell",
+      "Digital Nova",
+      "Technopek"
+    ],
+    "dimensions": [
+      {
+        "dimension": "Published pricing",
+        "your_site": "none",
+        "competitors": "Kolonell publishes MAD ranges",
+        "winner": "competitors"
+      },
+      {
+        "dimension": "Third-party reviews / directories",
+        "your_site": "none",
+        "competitors": "Clutch/Sortlist/Kerix profiles",
+        "winner": "competitors"
+      },
+      {
+        "dimension": "Technical quality (CWV, hreflang, schema)",
+        "your_site": "Lighthouse 99–100, full hreflang, entity graph",
+        "competitors": "not measured",
+        "winner": "makraz.com (lab only)"
+      },
+      {
+        "dimension": "Trilingual coverage incl. native Arabic",
+        "your_site": "fr/en/ar on all pages",
+        "competitors": "mostly FR",
+        "winner": "makraz.com"
+      },
+      {
+        "dimension": "E-commerce local payments content (CMI/COD)",
+        "your_site": "none",
+        "competitors": "Kolonell covers",
+        "winner": "competitors"
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Website cost in MAD (incl. AR surcharge)",
+      "gap_type": "pricing",
+      "funnel_stage": "consideration",
+      "why_it_matters": "highest-intent query; competitor owns it; MAKRAZ publishes no price",
+      "recommended_format": "guide + table, FR then EN/AR",
+      "priority": "high",
+      "effort": "medium"
+    },
+    {
+      "topic": "E-commerce: CMI + COD + carriers + cost",
+      "gap_type": "commercial/local",
+      "funnel_stage": "consideration",
+      "why_it_matters": "local differentiator; only Kolonell covers it",
+      "recommended_format": "2 guides (cost, payments)",
+      "priority": "high",
+      "effort": "medium"
+    },
+    {
+      "topic": "Mobile app and MVP/SaaS cost in MAD",
+      "gap_type": "pricing",
+      "funnel_stage": "consideration",
+      "why_it_matters": "core offer; no MAD source found, so possible first mover",
+      "recommended_format": "1 guide each or combined hub",
+      "priority": "high",
+      "effort": "medium"
+    },
+    {
+      "topic": "Fractional CTO Morocco",
+      "gap_type": "uncontested",
+      "funnel_stage": "awareness",
+      "why_it_matters": "no Moroccan provider surfaced",
+      "recommended_format": "pillar guide + page tuning",
+      "priority": "high",
+      "effort": "low"
+    },
+    {
+      "topic": "How to choose an agency (+ fix slug)",
+      "gap_type": "comparison",
+      "funnel_stage": "consideration",
+      "why_it_matters": "evaluation stage; slug mismatch",
+      "recommended_format": "checklist",
+      "priority": "medium",
+      "effort": "low"
+    },
+    {
+      "topic": "Funding MVP with Innov Invest / Tech Start",
+      "gap_type": "startup informational",
+      "funnel_stage": "consideration",
+      "why_it_matters": "removes budget objection",
+      "recommended_format": "guide (verify eligibility on Tamwilcom)",
+      "priority": "medium",
+      "effort": "medium"
+    },
+    {
+      "topic": "Third-party proof (Clutch, Sortlist, Google)",
+      "gap_type": "trust",
+      "funnel_stage": "decision",
+      "why_it_matters": "all competitors surface via directories",
+      "recommended_format": "create profiles, collect reviews",
+      "priority": "medium",
+      "effort": "low"
+    },
+    {
+      "topic": "Native Arabic commercial content",
+      "gap_type": "language",
+      "funnel_stage": "consideration",
+      "why_it_matters": "AR queries show only ads/marketplaces",
+      "recommended_format": "native AR guides, not translations",
+      "priority": "medium",
+      "effort": "high"
+    },
+    {
+      "topic": "Dev-tool posts repositioned",
+      "gap_type": "structure",
+      "funnel_stage": "n/a",
+      "why_it_matters": "3/6 posts off-ICP dilute topical focus",
+      "recommended_format": "keep under a /blog \"Ingénierie\" tag, stop adding",
+      "priority": "low",
+      "effort": "low"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Technically agent-ready (llms.txt, .md copies, open robots), but invisible as an entity: 0/5 grounding queries surfaced MAKRAZ.",
+    "score": 71,
+    "citability_score": 15,
+    "agentic_fraction": null,
+    "llms_txt": {
+      "status": "present",
+      "http": 200,
+      "descriptor": "agence digitale",
+      "ai_directives": false
+    },
+    "crawlers": {
+      "OAI-SearchBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "PerplexityBot": "allowed (robots; CF unverified)",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "Applebot-Extended": "allowed"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-02",
+    "recheck_date": "2026-12-31",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Proxy only: web search results, not live ChatGPT/Perplexity/Gemini answers.",
+    "queries": [
+      {
+        "query": "MAKRAZ agence digitale Maroc",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "none"
+      },
+      {
+        "query": "Hamza Makraz founder MAKRAZ SARLAU",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "none"
+      },
+      {
+        "query": "makraz.com",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "none"
+      },
+      {
+        "query": "agence digitale Maroc création site web et applications sur mesure",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "none"
+      },
+      {
+        "query": "best digital agency in Morocco for web apps and SEO",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "none"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "MAKRAZ",
+    "alternate_names": [
+      "MAKRAZ SARLAU",
+      "makraz.com"
+    ],
+    "profiles": [
+      {
+        "platform": "Google Business Profile",
+        "url": "https://share.google/WllPHd9fKnFBdVmS0",
+        "links_to_site": null,
+        "name_match": "Unverified",
+        "facts_status": "Unverified",
+        "notes": "Shortlink only (302 to google.com search); replace with the Maps place URL"
+      },
+      {
+        "platform": "LinkedIn company",
+        "url": "https://www.linkedin.com/company/makraz",
+        "links_to_site": null,
+        "name_match": "Match",
+        "facts_status": "Unverified",
+        "notes": "Exists; not in sameAs or footer"
+      },
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/makraz",
+        "links_to_site": false,
+        "name_match": "Match",
+        "facts_status": "Inconsistent",
+        "notes": "Company field reads TechMyTeam; no makraz.com link. Neutral consistency item."
+      },
+      {
+        "platform": "Clutch / Sortlist / Kerix",
+        "url": null,
+        "links_to_site": false,
+        "name_match": "Not found",
+        "facts_status": "Missing",
+        "notes": "No profile on any directory that dominates the category SERPs"
+      }
+    ],
+    "fact_contradictions": [
+      "GitHub company field (TechMyTeam) differs from MAKRAZ; align or leave neutral, but add makraz.com"
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "Postal code and exact geo coordinates for Centre d'affaires Itrane, Bureau B52, Marrakech",
+      "Opening hours",
+      "Google Maps place URL (currently share.google shortlink only)",
+      "Testimonial names/companies (need client consent)",
+      "Innov Invest / Tech Start eligibility on Tamwilcom"
+    ],
+    "files": [
+      {
+        "filename": "fixes/01-person-home-graph-node.jsonld",
+        "type": "jsonld",
+        "title": "Person node in home graph",
+        "target": "/fr, /en, /ar home",
+        "impact": "Resolves dangling founder @id",
+        "effort": "Low",
+        "ready_to_paste": true,
+        "has_placeholders": false
+      },
+      {
+        "filename": "fixes/02-blog-author-by-reference.jsonld",
+        "type": "jsonld",
+        "title": "Blog author by @id reference",
+        "target": "blog posts",
+        "impact": "One canonical Person entity",
+        "effort": "Low",
+        "ready_to_paste": true,
+        "has_placeholders": false
+      },
+      {
+        "filename": "fixes/03-blog-collectionpage.jsonld",
+        "type": "jsonld",
+        "title": "CollectionPage for blog index",
+        "target": "/[lang]/blog",
+        "impact": "Typed listing page",
+        "effort": "Low",
+        "ready_to_paste": true,
+        "has_placeholders": false
+      },
+      {
+        "filename": "fixes/04-contactpage.jsonld",
+        "type": "jsonld",
+        "title": "ContactPage",
+        "target": "/[lang]/contact",
+        "impact": "Typed contact page tied to the Organization",
+        "effort": "Low",
+        "ready_to_paste": true,
+        "has_placeholders": false
+      },
+      {
+        "filename": "fixes/05-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Titles and descriptions over limits",
+        "target": "i18n seo.* keys",
+        "impact": "No truncated SERP titles",
+        "effort": "Low",
+        "ready_to_paste": false,
+        "has_placeholders": true
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "tier": 0,
+      "status": "INSUFFICIENT DATA",
+      "commoncrawl_pagerank_rank": 9606198,
+      "verified_client_links": "0 of 6 client/community sites + 5 codestika work pages"
+    },
+    "sxo": {
+      "gap_score": 66,
+      "previous": 62,
+      "serp_dominant_type": "directory/listicle",
+      "personas": {
+        "SME FR": 70,
+        "mobile founder": 64,
+        "EU buyer": 56,
+        "comparer": 53,
+        "AR SME": 55,
+        "ADD-confused": 57
+      }
+    },
+    "visual_mobile": {
+      "viewport_meta": true,
+      "horizontal_scroll": false,
+      "rtl_ar_correct": true,
+      "overlaps": 0,
+      "text_overflow": 0,
+      "header_controls_px": 40,
+      "mobile_inner_cta_above_fold": false,
+      "images_score": 90
+    },
+    "local": {
+      "score": 57,
+      "previous": 58,
+      "nap_consistent": true,
+      "address": "Centre d'affaires Itrane, Bureau B52, Marrakech"
+    },
+    "agentic_ux": {
+      "score": 100,
+      "previous": 96
+    }
+  },
+  "limitations": [
+    "No Google Search Console, GA4 or CrUX: no field CWV, no real rankings or impressions",
+    "No Moz/Ahrefs/DataForSEO: keyword volume, difficulty and backlink counts are null",
+    "PageSpeed Insights API returned 429; performance is local Lighthouse lab only; Lighthouse agentic fraction unavailable",
+    "Assistant visibility is a WebSearch proxy, not live ChatGPT/Perplexity/Gemini answers",
+    "Images category scored 90 by carry-over: the visual agent returned no numeric score"
+  ],
+  "recheck": {
+    "target_date": "2026-12-31",
+    "checks": [
+      "Re-run the 5 grounding queries",
+      "Count directory profiles linking to makraz.com (target ≥ 2)",
+      "JSON-LD sameAs ≥ 4 URLs on /fr",
+      "curl -sIL http://makraz.ma: 1 redirect",
+      "Rich Results Test on /fr, /fr/contact, a post",
+      "Recount verified backlinks from client sites"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Entity and quick wins",
+        "timeframe": "Week 1",
+        "items": [
+          "Clutch, Sortlist, Kerix profiles",
+          "sameAs: LinkedIn, GitHub, Maps place URL",
+          "Ask clients for footer/credit links",
+          "Paste fixes 01–05",
+          "LocalBusiness fields",
+          "makraz.ma single hop"
+        ]
+      },
+      {
+        "name": "Phase 2: Proof",
+        "timeframe": "Weeks 2–3",
+        "items": [
+          "Named testimonials",
+          "One figure per case study",
+          "Evidence for ten years / network claims",
+          "Request first Google reviews"
+        ]
+      },
+      {
+        "name": "Phase 3: Commercial content",
+        "timeframe": "Weeks 3–8",
+        "items": [
+          "MAD price guides (site, e-commerce CMI/COD, mobile/MVP)",
+          "EN agency landing",
+          "Service page expansion with price/FAQ",
+          "Fix choisir-agence slug + real guide",
+          "Fractional CTO Morocco page"
+        ]
+      },
+      {
+        "name": "Phase 4: Polish",
+        "timeframe": "Ongoing",
+        "items": [
+          "Umami recorder sampling",
+          "Security headers + security.txt",
+          "Arabic font split",
+          "Native AR guides"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

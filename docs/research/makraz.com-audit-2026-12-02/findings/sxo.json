@@ -1,0 +1,69 @@
+{
+ "sxo_gap_score": 66,
+ "previous": 62,
+ "mismatch": "HIGH (directory-dominated SERPs)",
+ "serp": {
+  "agence digitale Maroc": "news/gov+directories, low conf",
+  "création site web Maroc": "directory 85%",
+  "développement application mobile Maroc": "directory 40%+marketplace 25%",
+  "web development agency Morocco": "directory 100%",
+  "ar": "English directories 95%"
+ },
+ "personas": {
+  "SME FR": 70,
+  "mobile founder": 64,
+  "EU buyer": 56,
+  "comparer": 53,
+  "AR SME": 55,
+  "ADD-confused": 57
+ },
+ "findings": [
+  {
+   "id": 1,
+   "severity": "HIGH",
+   "title": "No third-party proof vs directory SERP"
+  },
+  {
+   "id": 2,
+   "severity": "HIGH",
+   "title": "EN pages not targeting web development agency Morocco"
+  },
+  {
+   "id": 3,
+   "severity": "MEDIUM",
+   "title": "No price/delay/FAQ"
+  },
+  {
+   "id": 4,
+   "severity": "MEDIUM",
+   "title": "Generic service H1s"
+  },
+  {
+   "id": 5,
+   "severity": "MEDIUM",
+   "title": "Home lacks direct service links"
+  },
+  {
+   "id": 6,
+   "severity": "MEDIUM",
+   "title": "Home ambiguous vs ADD, no visible city"
+  },
+  {
+   "id": 7,
+   "severity": "MEDIUM",
+   "title": "AR query vocabulary"
+  },
+  {
+   "id": 8,
+   "severity": "LOW",
+   "title": "Thin schema"
+  },
+  {
+   "id": 9,
+   "severity": "RESOLVED",
+   "title": "Home communication title"
+  }
+ ],
+ "question_signals_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+ "details": "findings/sxo.md"
+}

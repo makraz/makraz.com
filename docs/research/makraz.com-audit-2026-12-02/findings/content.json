@@ -1,0 +1,108 @@
+{
+ "audit": "content",
+ "date": "2026-12-02",
+ "scores": {
+  "content_quality": 74,
+  "on_page": 86,
+  "eeat": {
+   "experience": 64,
+   "expertise": 74,
+   "authoritativeness": 50,
+   "trustworthiness": 72,
+   "weighted": 67
+  },
+  "ai_citation_readiness": 64
+ },
+ "metadata_template": {
+  "pages_checked": 123,
+  "site_risk": "low",
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "flags": "4 low brand_suffix_in_description (3 false positives)"
+ },
+ "content_quality_py": {
+  "filler": 0,
+  "flags": [
+   "low-density: design, sites-internet",
+   "thin-content: choisir-agence.fr"
+  ]
+ },
+ "fact_contradictions": [],
+ "status_vs_previous": {
+  "fixed": [
+   "F1 FR descriptor",
+   "title suffix"
+  ],
+  "persists": [
+   "F2->N1",
+   "F3->N3",
+   "F4->N4",
+   "F5->N5",
+   "F6->N6",
+   "F7->N7",
+   "F8->N8"
+  ],
+  "new": [
+   "N2 unevidenced credentials (split from F2/F5)",
+   "N9 positive: clean metadata"
+  ]
+ },
+ "findings": [
+  {
+   "id": "N1",
+   "severity": "high",
+   "title": "Anonymous testimonials, no measured outcomes",
+   "fix": "Name sources or remove; one figure per case study",
+   "file": "src/i18n/*.json home.tm*_a; src/content/case-studies"
+  },
+  {
+   "id": "N2",
+   "severity": "high",
+   "title": "Credentials (ten years, certified network) unevidenced",
+   "fix": "Verifiable bio facts, name certifications or drop",
+   "file": "src/i18n/*.json about.t_bio, about.t_desc"
+  },
+  {
+   "id": "N3",
+   "severity": "medium",
+   "title": "Thin service/about/blog pages",
+   "fix": "Expand design, communication, direction-technique, MVP article; add inlinks",
+   "file": "src/content/services, blog"
+  },
+  {
+   "id": "N4",
+   "severity": "medium",
+   "title": "FR slug choisir-agence serves MVP article",
+   "fix": "Rename slug + 301",
+   "file": "src/content/blog/choisir-agence.fr.md"
+  },
+  {
+   "id": "N5",
+   "severity": "medium",
+   "title": "Author depth",
+   "fix": "Author box and verifiable facts",
+   "file": "blog layout, about"
+  },
+  {
+   "id": "N6",
+   "severity": "low",
+   "title": "Generic duplicate one-word H1s FR/EN",
+   "fix": "Add descriptor to H1",
+   "file": "src/content/services"
+  },
+  {
+   "id": "N7",
+   "severity": "low",
+   "title": "AR parity and 12 short AR descriptions",
+   "fix": "Native review",
+   "file": "src/i18n/ar.json"
+  },
+  {
+   "id": "N8",
+   "severity": "low",
+   "title": "No dateModified on service/case pages",
+   "fix": "Emit from git date",
+   "file": "src/pages/[lang]/services"
+  }
+ ]
+}

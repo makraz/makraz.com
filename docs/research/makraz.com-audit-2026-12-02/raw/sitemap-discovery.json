@@ -1,0 +1,159 @@
+{
+  "target": "https://makraz.com",
+  "robots_url": "https://makraz.com/robots.txt",
+  "declared": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://makraz.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://makraz.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://makraz.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://makraz.com/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null,
+  "expanded": {
+    "files": [
+      {
+        "url": "https://makraz.com/sitemap-index.xml",
+        "query_redacted": false,
+        "source": "robots.txt",
+        "status_code": 200,
+        "kind": "sitemapindex",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 224,
+        "decompressed_bytes": null,
+        "url_count": 0,
+        "child_count": 1,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 1,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": "2026-12-02T01:05:28.000Z",
+        "lastmod_newest": "2026-12-02T01:05:28.000Z",
+        "lastmod_most_common": "2026-12-02T01:05:28.000Z",
+        "lastmod_identical_share": 1.0,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": []
+      },
+      {
+        "url": "https://makraz.com/sitemap-0.xml",
+        "query_redacted": false,
+        "source": "sitemapindex",
+        "parent": "https://makraz.com/sitemap-index.xml",
+        "status_code": 200,
+        "kind": "urlset",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 60647,
+        "decompressed_bytes": null,
+        "url_count": 123,
+        "child_count": 0,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 123,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": "2026-10-04T01:37:46.000Z",
+        "lastmod_newest": "2026-12-02T01:05:28.000Z",
+        "lastmod_most_common": "2026-11-25T02:03:56.000Z",
+        "lastmod_identical_share": 0.5854,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": [
+          "https://makraz.com/ar",
+          "https://makraz.com/ar/about",
+          "https://makraz.com/ar/blog",
+          "https://makraz.com/ar/blog/claude-code-skills",
+          "https://makraz.com/ar/blog/ddev-claude",
+          "https://makraz.com/ar/blog/kiri-vs-orbstack",
+          "https://makraz.com/ar/blog/multilingual-seo-morocco",
+          "https://makraz.com/ar/blog/mvp-without-technical-debt",
+          "https://makraz.com/ar/blog/website-or-platform",
+          "https://makraz.com/ar/contact",
+          "https://makraz.com/ar/legal-notice",
+          "https://makraz.com/ar/portfolio",
+          "https://makraz.com/ar/portfolio/aya",
+          "https://makraz.com/ar/portfolio/farblieferant",
+          "https://makraz.com/ar/portfolio/palmarena",
+          "https://makraz.com/ar/portfolio/phpmorocco",
+          "https://makraz.com/ar/services",
+          "https://makraz.com/ar/services/advisory-coaching",
+          "https://makraz.com/ar/services/api-integrations",
+          "https://makraz.com/ar/services/branding-identity"
+        ]
+      }
+    ],
+    "totals": {
+      "sitemap_files": 2,
+      "total_urls": 123,
+      "unique_urls": 123,
+      "duplicates_within_files": 0,
+      "duplicates_across_files": 0,
+      "invalid_locs": 0
+    },
+    "children": {
+      "limit": 50,
+      "listed": 1,
+      "fetched": 1,
+      "skipped": 0
+    },
+    "truncated": false,
+    "sample_size": 20
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "tier": 0,
+ "score": "INSUFFICIENT DATA",
+ "commoncrawl": {
+  "release": "cc-main-2026-sep-oct-nov",
+  "confidence": 0.5,
+  "pagerank": 5.88e-09,
+  "pagerank_rank": 9606198,
+  "harmonic_centrality": 12877657,
+  "harmonic_centrality_rank": 10325032,
+  "n_hosts": 2,
+  "in_crawl": true,
+  "in_rankings": true
+ },
+ "verification": {
+  "target": "https://www.makraz.com/",
+  "verified": 0,
+  "checked": 7,
+  "link_removed": 6,
+  "error": 1,
+  "results": {
+   "codestika.com": "link_removed",
+   "phpmorocco.ma": "link_removed",
+   "marrakechphp.ma": "link_removed",
+   "farblieferant.de": "link_removed",
+   "ayapsychomotricite.ma": "link_removed",
+   "palmarena.ma": "link_removed",
+   "marrakechphp.org": "error_dns"
+  },
+  "scope": "homepages only"
+ },
+ "changes_vs_2026-11-23": "CC unchanged; added codestika.com and marrakechphp.ma, both no homepage link",
+ "findings": [
+  {
+   "priority": "High",
+   "text": "No verified backlinks from known referrers; request credited links on specific pages"
+  },
+  {
+   "priority": "Medium",
+   "text": "Add Moz key for counts/DA"
+  }
+ ]
+}

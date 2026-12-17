@@ -1,0 +1,12 @@
+{"score":74,"previous_score":74,"delta":"no change: none of the 2026-11-23 recommendations were applied",
+"detected":{"home":["Organization","ProfessionalService","WebSite"],"about":["AboutPage","Person"],"blog_posts_18":["BlogPosting","BreadcrumbList"],"blog_posts_with_FAQPage_9":["FAQPage"],"services_72":["BreadcrumbList"],"portfolio_12":["BreadcrumbList"],"none":["blog index","services index","portfolio index","contact","legal (all locales)"]},
+"findings":[
+{"id":"S1","severity":"Medium","title":"Person @id only defined on About; home founder reference dangling","fix":"fixes/01-person-home-graph-node.jsonld"},
+{"id":"S2","severity":"Low","title":"BlogPosting redeclares author Person with jobTitle/url and image is shared og-image.png","fix":"fixes/02-blog-author-by-reference.jsonld"},
+{"id":"S3","severity":"Low","title":"sameAs: Organization has only a share.google URL; Person none","fix":null},
+{"id":"S4","severity":"Low","title":"No CollectionPage / ContactPage on blog index and contact","fix":"fixes/03-blog-collectionpage.jsonld, fixes/04-contactpage.jsonld"},
+{"id":"S5","severity":"Info","title":"FAQPage on 9 posts: no Google SERP benefit since 2026-05-07, AI/GEO benefit unconfirmed"},
+{"id":"S6","severity":"Info","title":"Service pages carry BreadcrumbList only; Service node optional, no rich result"},
+{"id":"S7","severity":"Info","title":"JSON.stringify into set:html does not escape '<'; safe today (own content) but harden if CMS/user text is ever added"}],
+"unconfirmed_facts":["LinkedIn/GitHub sameAs URLs","postalCode and geo for Marrakech","opening hours","per-post images","Hamza jobTitle per locale (from i18n)"],
+"fix_files":["fixes/01-person-home-graph-node.jsonld","fixes/02-blog-author-by-reference.jsonld","fixes/03-blog-collectionpage.jsonld","fixes/04-contactpage.jsonld"]}

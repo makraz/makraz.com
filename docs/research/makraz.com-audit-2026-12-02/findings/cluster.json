@@ -1,0 +1,574 @@
+{
+ "data_source": "websearch_zero_paid_fallback",
+ "date": "2026-12-02",
+ "searches_run": 10,
+ "keyword_opportunities": [
+  {
+   "keyword": "prix création site web Maroc",
+   "cluster": "websites",
+   "intent": "commercial",
+   "est_difficulty": "high (Kolonell dozens of MAD pages)",
+   "opportunity": "high",
+   "serp_features (observed)": "blog guides, directories",
+   "recommended_action": "Publish MAD ranges guide, FR first",
+   "target_url": "NEW /fr/blog/prix-site-web-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "création site vitrine PME Maroc",
+   "cluster": "websites",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features (observed)": "Sortlist/Clutch listings",
+   "recommended_action": "Add range, timeline, FAQ and FAQPage schema",
+   "target_url": "/fr/services/sites-internet",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "agence web Maroc",
+   "cluster": "agency",
+   "intent": "commercial",
+   "est_difficulty": "high (directories dominate)",
+   "opportunity": "low",
+   "serp_features (observed)": "Clutch, Sortlist, GoodFirms",
+   "recommended_action": "Do not chase head term; get profiles on those directories",
+   "target_url": "/fr",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "comment choisir une agence web Maroc",
+   "cluster": "agency",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features (observed)": "vendor guides, FR generic guides",
+   "recommended_action": "Checklist guide; fix choisir-agence slug",
+   "target_url": "NEW /fr/blog/choisir-agence-web-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "création boutique en ligne Maroc",
+   "cluster": "e-commerce",
+   "intent": "commercial",
+   "est_difficulty": "medium-high",
+   "opportunity": "medium",
+   "serp_features (observed)": "blog, Hostinger/Shopify",
+   "recommended_action": "Add CMI, COD, carriers section",
+   "target_url": "/fr/services/e-commerce",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "intégration paiement CMI site e-commerce",
+   "cluster": "e-commerce",
+   "intent": "informational/commercial",
+   "est_difficulty": "medium (Kolonell only)",
+   "opportunity": "high",
+   "serp_features (observed)": "blog",
+   "recommended_action": "Technical CMI + COD guide",
+   "target_url": "NEW /fr/blog/paiement-cmi-cod-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "paiement à la livraison Maroc e-commerce",
+   "cluster": "e-commerce",
+   "intent": "informational",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "serp_features (observed)": "news (Le360, Challenge)",
+   "recommended_action": "Fold into CMI/COD guide, return-rate angle",
+   "target_url": "NEW /fr/blog/paiement-cmi-cod-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "prix boutique en ligne Maroc",
+   "cluster": "e-commerce",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features (observed)": "blog",
+   "recommended_action": "Cost guide, Shopify vs custom",
+   "target_url": "NEW /fr/blog/prix-boutique-en-ligne-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "développement application mobile Maroc",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features (observed)": "Sortlist, Clutch app-dev lists",
+   "recommended_action": "Add stack (RN/Flutter/native), proof, FAQ",
+   "target_url": "/fr/services/applications-mobiles",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "prix application mobile Maroc",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "medium (no MAD source found)",
+   "opportunity": "high",
+   "serp_features (observed)": "freelance marketplaces only",
+   "recommended_action": "Cost guide with MVP and back-office",
+   "target_url": "NEW /fr/blog/prix-application-mobile-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "développement MVP startup Maroc",
+   "cluster": "mvp",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features (observed)": "few Moroccan results",
+   "recommended_action": "Strengthen service page, link the existing MVP post",
+   "target_url": "/fr/services/mvp-lancement-rapide",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "financement MVP Innov Invest Tech Start",
+   "cluster": "mvp",
+   "intent": "informational",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features (observed)": "news (Telquel, Medias24, AllAfrica)",
+   "recommended_action": "Guide: Tamwilcom Tech Start up to 400k MAD (unverified; confirm on Tamwilcom)",
+   "target_url": "NEW /fr/blog/financer-mvp-innov-invest",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "développement SaaS sur mesure Maroc",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "serp_features (observed)": "none specific",
+   "recommended_action": "Optimise SaaS page, multi-tenant/billing proof",
+   "target_url": "/fr/services/applications-web-saas",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "CTO à temps partagé Maroc",
+   "cluster": "leadership",
+   "intent": "commercial",
+   "est_difficulty": "low (no Moroccan provider surfaced)",
+   "opportunity": "high",
+   "serp_features (observed)": "Malt FR profiles, thectoclub",
+   "recommended_action": "Own the term; rate model, when-to-hire guide",
+   "target_url": "/fr/services/cto-a-la-demande",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "fractional CTO Morocco",
+   "cluster": "leadership",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features (observed)": "US/EU providers",
+   "recommended_action": "EN page: Morocco/nearshore angle",
+   "target_url": "/en/services/fractional-cto (verify slug)",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "software development company Morocco nearshore",
+   "cluster": "web-apps",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "serp_features (observed)": "Clutch, Kolonell EN nearshore guide",
+   "recommended_action": "EN landing for EU buyers",
+   "target_url": "/en/services/development",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "agence SEO Maroc",
+   "cluster": "seo",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "low-medium",
+   "serp_features (observed)": "Sortlist, GoodFirms, llmrefs",
+   "recommended_action": "Skip head term; target multilingual SEO niche",
+   "target_url": "/fr/services/referencement-naturel-seo",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "SEO multilingue Maroc français arabe",
+   "cluster": "seo",
+   "intent": "informational/commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "serp_features (observed)": "none dominant",
+   "recommended_action": "Promote existing post; link from SEO page; add AR depth",
+   "target_url": "/fr/blog/seo-multilingue-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "coût site arabe supplément langue",
+   "cluster": "seo/agency",
+   "intent": "informational",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "serp_features (observed)": "one Kolonell mention (20-35%)",
+   "recommended_action": "Add trilingual pricing note to price guide",
+   "target_url": "NEW /fr/blog/prix-site-web-maroc",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "تصميم موقع إلكتروني المغرب سعر",
+   "cluster": "websites",
+   "intent": "commercial",
+   "est_difficulty": "low-medium (Avito ads, Khamsat)",
+   "opportunity": "high",
+   "serp_features (observed)": "marketplace ads",
+   "recommended_action": "Native AR pricing/FAQ",
+   "target_url": "/ar/services/websites (verify slug)",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "متجر إلكتروني المغرب الدفع عند الاستلام",
+   "cluster": "e-commerce",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "serp_features (observed)": "Avito ads",
+   "recommended_action": "Native AR e-commerce page section",
+   "target_url": "/ar/services/e-commerce (verify slug)",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "تطوير تطبيقات المغرب",
+   "cluster": "mobile",
+   "intent": "commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "serp_features (observed)": "Clutch, freelancers",
+   "recommended_action": "Native AR copy, proof",
+   "target_url": "/ar/services/mobile-apps (verify slug)",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  },
+  {
+   "keyword": "maintenance / reprise application existante Maroc",
+   "cluster": "maintenance",
+   "intent": "commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "serp_features (observed)": "none found",
+   "recommended_action": "Rescue/takeover case and checklist",
+   "target_url": "/fr/services/maintenance-optimisation",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "Combien coûte un site web au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "NEW prix-site-web-maroc",
+   "serp_format": "guide + table",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Combien coûte une boutique en ligne avec CMI ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "NEW prix-boutique-en-ligne-maroc",
+   "serp_format": "guide + table",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Faut-il garder le paiement à la livraison (COD) ?",
+   "source_type": "autocomplete_or_forum (news titles)",
+   "intent": "informational",
+   "answered_on_site": "no",
+   "target_url": "NEW paiement-cmi-cod-maroc",
+   "serp_format": "article/FAQ",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Combien coûte une application mobile au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "NEW prix-application-mobile-maroc",
+   "serp_format": "guide",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Combien de temps pour un MVP ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "partial",
+   "target_url": "/fr/services/mvp-lancement-rapide",
+   "serp_format": "FAQ",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Comment choisir une agence web au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "NEW choisir-agence-web-maroc",
+   "serp_format": "checklist",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Pourquoi l'arabe ajoute-t-il au coût d'un site ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "answered_on_site": "partial",
+   "target_url": "seo-multilingue-maroc",
+   "serp_format": "FAQ",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Qui garde le nom de domaine et le code source ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "/fr/contact + services FAQ",
+   "serp_format": "FAQ",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "decision"
+  },
+  {
+   "question": "Un CTO à temps partagé, quand et combien ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "answered_on_site": "partial",
+   "target_url": "/fr/services/cto-a-la-demande",
+   "serp_format": "guide",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "awareness"
+  },
+  {
+   "question": "Innov Invest peut-il financer mon MVP ?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "answered_on_site": "no",
+   "target_url": "NEW financer-mvp-innov-invest",
+   "serp_format": "guide",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Shopify, WooCommerce ou sur mesure au Maroc ?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "answered_on_site": "no",
+   "target_url": "NEW prix-boutique-en-ligne-maroc",
+   "serp_format": "comparison",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "consideration"
+  },
+  {
+   "question": "Comment être trouvé en français, arabe et anglais ?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "answered_on_site": "yes",
+   "target_url": "/fr/blog/seo-multilingue-maroc",
+   "serp_format": "article",
+   "data_source": "question_mining_fallback",
+   "funnel_stage": "awareness"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "recurring organic hits across 10 queries; directory data self-declared; not fetched",
+  "competitors": [
+   "Kolonell",
+   "Digital Nova",
+   "Technopek"
+  ],
+  "target": "MAKRAZ: no pricing, no third-party reviews, 3/6 posts off-ICP"
+ },
+ "content_gaps": [
+  {
+   "topic": "Website cost in MAD (incl. AR surcharge)",
+   "gap_type": "pricing",
+   "funnel_stage": "consideration",
+   "why_it_matters": "highest-intent query; competitor owns it; MAKRAZ publishes no price",
+   "recommended_format": "guide + table, FR then EN/AR",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "E-commerce: CMI + COD + carriers + cost",
+   "gap_type": "commercial/local",
+   "funnel_stage": "consideration",
+   "why_it_matters": "local differentiator; only Kolonell covers it",
+   "recommended_format": "2 guides (cost, payments)",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Mobile app and MVP/SaaS cost in MAD",
+   "gap_type": "pricing",
+   "funnel_stage": "consideration",
+   "why_it_matters": "core offer; no MAD source found, so possible first mover",
+   "recommended_format": "1 guide each or combined hub",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Fractional CTO Morocco",
+   "gap_type": "uncontested",
+   "funnel_stage": "awareness",
+   "why_it_matters": "no Moroccan provider surfaced",
+   "recommended_format": "pillar guide + page tuning",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "How to choose an agency (+ fix slug)",
+   "gap_type": "comparison",
+   "funnel_stage": "consideration",
+   "why_it_matters": "evaluation stage; slug mismatch",
+   "recommended_format": "checklist",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Funding MVP with Innov Invest / Tech Start",
+   "gap_type": "startup informational",
+   "funnel_stage": "consideration",
+   "why_it_matters": "removes budget objection",
+   "recommended_format": "guide (verify eligibility on Tamwilcom)",
+   "priority": "medium",
+   "effort": "medium"
+  },
+  {
+   "topic": "Third-party proof (Clutch, Sortlist, Google)",
+   "gap_type": "trust",
+   "funnel_stage": "decision",
+   "why_it_matters": "all competitors surface via directories",
+   "recommended_format": "create profiles, collect reviews",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Native Arabic commercial content",
+   "gap_type": "language",
+   "funnel_stage": "consideration",
+   "why_it_matters": "AR queries show only ads/marketplaces",
+   "recommended_format": "native AR guides, not translations",
+   "priority": "medium",
+   "effort": "high"
+  },
+  {
+   "topic": "Dev-tool posts repositioned",
+   "gap_type": "structure",
+   "funnel_stage": "n/a",
+   "why_it_matters": "3/6 posts off-ICP dilute topical focus",
+   "recommended_format": "keep under a /blog \"Ingénierie\" tag, stop adding",
+   "priority": "low",
+   "effort": "low"
+  }
+ ],
+ "hub_spoke": {
+  "hubs": {
+   "/fr/services/sites-internet": [
+    "prix-site-web-maroc (new)",
+    "choisir-agence-web-maroc (new)",
+    "vitrine-ou-plateforme",
+    "seo-multilingue-maroc"
+   ],
+   "/fr/services/e-commerce": [
+    "prix-boutique-en-ligne-maroc (new)",
+    "paiement-cmi-cod-maroc (new)",
+    "shopify-vs-sur-mesure (optional)"
+   ],
+   "/fr/services/mvp-lancement-rapide": [
+    "mvp sans dette technique (rename slug)",
+    "prix-application-mobile-maroc (new)",
+    "financer-mvp-innov-invest (new)"
+   ]
+  },
+  "devtools_cluster": [
+   "claude-code-skills",
+   "ddev-claude",
+   "kiri-vs-orbstack"
+  ]
+ },
+ "cannibalization": [
+  "choisir-agence slug holds MVP post",
+  "development vs web-apps-saas vs sites-internet vs mobile overlap",
+  "design vs ux-ui-design; direction-technique vs cto-a-la-demande"
+ ],
+ "delta_vs_previous": "No recommended spokes shipped; slug mismatch persists; dev-tool posts still 3/6; titles/schema/blog links fixed."
+}

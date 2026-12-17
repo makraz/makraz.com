@@ -26,10 +26,25 @@ test('arabic pages are RTL with arabic font override', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
 });
 
-test('language switcher cycles fr → en on the same page', async ({ page }) => {
-  await page.goto('/fr/services');
-  await page.locator('header a[href="/en/services"]').click();
-  await expect(page).toHaveURL(/\/en\/services\/?$/);
+// Both other languages sit in the header, so Arabic is one click from French (it used to cycle fr → en → ar).
+for (const [from, to, path] of [['fr', 'en', '/en/services'], ['fr', 'ar', '/ar/services'], ['ar', 'fr', '/fr/services']] as const) {
+  test(`language switcher goes ${from} → ${to} on the same page in one click`, async ({ page }) => {
+    await page.goto(`/${from}/services`);
+    await page.locator(`header [role="group"] a[href="${path}"]`).first().click();
+    await expect(page).toHaveURL(new RegExp(`${path}/?$`));
+  });
+}
+
+test('the mobile menu opens, closes on Escape and returns focus', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto('/fr');
+  const burger = page.locator('#mk-burger');
+  await burger.click();
+  await expect(page.locator('#mk-mobile-menu')).toBeVisible();
+  await expect(burger).toHaveAttribute('aria-expanded', 'true');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#mk-mobile-menu')).toBeHidden();
+  await expect(burger).toBeFocused();
 });
 
 test('blog article renders', async ({ page }) => {
@@ -66,7 +81,7 @@ test('contact form error path (mocked endpoint)', async ({ page }) => {
 
 test('contact API validates without mocks', async ({ request }) => {
   const res = await request.post('/api/contact', {
-    headers: { Accept: 'application/json', Origin: 'http://localhost:4331' },
+    headers: { Accept: 'application/json', Origin: new URL(test.info().project.use.baseURL ?? 'http://localhost:4331').origin },
     form: { name: 'Test', email: 'not-an-email', message: 'Bonjour', lang: 'fr' },
   });
   expect(res.status()).toBe(400);
@@ -176,7 +191,7 @@ test('the PHP Morocco case study renders its content and meta strip', async ({ p
   await page.goto('/fr/portfolio/phpmorocco');
   await expect(page.getByRole('heading', { level: 1, name: 'PHP Morocco' })).toBeVisible();
   // Three body sections come from the content collection, not from i18n keys.
-  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(3); // 3 sections; the CTA band is a paragraph, not a heading
+  await expect(page.locator('main .mk-prose h2')).toHaveCount(3); // 3 sections from the content collection
   await expect(page.locator('a[href="https://phpmorocco.ma"]')).toBeVisible();
   await expect(page.getByText('Plateforme · Trois langues · SEO')).toBeVisible();
 });
@@ -187,12 +202,18 @@ test('the portfolio links through to the PHP Morocco case study', async ({ page 
   await expect(page).toHaveURL(/\/fr\/portfolio\/phpmorocco$/);
 });
 
-test('the arabic case study is RTL and points its back link the right way', async ({ page }) => {
+test('the arabic case study is RTL with a breadcrumb back to the portfolio', async ({ page }) => {
   await page.goto('/ar/portfolio/phpmorocco');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-  // In RTL, "back" reads rightwards — the same arrow the Farblieferant case study uses.
-  // Matched by text: a bare href selector also hits the header nav's portfolio link.
-  await expect(page.getByRole('link', { name: /العودة إلى الأعمال/ })).toContainText('→');
+  const crumbs = page.getByRole('navigation', { name: 'مسار التنقل' });
+  await expect(crumbs.locator('a[href="/ar/portfolio"]')).toBeVisible();
+  await expect(crumbs.locator('[aria-current="page"]')).toHaveText('PHP Morocco');
+});
+
+test('every case study ends with the services it used and the next project', async ({ page }) => {
+  await page.goto('/fr/portfolio/farblieferant');
+  await expect(page.locator('main a[href="/fr/services/e-commerce"]')).toBeVisible();
+  await expect(page.locator('main a[href="/fr/portfolio/aya"]').last()).toBeVisible();
 });
 
 // --- Home page structure (stat row replaced; method leads the page) ---
@@ -200,7 +221,7 @@ test('the arabic case study is RTL and points its back link the right way', asyn
 test('the hero is headline, sub and CTAs only', async ({ page }) => {
   await page.goto('/fr');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Construire');
-  await expect(page.locator('a[href="/fr/contact"].btn-primary')).toBeVisible();
+  await expect(page.locator('main a[href="/fr/contact"].btn-primary')).toBeVisible();
   // Everything that used to sit below the CTAs is gone: the vanity figures, the capability chips,
   // and the positioning paragraph. Any of these reappearing means a revert slipped through.
   await expect(page.getByText('FR·EN·AR')).toHaveCount(0);
@@ -336,8 +357,8 @@ for (const lang of langs) {
   test(`the Aya case study renders in ${lang}`, async ({ page }) => {
     await page.goto(`/${lang}/portfolio/aya`);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    // Three body sections from the content collection; the CTA band is not a heading.
-    await expect(page.getByRole('heading', { level: 2 })).toHaveCount(3);
+    // Three body sections from the content collection.
+    await expect(page.locator('main .mk-prose h2')).toHaveCount(3);
     await expect(page.locator('a[href="https://www.ayapsychomotricite.ma"]')).toBeVisible();
     // The gallery pairs the French services grid with the Arabic RTL view.
     // Hero + two gallery screenshots; the brand logos and the decorative CTA mark are excluded.
@@ -374,15 +395,15 @@ test('the blog hub and the articles are indexable', async ({ page }) => {
 
 // --- Blog kept out of the header ---
 
-// Covers the header (desktop and mobile) on every non-blog page. The footer always links the blog,
-// so crawlers can reach it; the blog's own pages link to their articles, so they are left out.
+// Covers the header (desktop and mobile) and the footer on every non-blog page: both follow
+// SHOW_BLOG_IN_MENUS. Only nav links count; the language links on a blog page point at /blog too.
 for (const lang of langs) {
   test(`no /${lang} page header links to the blog`, async ({ page }) => {
     test.skip(SHOW_BLOG_IN_MENUS, 'blog is in the menus');
     for (const path of paths.filter((p) => p !== '/blog')) {
       await page.goto(`/${lang}${path}`);
-      await expect(page.locator('header a[href*="/blog"]'), `/${lang}${path}`).toHaveCount(0);
-      await expect(page.locator(`footer a[href="/${lang}/blog"]`), `/${lang}${path}`).toHaveCount(1);
+      await expect(page.locator('header nav a[href*="/blog"]'), `/${lang}${path}`).toHaveCount(0);
+      await expect(page.locator(`footer a[href="/${lang}/blog"]`), `/${lang}${path}`).toHaveCount(0);
     }
   });
 }
@@ -518,8 +539,8 @@ for (const lang of langs) {
   test(`the Palmarena case study renders in ${lang}`, async ({ page }) => {
     await page.goto(`/${lang}/portfolio/palmarena`);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    // Three body sections from the content collection; the CTA band is not a heading.
-    await expect(page.getByRole('heading', { level: 2 })).toHaveCount(3);
+    // Three body sections from the content collection.
+    await expect(page.locator('main .mk-prose h2')).toHaveCount(3);
     await expect(page.locator('a[href="https://palmarena.ma"]')).toBeVisible();
     // Hero + two gallery screenshots; the brand logos and the decorative CTA mark are excluded.
     await expect(page.locator('img:not([alt=""]):not([alt="MAKRAZ"])')).toHaveCount(3);

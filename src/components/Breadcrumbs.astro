@@ -1,0 +1,20 @@
+---
+// Visible trail from the same crumbs Base publishes as BreadcrumbList JSON-LD, so the two never drift.
+import { localePath, t, type Locale } from '../i18n';
+
+interface Props { lang: Locale; crumbs: [name: string, path: string][] }
+const { lang, crumbs } = Astro.props;
+const trail: [string, string][] = [[t(lang, 'common.nav_home'), '/'], ...crumbs];
+---
+<nav aria-label={t(lang, 'common.breadcrumb')} class="mk-container pt-8">
+  <ol class="m-0 flex list-none flex-wrap items-center gap-x-2 gap-y-1 p-0 text-[14px] text-txt-3">
+    {trail.map(([name, path], i) => (
+      <li class="flex items-center gap-2">
+        {i > 0 && <span aria-hidden="true" class="text-line-strong">/</span>}
+        {i < trail.length - 1
+          ? <a href={localePath(lang, path)} class="inline-flex min-h-6 items-center hover:text-ink hover:underline">{name}</a>
+          : <span aria-current="page" class="inline-flex min-h-6 items-center text-ink">{name}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

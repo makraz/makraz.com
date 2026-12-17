@@ -1,0 +1,18 @@
+---
+// The one FAQ disclosure (service, blog and contact pages). Native <details>, so it opens with the
+// keyboard and announces its state without script. `code` renders `backticks` as <code>.
+interface Props { items: { q: string; a: string }[]; code?: boolean }
+const { items, code = false } = Astro.props;
+const parts = (s: string) => (code ? s.split(/`([^`]+)`/) : [s]);
+---
+<div class="mk-faq border-t border-line">
+  {items.map((item) => (
+    <details class="group border-b border-line">
+      <summary class="flex min-h-12 cursor-pointer list-none items-center justify-between gap-6 py-[18px] [&::-webkit-details-marker]:hidden">
+        <h3 class="text-h3 m-0">{parts(item.q).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</h3>
+        <span aria-hidden="true" class="text-[20px] leading-none text-txt-3 transition-transform group-open:rotate-45">+</span>
+      </summary>
+      <p class="m-0 max-w-[68ch] pb-6 text-[16px] leading-[1.7] text-txt-2">{parts(item.a).map((p, i) => (i % 2 ? <code>{p}</code> : p))}</p>
+    </details>
+  ))}
+</div>

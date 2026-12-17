@@ -32,6 +32,7 @@ const {
     sizes={sizes}
     loading={loading}
     decoding={loading === 'eager' ? 'auto' : 'async'}
+    fetchpriority={loading === 'eager' ? 'high' : undefined}
     class="h-full w-full object-cover object-top"
   />
 </div>

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Kicker from '../../components/Kicker.astro';
 import Screenshot from '../../components/Screenshot.astro';
+import StepList from '../../components/StepList.astro';
 import fbCard from '../../assets/farblieferant-card.png';
 import phpCard from '../../assets/phpmorocco-card.png';
 import ayaCard from '../../assets/aya-hero.png';
@@ -20,6 +21,8 @@ const description = t(lang, 'seo.home_desc');
 // Concrete deliverables, in rough order of how often they're searched for. No longer rendered as
 // chips on this page — they feed the structured-data offer catalogue, and /services is where a
 // visitor reads them in full.
+// Home pillar cards → pillar pages (route keys are the French slugs; localePath translates them).
+const PILLARS = [[1, 'developpement'], [2, 'design'], [3, 'communication'], [4, 'direction-technique']] as const;
 const capabilities = [
   'home.cap1', 'home.cap2', 'home.cap3', 'home.cap4', 'home.cap5', 'home.cap6', 'home.cap7',
   'home.cap8', 'home.cap9',
@@ -95,17 +98,17 @@ const capabilities = [
     Arabic. The illustration is decorative (unDraw "Building A Website", recoloured to the ink
     token), so it is hidden from assistive technology.
   */}
-  <section class="mk-container grid grid-cols-[minmax(0,1fr)_minmax(0,460px)] items-center gap-12 py-16 max-[900px]:grid-cols-1 max-[900px]:gap-10">
+  <section class="mk-container grid grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center gap-16 pb-20 pt-16 max-[900px]:grid-cols-1 max-[900px]:gap-10 max-[900px]:pb-14 max-[900px]:pt-10">
     <div>
-    <Kicker class="mb-3">{t(lang, 'home.hero_kicker')}</Kicker>
+    <Kicker class="mb-5">{t(lang, 'home.hero_kicker')}</Kicker>
     {/*
       Three beats, one per line — that rhythm is the headline, so the breaks are authored with `|`
       in the i18n string rather than left to the measure, which split EN mid-beat ("Build it.
       Modernize / it. Grow it."). Nothing but this H1 reads the key, so the delimiter stays here.
       The service lines the headline used to name now live in the sub below.
     */}
-    <h1 class="text-h1 m-0 max-w-[16ch]">{t(lang, 'home.hero_title').split('|').map((beat, i) => <>{i > 0 && <>{' '}<br /></>}{beat}</>)}</h1>
-    <p class="mb-8 mt-7 max-w-[62ch] text-[16px] leading-[1.65] text-txt-2">{t(lang, 'home.hero_sub')}</p>
+    <h1 class="text-display m-0 max-w-[14ch]">{t(lang, 'home.hero_title').split('|').map((beat, i) => <>{i > 0 && <>{' '}<br /></>}{beat}</>)}</h1>
+    <p class="mb-9 mt-7 max-w-[56ch] text-[17px] leading-[1.65] text-txt-2">{t(lang, 'home.hero_sub')}</p>
     <div class="flex flex-wrap items-center gap-4">
       <a href={localePath(lang, '/contact')} class="btn btn-primary">{t(lang, 'home.hero_cta1')}</a>
       <a href={localePath(lang, '/portfolio')} class="btn btn-ghost">{t(lang, 'home.hero_cta2')}</a>
@@ -119,7 +122,8 @@ const capabilities = [
       aria-hidden="true"
       loading="eager"
       decoding="async"
-      class="h-auto w-full rtl:-scale-x-100 max-[900px]:mx-auto max-[900px]:max-w-[320px]"
+      fetchpriority="high"
+      class="ms-auto h-auto w-full max-w-[440px] rtl:-scale-x-100 max-[900px]:mx-auto max-[900px]:max-w-[300px]"
     />
   </section>
 
@@ -128,33 +132,7 @@ const capabilities = [
     <div class="mk-container mk-section">
       <Kicker class="mb-3">{t(lang, 'home.process_kicker')}</Kicker>
       <h2 class="text-h2 m-0 mb-8 max-w-[22ch]">{t(lang, 'home.process_title')}</h2>
-      <div class="grid grid-cols-5 gap-6 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
-        <div class="border-t-2 border-ink pt-6">
-          <div class="mb-3 text-[13px] font-semibold text-txt-4">01</div>
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.s1_t')}</div>
-          <p class="m-0 text-[14px] leading-[1.6] text-txt-2">{t(lang, 'home.s1_d')}</p>
-        </div>
-        <div class="border-t-2 border-ink pt-6">
-          <div class="mb-3 text-[13px] font-semibold text-txt-4">02</div>
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.s2_t')}</div>
-          <p class="m-0 text-[14px] leading-[1.6] text-txt-2">{t(lang, 'home.s2_d')}</p>
-        </div>
-        <div class="border-t-2 border-ink pt-6">
-          <div class="mb-3 text-[13px] font-semibold text-txt-4">03</div>
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.s3_t')}</div>
-          <p class="m-0 text-[14px] leading-[1.6] text-txt-2">{t(lang, 'home.s3_d')}</p>
-        </div>
-        <div class="border-t-2 border-ink pt-6">
-          <div class="mb-3 text-[13px] font-semibold text-txt-4">04</div>
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.s4_t')}</div>
-          <p class="m-0 text-[14px] leading-[1.6] text-txt-2">{t(lang, 'home.s4_d')}</p>
-        </div>
-        <div class="border-t-2 border-ink pt-6">
-          <div class="mb-3 text-[13px] font-semibold text-txt-4">05</div>
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.s5_t')}</div>
-          <p class="m-0 text-[14px] leading-[1.6] text-txt-2">{t(lang, 'home.s5_d')}</p>
-        </div>
-      </div>
+      <StepList steps={[1, 2, 3, 4, 5].map((n) => ({ title: t(lang, `home.s${n}_t`), description: t(lang, `home.s${n}_d`) }))} />
     </div>
   </section>
 
@@ -163,50 +141,20 @@ const capabilities = [
     <div class="mk-container mk-section">
       <Kicker class="mb-3">{t(lang, 'home.pillars_kicker')}</Kicker>
       <h2 class="text-h2 m-0 mb-8">{t(lang, 'home.pillars_title')}</h2>
+      {/* Each pillar card is one link to its pillar page (they looked clickable and were not). */}
       <div class="grid grid-cols-2 gap-4 max-[900px]:grid-cols-1">
-        <div class="flex flex-col gap-5 rounded-card border border-line bg-paper p-6">
-          <div class="text-[13px] font-semibold text-txt-4">01</div>
-          <h3 class="m-0 text-[20px] font-semibold tracking-[-0.01em]">{t(lang, 'home.p1_title')}</h3>
-          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.p1_desc')}</p>
-          <div class="mt-auto flex flex-col gap-2.5 text-[14px] text-ink">
-            <span>{t(lang, 'home.p1_i1')}</span>
-            <span>{t(lang, 'home.p1_i2')}</span>
-            <span>{t(lang, 'home.p1_i3')}</span>
-          </div>
-        </div>
-        <div class="flex flex-col gap-5 rounded-card border border-line bg-paper p-6">
-          <div class="text-[13px] font-semibold text-txt-4">02</div>
-          <h3 class="m-0 text-[20px] font-semibold tracking-[-0.01em]">{t(lang, 'home.p2_title')}</h3>
-          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.p2_desc')}</p>
-          <div class="mt-auto flex flex-col gap-2.5 text-[14px] text-ink">
-            <span>{t(lang, 'home.p2_i1')}</span>
-            <span>{t(lang, 'home.p2_i2')}</span>
-            <span>{t(lang, 'home.p2_i3')}</span>
-          </div>
-        </div>
-        <div class="flex flex-col gap-5 rounded-card border border-line bg-paper p-6">
-          <div class="text-[13px] font-semibold text-txt-4">03</div>
-          <h3 class="m-0 text-[20px] font-semibold tracking-[-0.01em]">{t(lang, 'home.p3_title')}</h3>
-          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.p3_desc')}</p>
-          <div class="mt-auto flex flex-col gap-2.5 text-[14px] text-ink">
-            <span>{t(lang, 'home.p3_i1')}</span>
-            <span>{t(lang, 'home.p3_i2')}</span>
-            <span>{t(lang, 'home.p3_i3')}</span>
-          </div>
-        </div>
-        <div class="flex flex-col gap-5 rounded-card border border-line bg-paper p-6">
-          <div class="text-[13px] font-semibold text-txt-4">04</div>
-          <h3 class="m-0 text-[20px] font-semibold tracking-[-0.01em]">{t(lang, 'home.p4_title')}</h3>
-          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.p4_desc')}</p>
-          <div class="mt-auto flex flex-col gap-2.5 text-[14px] text-ink">
-            <span>{t(lang, 'home.p4_i1')}</span>
-            <span>{t(lang, 'home.p4_i2')}</span>
-            <span>{t(lang, 'home.p4_i3')}</span>
-          </div>
-        </div>
+        {PILLARS.map(([n, slug]) => (
+          <a href={localePath(lang, `/services/${slug}`)} class="mk-float group flex flex-col gap-4 rounded-card border border-line bg-paper p-7 no-underline">
+            <h3 class="text-h2-sub m-0 flex items-center justify-between gap-4">{t(lang, `home.p${n}_title`)}<span aria-hidden="true" class="text-[18px] text-txt-3 transition-transform group-hover:translate-x-1 rtl:-scale-x-100">→</span></h3>
+            <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, `home.p${n}_desc`)}</p>
+            <ul class="m-0 mt-auto flex list-none flex-wrap gap-2 p-0 pt-2">
+              {[1, 2, 3].map((i) => <li class="rounded-pill bg-surface-soft px-3 py-1 text-[13px] text-txt-2">{t(lang, `home.p${n}_i${i}`).replace(/^—\s*/, '')}</li>)}
+            </ul>
+          </a>
+        ))}
       </div>
       <div class="mt-10">
-        <a href={localePath(lang, '/services')} class="border-b-2 border-ink pb-[3px] text-[16px] font-semibold">{t(lang, 'home.pillars_link')}</a>
+        <a href={localePath(lang, '/services')} class="mk-link">{t(lang, 'home.pillars_link')}</a>
       </div>
     </div>
   </section>
@@ -219,30 +167,30 @@ const capabilities = [
           <Kicker class="mb-3">{t(lang, 'home.work_kicker')}</Kicker>
           <h2 class="text-h2 m-0">{t(lang, 'home.work_title')}</h2>
         </div>
-        <a href={localePath(lang, '/portfolio')} class="whitespace-nowrap border-b-2 border-ink pb-[3px] text-[16px] font-semibold">{t(lang, 'home.work_link')}</a>
+        <a href={localePath(lang, '/portfolio')} class="whitespace-nowrap mk-link">{t(lang, 'home.work_link')}</a>
       </div>
       {/* Mirrors the portfolio order, and each card now opens its own case study rather than
           dropping every visitor on the portfolio index. */}
-      <div class="grid grid-cols-3 gap-4 max-[900px]:grid-cols-1">
-        <a href={localePath(lang, '/portfolio/farblieferant')} class="flex flex-col gap-[18px]">
+      <div class="grid grid-cols-3 gap-6 max-[900px]:grid-cols-1">
+        <a href={localePath(lang, '/portfolio/farblieferant')} class="group flex flex-col gap-[18px] no-underline">
           <Screenshot src={fbCard} alt={t(lang, 'img.fb_card')} ratio="4/3" radius="card" sizes="(max-width: 900px) 100vw, 392px" />
           <div>
-            <div class="text-[16px] font-bold tracking-[-0.01em]">Farblieferant</div>
-            <div class="mt-1 text-[14px] text-txt-4">{t(lang, 'home.w1_tag')}</div>
+            <h3 class="text-h3 m-0 group-hover:underline">Farblieferant</h3>
+            <p class="m-0 mt-1 text-[14px] text-txt-3">{t(lang, 'home.w1_tag')}</p>
           </div>
         </a>
-        <a href={localePath(lang, '/portfolio/aya')} class="flex flex-col gap-[18px]">
+        <a href={localePath(lang, '/portfolio/aya')} class="group flex flex-col gap-[18px] no-underline">
           <Screenshot src={ayaCard} alt={t(lang, 'img.aya_card')} ratio="4/3" radius="card" sizes="(max-width: 900px) 100vw, 392px" />
           <div>
-            <div class="text-[16px] font-bold tracking-[-0.01em]">Cabinet Aya Alaoui El Hadari</div>
-            <div class="mt-1 text-[14px] text-txt-4">{t(lang, 'home.w4_tag')}</div>
+            <h3 class="text-h3 m-0 group-hover:underline">Cabinet Aya Alaoui El Hadari</h3>
+            <p class="m-0 mt-1 text-[14px] text-txt-3">{t(lang, 'home.w4_tag')}</p>
           </div>
         </a>
-        <a href={localePath(lang, '/portfolio/phpmorocco')} class="flex flex-col gap-[18px]">
+        <a href={localePath(lang, '/portfolio/phpmorocco')} class="group flex flex-col gap-[18px] no-underline">
           <Screenshot src={phpCard} alt={t(lang, 'img.php_card')} ratio="4/3" radius="card" sizes="(max-width: 900px) 100vw, 392px" />
           <div>
-            <div class="text-[16px] font-bold tracking-[-0.01em]">PHP Morocco</div>
-            <div class="mt-1 text-[14px] text-txt-4">{t(lang, 'home.w2_tag')}</div>
+            <h3 class="text-h3 m-0 group-hover:underline">PHP Morocco</h3>
+            <p class="m-0 mt-1 text-[14px] text-txt-3">{t(lang, 'home.w2_tag')}</p>
           </div>
         </a>
       </div>
@@ -257,19 +205,19 @@ const capabilities = [
       <h2 class="text-h2 m-0 mb-8">{t(lang, 'home.who_title')}</h2>
       <div class="mk-cell-grid grid grid-cols-2 gap-0 border-t border-line max-[900px]:grid-cols-1">
         <div class="mk-cell border-b border-line pb-9 pt-9 pe-10 max-[900px]:border-s-0 max-[900px]:px-0 max-[900px]:py-7">
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.a1_t')}</div>
+          <h3 class="text-h3 m-0 mb-2.5">{t(lang, 'home.a1_t')}</h3>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.a1_d')}</p>
         </div>
         <div class="mk-cell border-b border-s border-line pb-9 pt-9 ps-10 max-[900px]:border-s-0 max-[900px]:px-0 max-[900px]:py-7">
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.a2_t')}</div>
+          <h3 class="text-h3 m-0 mb-2.5">{t(lang, 'home.a2_t')}</h3>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.a2_d')}</p>
         </div>
         <div class="mk-cell border-b border-line pb-9 pt-9 pe-10 max-[900px]:border-s-0 max-[900px]:px-0 max-[900px]:py-7">
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.a3_t')}</div>
+          <h3 class="text-h3 m-0 mb-2.5">{t(lang, 'home.a3_t')}</h3>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.a3_d')}</p>
         </div>
         <div class="mk-cell border-b border-s border-line pb-9 pt-9 ps-10 max-[900px]:border-s-0 max-[900px]:px-0 max-[900px]:py-7">
-          <div class="mb-2.5 text-[16px] font-bold">{t(lang, 'home.a4_t')}</div>
+          <h3 class="text-h3 m-0 mb-2.5">{t(lang, 'home.a4_t')}</h3>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'home.a4_d')}</p>
         </div>
       </div>
@@ -284,15 +232,15 @@ const capabilities = [
       <div class="grid grid-cols-3 gap-4 max-[900px]:grid-cols-1">
         <figure class="m-0 flex flex-col gap-6 rounded-card border border-line bg-paper p-9">
           <blockquote class="m-0 text-[17px] leading-[1.65]">{t(lang, 'home.tm1_q')}</blockquote>
-          <figcaption class="mt-auto text-[14px] font-semibold text-txt-4">{t(lang, 'home.tm1_a')}</figcaption>
+          <figcaption class="mt-auto text-[14px] font-semibold text-txt-3">{t(lang, 'home.tm1_a')}</figcaption>
         </figure>
         <figure class="m-0 flex flex-col gap-6 rounded-card border border-line bg-paper p-9">
           <blockquote class="m-0 text-[17px] leading-[1.65]">{t(lang, 'home.tm2_q')}</blockquote>
-          <figcaption class="mt-auto text-[14px] font-semibold text-txt-4">{t(lang, 'home.tm2_a')}</figcaption>
+          <figcaption class="mt-auto text-[14px] font-semibold text-txt-3">{t(lang, 'home.tm2_a')}</figcaption>
         </figure>
         <figure class="m-0 flex flex-col gap-6 rounded-card border border-line bg-paper p-9">
           <blockquote class="m-0 text-[17px] leading-[1.65]">{t(lang, 'home.tm3_q')}</blockquote>
-          <figcaption class="mt-auto text-[14px] font-semibold text-txt-4">{t(lang, 'home.tm3_a')}</figcaption>
+          <figcaption class="mt-auto text-[14px] font-semibold text-txt-3">{t(lang, 'home.tm3_a')}</figcaption>
         </figure>
       </div>
     </div>

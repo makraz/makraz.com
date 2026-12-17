@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dir, has, isLocale, locales, localePath, nextLocale, t } from '../src/i18n';
+import { dir, has, isLocale, locales, localePath, t } from '../src/i18n';
 
 describe('i18n', () => {
   it('exposes the three locales', () => expect(locales).toEqual(['fr', 'en', 'ar']));
@@ -30,11 +30,6 @@ describe('i18n', () => {
   it('dir is rtl only for ar', () => {
     expect(dir('ar')).toBe('rtl');
     expect(dir('fr')).toBe('ltr');
-  });
-  it('nextLocale cycles fr→en→ar→fr', () => {
-    expect(nextLocale('fr')).toBe('en');
-    expect(nextLocale('en')).toBe('ar');
-    expect(nextLocale('ar')).toBe('fr');
   });
   it('localePath prefixes and handles root', () => {
     expect(localePath('en', '/services')).toBe('/en/services');

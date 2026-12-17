@@ -1,0 +1,95 @@
+---
+// The one case-study template (was four copied page files). Order: hero + facts, wide screenshot,
+// prose from the caseStudies collection, two-up gallery, then the way out: the services this
+// project used and the next case study, so no case study is a dead end.
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Kicker from './Kicker.astro';
+import Screenshot from './Screenshot.astro';
+import { t, localePath, type Locale } from '../i18n';
+import type { ServiceData } from '../lib/services';
+
+export const CASE_ORDER = ['farblieferant', 'aya', 'phpmorocco', 'palmarena'] as const;
+type Slug = (typeof CASE_ORDER)[number];
+
+interface Props {
+  lang: Locale;
+  slug: Slug;
+  imgKey: string; // prefix of the img.* alt keys, e.g. 'fb' for img.fb_hero
+  site: { href: string; label: string };
+  hero: ImageMetadata;
+  gallery: [ImageMetadata, string][]; // image + img.* alt key suffix
+}
+const { lang, slug, imgKey, site, hero, gallery } = Astro.props;
+const k = (key: string) => t(lang, `case_${slug}.${key}`);
+
+const cases = await getCollection('caseStudies', (e) => e.data.lang === lang);
+const entry = cases.find((e) => e.id.startsWith(slug))!;
+const { Content } = await render(entry);
+
+const next = CASE_ORDER[(CASE_ORDER.indexOf(slug) + 1) % CASE_ORDER.length];
+const nextName = cases.find((e) => e.id.startsWith(next))!.data.project;
+
+// Services that showcase this project (frontmatter `project:`), plus their pillar.
+const services = (await getCollection('services', (e) => e.data.lang === lang)).map((e) => e.data as ServiceData);
+const used = services.filter((s) => s.project === slug);
+const pillars = services.filter((s) => s.kind === 'pillar' && used.some((u) => u.pillar === s.slug));
+const related = [...pillars, ...used];
+const arrow = lang === 'ar' ? '←' : '→';
+---
+<Base
+  lang={lang}
+  path={`/portfolio/${slug}`}
+  title={t(lang, `seo.case_${slug}_title`)}
+  description={t(lang, `seo.case_${slug}_desc`)}
+  active="portfolio"
+  ctaPage={`case_${slug}`}
+  crumbs={[[t(lang, 'common.nav_portfolio'), '/portfolio'], [entry.data.project, `/portfolio/${slug}`]]}
+>
+  <section class="mk-container pb-14 pt-10">
+    <Kicker class="mb-4">{entry.data.kicker}</Kicker>
+    <h1 class="text-h1 m-0 max-w-[20ch]">{entry.data.project}</h1>
+    <p class="mt-5 max-w-[58ch] text-[17px] leading-[1.6] text-txt-2">{k('sub')}</p>
+    <dl class="m-0 mt-12 grid grid-cols-4 gap-6 border-t border-line pt-7 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
+      <div><dt class="mb-2 text-meta">{k('m_client')}</dt><dd class="m-0 text-[16px] font-semibold">{entry.data.project}</dd></div>
+      <div><dt class="mb-2 text-meta">{k('m_sector')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_sector_v')}</dd></div>
+      <div><dt class="mb-2 text-meta">{k('m_services')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_services_v')}</dd></div>
+      <div><dt class="mb-2 text-meta">{k('m_link')}</dt><dd class="m-0"><a href={site.href} target="_blank" rel="noopener" class="mk-link">{site.label} ↗</a></dd></div>
+    </dl>
+  </section>
+
+  <div class="mk-container">
+    <Screenshot src={hero} alt={t(lang, `img.${imgKey}_hero`)} ratio="21/9" radius="media" sizes="(max-width: 1240px) 100vw, 1176px" loading="eager" />
+  </div>
+
+  <section class="mk-container mx-auto max-w-[840px] pb-10 pt-20">
+    <div class="prose mk-prose"><Content /></div>
+  </section>
+
+  <section class="mk-container pb-16">
+    <div class="grid grid-cols-2 gap-4 max-[900px]:grid-cols-1">
+      {gallery.map(([img, alt]) => (
+        <Screenshot src={img} alt={t(lang, `img.${imgKey}_${alt}`)} ratio="4/3" radius="media" sizes="(max-width: 900px) 100vw, 574px" />
+      ))}
+    </div>
+  </section>
+
+  <section class="border-t border-line">
+    <div class="mk-container mk-section grid grid-cols-2 gap-16 max-[900px]:grid-cols-1 max-[900px]:gap-10">
+      {related.length > 0 && (
+        <div>
+          <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_related')}</h2>
+          <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+            {related.map((s) => (
+              <li><a href={localePath(lang, `/services/${s.slug}`)} class="inline-flex min-h-10 items-center rounded-pill border border-line-mid px-4 text-[14px] font-medium hover:border-ink">{s.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <div>
+        <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_next')}</h2>
+        <a href={localePath(lang, `/portfolio/${next}`)} class="text-h2 inline-flex items-center gap-3 no-underline hover:text-txt-2">{nextName} <span aria-hidden="true">{arrow}</span></a>
+      </div>
+    </div>
+  </section>
+</Base>

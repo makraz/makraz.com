@@ -43,7 +43,7 @@ describe('case study content', () => {
 });
 
 describe('case study i18n', () => {
-  const KEYS = ['back', 'sub', 'm_client', 'm_sector', 'm_sector_v', 'm_services', 'm_services_v', 'm_link', 'cta_title', 'cta_btn'];
+  const KEYS = ['sub', 'm_client', 'm_sector', 'm_sector_v', 'm_services', 'm_services_v', 'm_link', 'cta_title', 'cta_btn'];
 
   it('defines every page key for both case studies in all locales', () => {
     for (const { keyspace } of STUDIES) {
@@ -55,12 +55,8 @@ describe('case study i18n', () => {
     }
   });
 
-  it('points the back link with the reading direction', () => {
-    for (const { keyspace } of STUDIES) {
-      // LTR reads back as leftwards, RTL as rightwards. A mismatch here shipped once already.
-      expect(t('fr', `${keyspace}.back`)).toContain('←');
-      expect(t('en', `${keyspace}.back`)).toContain('←');
-      expect(t('ar', `${keyspace}.back`)).toContain('→');
-    }
+  it('labels the related-services and next-project links in all locales', () => {
+    // The back link became the breadcrumb; the closing links are what leads out of a case study now.
+    for (const lang of locales) for (const key of ['common.case_related', 'common.case_next', 'common.breadcrumb']) expect(t(lang, key), `${lang}/${key}`).toBeTruthy();
   });
 });

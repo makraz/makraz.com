@@ -26,10 +26,6 @@ export function dir(lang: Locale): 'ltr' | 'rtl' {
   return lang === 'ar' ? 'rtl' : 'ltr';
 }
 
-export function nextLocale(lang: Locale): Locale {
-  return ({ fr: 'en', en: 'ar', ar: 'fr' } as const)[lang];
-}
-
 // `path` is the French route key; English and Arabic may serve it under a translated slug.
 export function localePath(lang: Locale, path: string): string {
   return `/${lang}${path === '/' ? '' : localizePath(lang, path)}`;

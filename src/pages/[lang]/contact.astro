@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
 import Kicker from '../../components/Kicker.astro';
 import ContactForm from '../../components/ContactForm.astro';
 import { locales, t, type Locale } from '../../i18n';
@@ -55,14 +56,7 @@ const faqs = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6'] as const;
     <div class="mx-auto max-w-[840px] px-8 py-[88px]">
       <Kicker class="mb-3">{t(lang, 'contact.faq_kicker')}</Kicker>
       <h2 class="text-h2 m-0 mb-8">{t(lang, 'contact.faq_title')}</h2>
-      <div class="border-t border-line">
-        {faqs.map((q) => (
-          <details class="border-b border-line">
-            <summary class="cursor-pointer py-[22px]"><h3 class="m-0 inline text-[17px] font-bold">{t(lang, `contact.${q}_t`)}</h3></summary>
-            <p class="m-0 pb-6 text-[15px] leading-[1.65] text-txt-2">{t(lang, `contact.${q}_d`)}</p>
-          </details>
-        ))}
-      </div>
+      <Faq items={faqs.map((q) => ({ q: t(lang, `contact.${q}_t`), a: t(lang, `contact.${q}_d`) }))} />
     </div>
   </section>
 </Base>

@@ -1,5 +1,5 @@
 ---
-// Umami (umami.codestika.com): page views + replays/heatmaps. Same component in codestika.com.
+// Umami (umami.codestika.com): page views + replays/heatmaps, plus Google Tag Manager (GTM-KM842VH5).
 // recorder.js has no data-domains, so it is injected only on the live hostnames (no recordings from dev).
 interface Props {
   websiteId: string;
@@ -17,5 +17,14 @@ const HOST = 'https://umami.codestika.com';
     s.src = `${HOST}/recorder.js`;
     s.setAttribute('data-website-id', websiteId);
     document.head.appendChild(s);
+
+    // Google Tag Manager (GA4 runs inside the container), live hostnames only like the recorder.
+    const g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KM842VH5';
+    document.head.appendChild(g);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
   }
 </script>

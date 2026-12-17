@@ -265,7 +265,7 @@
   "legal.dr_h": "Your rights",
   "legal.dr_p": "In accordance with Moroccan law 09-08 and, for EU residents, the GDPR, you have the right to access, rectify, object to and erase your data. To exercise it: contact@makraz.com. Answer within 30 days.",
   "legal.ck_h": "Cookies and trackers",
-  "legal.ck_p": "This site uses no advertising cookies or third-party tracking tools. Only your language preference is stored locally in your browser (localStorage) — it never leaves your device.",
+  "legal.ck_p": "This site measures its audience with Umami (cookieless visit statistics) and Google Analytics via Google Tag Manager, which sets measurement cookies (_ga) and sends browsing data to Google. No advertising cookies are used. Your language preference is stored locally in your browser (localStorage) and never leaves your device.",
   "legal.ft_nav": "Navigation",
   "legal.ft_contact": "Contact",
   "seo.home_title": "MAKRAZ — Digital agency in Morocco",

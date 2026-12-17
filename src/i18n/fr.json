@@ -265,7 +265,7 @@
   "legal.dr_h": "Vos droits",
   "legal.dr_p": "Conformément à la loi marocaine 09-08 et, pour les résidents de l'Union européenne, au RGPD, vous disposez d'un droit d'accès, de rectification, d'opposition et d'effacement de vos données. Pour l'exercer : contact@makraz.com. Réponse sous 30 jours.",
   "legal.ck_h": "Cookies et traceurs",
-  "legal.ck_p": "Ce site n'utilise aucun cookie publicitaire ni outil de suivi tiers. Seule votre préférence de langue est enregistrée localement dans votre navigateur (localStorage) — elle ne quitte jamais votre appareil.",
+  "legal.ck_p": "Ce site mesure son audience avec Umami (statistiques de visite, sans cookie) et Google Analytics via Google Tag Manager, qui dépose des cookies de mesure (_ga) et transmet des données de navigation à Google. Aucun cookie publicitaire n'est utilisé. Votre préférence de langue est enregistrée localement dans votre navigateur (localStorage) et ne quitte jamais votre appareil.",
   "legal.ft_nav": "Navigation",
   "legal.ft_contact": "Contact",
   "seo.home_title": "MAKRAZ — Agence digitale au Maroc",

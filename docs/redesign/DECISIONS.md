@@ -69,9 +69,11 @@ Replace the cycling pill with the two *other* languages shown side by side ("EN 
 
 Applied 2026-12-17: "EN عربي" on French pages, with `hreflang` and `lang` on each link; pills inside the mobile menu.
 
-## D-012 Founder photo · Blocked
+## D-012 Founder photo · Decided (keep for now)
 
 V9: the about portrait wears sunglasses. Needed from you: whether a different photo exists. Nothing is generated or swapped in from stock.
+
+2026-12-17: you chose to keep the current portrait for now. A replacement should be without sunglasses, on a plain background, at least 640×640 px.
 
 ## D-013 Profile links · Blocked
 

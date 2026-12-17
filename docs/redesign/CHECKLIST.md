@@ -64,7 +64,7 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 ## Phase 6: about
 
 - [x] Founder profile (name on the h2-sub scale; hero facts panel from facts already on the site)
-- [~] Professional photography: current photo kept (D-012)
+- [x] Professional photography: current photo kept by choice for now (D-012); replace later with one without sunglasses, plain background, 640×640 px or more
 - [x] Team (existing copy, no invented people)
 - [x] History (journey section, h3 scale)
 - [x] Values (numbering removed)
@@ -142,7 +142,6 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 |---|---|
 | D-006 | Booking tool URL, or OK to relabel the button "Demander un appel" |
 | D-010 | Do you sell AI & automation; one project to cite |
-| D-012 | A different founder photo, if one exists |
 | D-013 | LinkedIn / GitHub URLs for the footer and `sameAs` |
 | D-014 | Whether to send leads to a CRM, and which |
 | — | Verified client outcomes (figures) for case studies |

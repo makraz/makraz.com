@@ -127,7 +127,7 @@ const description = data.lead;
   {project && (
     <section class="border-t border-line">
       <div class="mk-container mk-section grid grid-cols-[1.25fr_1fr] items-center gap-16 max-[900px]:grid-cols-1">
-        <Screenshot src={project.img} alt={t(lang, project.alt)} ratio="16/11" radius="media" sizes="(max-width: 900px) 100vw, 690px" />
+        <Screenshot src={project.img} alt={t(lang, project.alt)} ratio="16/10" radius="media" sizes="(max-width: 900px) 100vw, 690px" />
         <div>
           <Kicker class="mb-[18px]">{t(lang, 'service.case')}</Kicker>
           <h2 class="text-h2-sub m-0 mb-[18px]">{project.name}</h2>

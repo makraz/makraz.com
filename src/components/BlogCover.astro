@@ -1,0 +1,24 @@
+---
+// Typographic article cover in the brand's ink-on-white (replaces the grey placeholders). Built from
+// the article's own category and title, so there is nothing to design per post and no stock photo.
+// Decorative: the same words are on the page as real text, so it is hidden from assistive tech.
+import logoBlack from '../assets/logo-black.png';
+
+interface Props { category: string; title?: string; ratio?: string; class?: string }
+const { category, title, ratio = '16/10', class: className = '' } = Astro.props;
+---
+<div
+  aria-hidden="true"
+  class:list={['relative flex flex-col justify-between overflow-hidden rounded-media border border-line bg-surface-soft p-[7%]', className]}
+  style={`aspect-ratio: ${ratio};`}
+>
+  {/* Painted first so the words always sit above it. */}
+  <span class="pointer-events-none absolute -bottom-6 end-[-8px] select-none text-[clamp(80px,14vw,160px)] font-bold leading-none tracking-[-0.06em] text-line">M</span>
+  <div class="relative flex items-start justify-between gap-4">
+    <span class="rounded-pill border border-line-strong px-3 py-1 text-[12px] font-semibold text-ink">{category}</span>
+    <img src={logoBlack.src} alt="" width="22" height="22" class="h-[22px] w-[22px] opacity-80" />
+  </div>
+  {title
+    ? <p class="relative m-0 line-clamp-3 text-[clamp(17px,1.9vw,22px)] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">{title}</p>
+    : <p class="relative m-0 text-[clamp(28px,5vw,56px)] font-bold leading-none tracking-[-0.03em] text-ink">{category}</p>}
+</div>

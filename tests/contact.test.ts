@@ -4,7 +4,7 @@ import {
 } from '../src/lib/contact';
 
 const valid = {
-  name: 'Jane', email: 'jane@example.com', company: '', message: 'Bonjour',
+  name: 'Jane', email: 'jane@example.com', company: '', message: 'Bonjour', projectType: '' as const,
   lang: 'fr' as const, turnstileToken: 'tok', honeypot: '',
 };
 
@@ -106,3 +106,18 @@ describe('sendConfirmation', () => {
     await expect(sendConfirmation(valid, 'k', boom)).resolves.toBe(false);
   });
 });
+
+describe('project type', () => {
+  it('keeps a known value and drops anything else', () => {
+    expect(parseSubmission({ project_type: 'ecommerce' }).projectType).toBe('ecommerce');
+    expect(parseSubmission({ project_type: '<script>' }).projectType).toBe('');
+  });
+
+  it('leads the notification message when set', async () => {
+    let body: any;
+    const f = (async (_u: string, init: RequestInit) => { body = JSON.parse(String(init.body)); return new Response('{}', { status: 200 }); }) as unknown as typeof fetch;
+    await sendViaResend({ ...valid, projectType: 'site' }, 'key123', f);
+    expect(body.template.variables.MESSAGE).toBe('Type de projet : Site internet\n\nBonjour');
+  });
+});
+

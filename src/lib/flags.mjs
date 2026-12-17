@@ -12,7 +12,7 @@ export const BLOG_MAINTENANCE = false;
  * Whether Blog appears in the header menus (desktop and mobile). The footer always links the blog
  * outside maintenance, so the articles are never orphans: crawlers find pages through links.
  */
-export const BLOG_IN_MENUS = false;
+export const BLOG_IN_MENUS = true;
 
 /** What the menus actually use: never shown during maintenance, otherwise per BLOG_IN_MENUS. */
 export const SHOW_BLOG_IN_MENUS = BLOG_IN_MENUS && !BLOG_MAINTENANCE;

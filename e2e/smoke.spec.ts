@@ -151,13 +151,11 @@ test('portfolio leads with the two flagship projects and demotes Marrakech PHP',
   await expect(page.locator('a[href="https://marrakechphp.ma"]')).toBeVisible();
 });
 
-test('portfolio shows the unnamed upcoming project without a link', async ({ page }) => {
+test('portfolio shows only delivered work, no upcoming-project placeholder', async ({ page }) => {
   await page.goto('/fr/portfolio');
-  const card = page.locator('article', { hasText: 'Nouveau projet' });
-  await expect(card).toBeVisible();
-  await expect(card).toContainText('Bientôt');
-  // The teaser is deliberately anonymous: no client name, nothing to click through to.
-  await expect(card.locator('a')).toHaveCount(0);
+  // D-009: an anonymous "coming soon" card read as filler; only real, linked projects remain.
+  await expect(page.getByText('Nouveau projet')).toHaveCount(0);
+  await expect(page.getByText('Bientôt')).toHaveCount(0);
 });
 
 // The card must not scroll: everything has to be reachable the moment the QR resolves.
@@ -264,8 +262,13 @@ test('the home page declares a local business with an offer catalogue', async ({
 for (const lang of langs) {
   test(`/${lang}/services jump chips all resolve to a real row`, async ({ page }) => {
     await page.goto(`/${lang}/services`);
-    const chips = page.locator('nav ul li a[href^="#"]');
+    // Second list: the individual services. The first holds the four pillar anchors.
+    await expect(page.locator('main nav ul').first().locator('a[href^="#"]')).toHaveCount(4);
+    const chips = page.locator('main nav ul').nth(1).locator('a[href^="#"]');
     await expect(chips).toHaveCount(9);
+    for (const href of await page.locator('main nav ul').first().locator('a').evaluateAll((els) => els.map((e) => e.getAttribute('href') ?? ''))) {
+      await expect(page.locator(href)).toHaveCount(1);
+    }
     const hrefs = await chips.evaluateAll((els) => els.map((e) => e.getAttribute('href') ?? ''));
     for (const href of hrefs) {
       // A chip pointing at a missing id is a dead link that still looks fine — assert the target.
@@ -276,7 +279,7 @@ for (const lang of langs) {
 
 test('services chips are labelled with the row titles they point at', async ({ page }) => {
   await page.goto('/fr/services');
-  const chips = page.locator('nav ul li a[href^="#"]');
+  const chips = page.locator('main nav ul').nth(1).locator('a[href^="#"]');
   for (let i = 0; i < await chips.count(); i++) {
     const chip = chips.nth(i);
     const href = await chip.getAttribute('href');
@@ -397,6 +400,15 @@ test('the blog hub and the articles are indexable', async ({ page }) => {
 
 // Covers the header (desktop and mobile) and the footer on every non-blog page: both follow
 // SHOW_BLOG_IN_MENUS. Only nav links count; the language links on a blog page point at /blog too.
+test('with covers in place, the header and footer link the blog', async ({ page }) => {
+  test.skip(!SHOW_BLOG_IN_MENUS, 'blog is out of the menus');
+  for (const lang of langs) {
+    await page.goto(`/${lang}`);
+    await expect(page.locator(`header nav a[href="/${lang}/blog"]`).first()).toBeVisible();
+    await expect(page.locator(`footer a[href="/${lang}/blog"]`)).toHaveCount(1);
+  }
+});
+
 for (const lang of langs) {
   test(`no /${lang} page header links to the blog`, async ({ page }) => {
     test.skip(SHOW_BLOG_IN_MENUS, 'blog is in the menus');

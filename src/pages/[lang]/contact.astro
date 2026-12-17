@@ -26,7 +26,7 @@ const faqs = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6'] as const;
           <span class="text-[14px] font-semibold text-txt-4">{t(lang, 'contact.lbl_email')}</span>
           <span class="text-[17px] font-semibold">contact@makraz.com</span>
         </a>
-        <a href="https://wa.me/212661764392" target="_blank" rel="noopener" class="flex items-center justify-between gap-4 border-b border-line py-[22px] hover:text-txt-2">
+        <a href={`https://wa.me/212661764392?text=${encodeURIComponent(t(lang, 'contact.wa_text'))}`} target="_blank" rel="noopener" class="flex items-center justify-between gap-4 border-b border-line py-[22px] hover:text-txt-2">
           <span class="text-[14px] font-semibold text-txt-4">{t(lang, 'contact.lbl_wa')}</span>
           <span class="text-[17px] font-semibold">+212 6 61 76 43 92</span>
         </a>

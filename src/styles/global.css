@@ -147,6 +147,21 @@
   .mk-prose p + p { margin-top: 24px; }
   .mk-prose code { font-size: 15px; font-weight: 600; }
 
+  /* Article prose: same scale as the rest of the site, room for code, lists, tables and quotes. */
+  .mk-article { display: flex; flex-direction: column; gap: 22px; }
+  .mk-article > :first-child { margin-top: 0; }
+  .mk-article h2 { margin: 26px 0 0; font-size: clamp(22px, 2vw, 28px); line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; scroll-margin-top: 104px; }
+  .mk-article h3 { margin: 10px 0 0; font-size: 18px; line-height: 1.3; font-weight: 600; scroll-margin-top: 104px; }
+  .mk-article p, .mk-article li { margin: 0; font-size: 17px; line-height: 1.75; color: var(--color-txt-2); }
+  .mk-article ul, .mk-article ol { margin: 0; padding-inline-start: 1.25em; display: grid; gap: 8px; }
+  .mk-article a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; }
+  .mk-article :not(pre) > code { overflow-wrap: anywhere; font-size: 0.9em; background: var(--color-surface-strong); border-radius: 4px; padding: 1px 5px; }
+  .mk-article pre { margin: 0; padding: 18px 20px; border-radius: var(--radius-input); font-size: 14px; line-height: 1.6; }
+  .mk-article blockquote { margin: 0; border-inline-start: 2px solid var(--color-ink); padding-inline-start: 18px; }
+  .mk-article table { border-collapse: collapse; font-size: 15px; }
+  .mk-article th, .mk-article td { border-bottom: 1px solid var(--color-line); padding: 10px 12px; text-align: start; vertical-align: top; }
+  .mk-article th { font-weight: 600; color: var(--color-ink); }
+
   /* Code is always left-to-right: on Arabic pages, `vendor/` or `:8880` would otherwise show their
      punctuation on the wrong side. */
   .prose pre, .prose code, .mk-faq code { direction: ltr; unicode-bidi: isolate; }

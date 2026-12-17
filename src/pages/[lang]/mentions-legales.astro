@@ -4,6 +4,9 @@ import Kicker from '../../components/Kicker.astro';
 import { t, type Locale } from '../../i18n';
 
 // French only: English and Arabic serve this page at /legal-notice (see legal-notice.astro).
+// Rendered with no props by the en/ar wrapper page; without this Astro infers `never` from getStaticPaths.
+type Props = Record<string, never>;
+
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }];
 }

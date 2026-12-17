@@ -28,3 +28,19 @@ const HOST = 'https://umami.codestika.com';
     window.gtag('js', new Date());
   }
 </script>
+<script is:inline>
+  // Conversion clicks, sent to GTM's dataLayer and to Umami. Only the channel and the page path,
+  // never the address, number or any form content.
+  document.addEventListener('click', (e) => {
+    const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    const channel = href.startsWith('mailto:') ? 'email' : href.startsWith('tel:') ? 'phone' : href.includes('wa.me/') ? 'whatsapp' : null;
+    const isCta = !channel && a.classList.contains('btn') && /\/contact\/?$/.test(new URL(a.href).pathname);
+    if (!channel && !isCta) return;
+    const name = channel ? 'contact_click' : 'cta_click';
+    const data = channel ? { channel, page: location.pathname } : { label: a.textContent.trim().slice(0, 60), page: location.pathname };
+    (window.dataLayer = window.dataLayer || []).push({ event: name, ...data });
+    window.umami?.track?.(name, data);
+  });
+</script>

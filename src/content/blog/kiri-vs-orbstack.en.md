@@ -36,7 +36,7 @@ We tested the engine boot, the first project start and a restart; idle CPU and R
 
 ## Results
 
-| | OrbStack | Kiri | Better |
+| Criterion | OrbStack | Kiri | Better |
 |---|---|---|---|
 | **Startup** | | | |
 | Engine boot until Docker answers | 0.1–5.9 s | ~1 s | Tie |

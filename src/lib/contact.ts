@@ -2,8 +2,16 @@ export const langs = ['fr', 'en', 'ar'] as const;
 export type Lang = (typeof langs)[number];
 
 export type Submission = {
-  name: string; email: string; company: string; message: string;
+  name: string; email: string; company: string; message: string; projectType: ProjectType | '';
   lang: Lang; turnstileToken: string; honeypot: string;
+};
+
+// The optional qualification select. Anything else posted is dropped, never echoed into the email.
+export const projectTypes = ['site', 'app', 'ecommerce', 'design', 'marketing', 'cto', 'other'] as const;
+export type ProjectType = (typeof projectTypes)[number];
+const PROJECT_TYPE_LABELS: Record<ProjectType, string> = {
+  site: 'Site internet', app: 'Application web ou mobile', ecommerce: 'E-commerce', design: 'Design & identité',
+  marketing: 'SEO, publicité ou réseaux sociaux', cto: 'Direction technique ou équipe', other: 'Autre',
 };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -20,6 +28,7 @@ export function parseSubmission(data: FormData | Record<string, unknown>): Submi
     email: field(data, 'email'),
     company: field(data, 'company'),
     message: field(data, 'message'),
+    projectType: (projectTypes as readonly string[]).includes(field(data, 'project_type')) ? (field(data, 'project_type') as ProjectType) : '',
     lang: (langs as readonly string[]).includes(rawLang) ? (rawLang as Lang) : 'fr',
     turnstileToken: field(data, 'cf-turnstile-response'),
     honeypot: field(data, 'website'),
@@ -91,7 +100,8 @@ export async function sendViaResend(
         SENDER_EMAIL: s.email,
         COMPANY: s.company || '—',
         LANG: s.lang,
-        MESSAGE: s.message,
+        // The Resend template has no slot for it, so the project type leads the message.
+        MESSAGE: s.projectType ? `Type de projet : ${PROJECT_TYPE_LABELS[s.projectType]}\n\n${s.message}` : s.message,
       },
     },
   }, fetchImpl);

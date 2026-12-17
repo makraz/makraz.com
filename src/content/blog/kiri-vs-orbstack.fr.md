@@ -36,7 +36,7 @@ Nous avons testé le démarrage du moteur, le premier lancement du projet et un 
 
 ## Résultats
 
-| | OrbStack | Kiri | Meilleur |
+| Critère | OrbStack | Kiri | Meilleur |
 |---|---|---|---|
 | **Démarrage** | | | |
 | Démarrage du moteur jusqu'à la réponse Docker | 0,1–5,9 s | ~1 s | Égalité |

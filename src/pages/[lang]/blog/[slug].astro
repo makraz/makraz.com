@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Faq from '../../../components/Faq.astro';
-import ImagePlaceholder from '../../../components/ImagePlaceholder.astro';
+import BlogCover from '../../../components/BlogCover.astro';
 import BlogMaintenance from '../../../components/BlogMaintenance.astro';
 import { t, localePath, type Locale, isLocale } from '../../../i18n';
 import { BLOG_MAINTENANCE } from '../../../lib/flags.mjs';
@@ -33,7 +33,17 @@ if (BLOG_MAINTENANCE) {
 const { post } = Astro.props;
 // No props exist in maintenance, so the article is only rendered when the blog is live; a null
 // Content is exactly the maintenance case.
-const Content = BLOG_MAINTENANCE ? null : (await render(post)).Content;
+const rendered = BLOG_MAINTENANCE ? null : await render(post);
+const Content = rendered?.Content ?? null;
+// A table of contents only once an article is long enough to need one.
+const toc = (rendered?.headings ?? []).filter((h) => h.depth === 2);
+const showToc = toc.length >= 4;
+// Two other articles in the same language, same category first, newest first.
+const related = post
+  ? (await getCollection('blog', (e) => e.data.lang === lang && e.data.slug !== post.data.slug))
+      .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category) || b.data.date.getTime() - a.data.date.getTime())
+      .slice(0, 2)
+  : [];
 
 // Real date and reading time per article (the meta line used to be one fixed string for every post).
 const data = post?.data;
@@ -89,15 +99,34 @@ const jsonLd = data && [
       {post.data.updated && <>{' · '}{t(lang, 'article.updated')} <time datetime={isoUpdated}>{fullDate.format(post.data.updated)}</time></>}
       {' · '}{minutes} {t(lang, 'article.min_read')}
     </div>
-    <h1 class="text-h2 m-0">{post.data.title}</h1>
+    <h1 class="text-h1 m-0">{post.data.title}</h1>
+    <p class="mb-0 mt-4 text-[14px] text-txt-3">{t(lang, 'article.by')} <a href={localePath(lang, '/a-propos')} class="font-semibold text-ink underline underline-offset-4">{post.data.author}</a></p>
 
-    <div class="my-11">
-      <ImagePlaceholder ratio="16/8" label={post.data.category} radius="media" />
-    </div>
+    <BlogCover category={post.data.category} class="my-10" ratio="16/7" />
 
-    <div class="prose max-w-none [&_h2]:text-[16px] [&_h2]:font-bold [&_h2]:tracking-[-0.02em] [&_h2]:m-0 [&_h2]:mt-[18px] [&_h2:first-child]:mt-0 [&_p]:m-0 [&_p]:text-[17px] [&_p]:leading-[1.75] [&_p]:text-[#3a3a3a] [&_p:first-of-type]:text-[16px] [&_p:first-of-type]:text-ink flex flex-col gap-[22px]">
+    {showToc && (
+      <nav aria-labelledby="toc-title" class="mb-10 rounded-card border border-line bg-card p-6">
+        <h2 id="toc-title" class="text-meta m-0 mb-3">{t(lang, 'article.toc')}</h2>
+        <ol class="m-0 grid list-decimal gap-1.5 ps-5 text-[15px]">
+          {toc.map((h) => <li><a href={`#${h.slug}`} class="inline-flex min-h-6 items-center text-txt-2 underline-offset-4 hover:text-ink hover:underline">{h.text}</a></li>)}
+        </ol>
+      </nav>
+    )}
+
+    <div class="prose mk-article max-w-none">
       <Content />
     </div>
+    <script>
+      // A table wider than the screen scrolls; make it focusable so keyboard users can scroll it too.
+      const mark = () => {
+        for (const el of document.querySelectorAll<HTMLElement>('.mk-article table')) {
+          if (el.scrollWidth > el.clientWidth) el.tabIndex = 0;
+          else el.removeAttribute('tabindex');
+        }
+      };
+      mark();
+      addEventListener('resize', mark);
+    </script>
 
     {post.data.faq && post.data.faq.length > 0 && (
       <section class="mt-12">
@@ -108,10 +137,24 @@ const jsonLd = data && [
 
     <div class="mt-12 flex items-center gap-4 border-t border-line pt-7">
       <div>
-        <div class="text-[15px] font-bold">{post.data.author}</div>
-        <div class="text-[13px] text-txt-4">{post.data.authorRole}</div>
+        <a href={localePath(lang, '/a-propos')} class="text-[15px] font-bold text-ink no-underline hover:underline">{post.data.author}</a>
+        <div class="text-[13px] text-txt-3">{post.data.authorRole}</div>
       </div>
     </div>
+
+    {related.length > 0 && (
+      <section class="mt-16 border-t border-line pt-10">
+        <h2 class="text-h2 m-0 mb-6">{t(lang, 'article.related')}</h2>
+        <div class="grid grid-cols-2 gap-4 max-[600px]:grid-cols-1">
+          {related.map((r) => (
+            <a href={localePath(lang, `/blog/${r.data.slug}`)} class="mk-float group flex flex-col gap-3 rounded-card border border-line bg-white p-5 no-underline">
+              <span class="text-meta">{r.data.category}</span>
+              <span class="text-h3 text-ink group-hover:underline">{r.data.title}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
   </article>
 </Base>
 )}

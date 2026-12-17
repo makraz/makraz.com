@@ -45,6 +45,8 @@ const jumpTo = [
   { id: 't2', key: 'services.t2_t' }, // Équipe produit dédiée
 ] as const;
 
+const PILLAR_JUMPS = [['developpement', 'services.dev_title'], ['design', 'services.des_title'], ['communication', 'services.com_title'], ['direction-technique', 'services.tech_title']] as const;
+
 // How an audit engagement starts. Kept as data so the three phases stay in one order across locales.
 const phases = [
   { n: '01', title: 'services.ph1_t', desc: 'services.ph1_d' },
@@ -56,8 +58,8 @@ const phases = [
   <!-- Hero -->
   <section class="mk-container pb-16 pt-16">
     <Kicker class="mb-3">{t(lang, 'services.kicker_page')}</Kicker>
-    <h1 class="text-h1 m-0 max-w-[16ch]">{t(lang, 'services.hero_title')}</h1>
-    <p class="mt-8 max-w-[58ch] text-[16px] leading-[1.6] text-txt-2">{t(lang, 'services.hero_sub')}</p>
+    <h1 class="text-h1 m-0 max-w-[18ch]">{t(lang, 'services.hero_title')}</h1>
+    <p class="mt-6 max-w-[58ch] text-[17px] leading-[1.6] text-txt-2">{t(lang, 'services.hero_sub')}</p>
     {/*
       Anchor index, not decoration. It puts the most-searched service names near the top of the page
       where they carry weight, and each one jumps to the row that describes it — so it earns its
@@ -65,12 +67,18 @@ const phases = [
       titles (same i18n keys as the rows), so the index can never drift from the content it points at.
     */}
     <nav aria-label={t(lang, 'services.jump_label')} class="mt-10">
+      {/* The four lines of work first, then the most-searched individual services. */}
+      <ul class="m-0 mb-3 flex list-none flex-wrap gap-2.5 p-0">
+        {PILLAR_JUMPS.map(([id, key]) => (
+          <li><a href={`#${id}`} class="inline-flex min-h-10 items-center rounded-pill bg-ink px-4 text-[14px] font-semibold text-white no-underline hover:bg-ink-soft">{t(lang, key)}</a></li>
+        ))}
+      </ul>
       <ul class="m-0 flex list-none flex-wrap gap-2.5 p-0">
         {jumpTo.map(({ id, key }) => (
           <li>
             <a
               href={`#${id}`}
-              class="inline-block rounded-pill border border-line-mid px-4 py-2 text-[14px] font-medium text-txt-2 no-underline transition-colors hover:border-ink hover:text-ink"
+              class="inline-flex min-h-10 items-center rounded-pill border border-line-mid px-4 text-[14px] font-medium text-txt-2 no-underline transition-colors hover:border-ink hover:text-ink"
             >{t(lang, key)}</a>
           </li>
         ))}
@@ -79,9 +87,9 @@ const phases = [
   </section>
 
   <!-- Développement -->
-  <section class="border-t border-line bg-card">
+  <section id="developpement" class="scroll-mt-[96px] border-t border-line bg-card">
     <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
-      <SectionIntro number="01" title={t(lang, 'services.dev_title')}>
+      <SectionIntro title={t(lang, 'services.dev_title')}>
         <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'services.dev_desc')}</p>
         <a
           href={localePath(lang, '/services/developpement')}
@@ -142,9 +150,9 @@ const phases = [
   </section>
 
   <!-- Design -->
-  <section class="border-t border-line">
+  <section id="design" class="scroll-mt-[96px] border-t border-line">
     <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
-      <SectionIntro number="02" title={t(lang, 'services.des_title')}>
+      <SectionIntro title={t(lang, 'services.des_title')}>
         <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'services.des_desc')}</p>
         <a
           href={localePath(lang, '/services/design')}
@@ -175,9 +183,9 @@ const phases = [
   </section>
 
   <!-- Communication -->
-  <section class="border-t border-line bg-card">
+  <section id="communication" class="scroll-mt-[96px] border-t border-line bg-card">
     <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
-      <SectionIntro number="03" title={t(lang, 'services.com_title')}>
+      <SectionIntro title={t(lang, 'services.com_title')}>
         <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'services.com_desc')}</p>
         <a
           href={localePath(lang, '/services/communication')}
@@ -226,9 +234,9 @@ const phases = [
   </section>
 
   <!-- Direction technique -->
-  <section class="border-t border-line">
+  <section id="direction-technique" class="scroll-mt-[96px] border-t border-line">
     <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
-      <SectionIntro number="04" title={t(lang, 'services.tech_title')}>
+      <SectionIntro title={t(lang, 'services.tech_title')}>
         <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'services.tech_desc')}</p>
         <a
           href={localePath(lang, '/services/direction-technique')}

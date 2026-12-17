@@ -1,0 +1,9 @@
+{
+  "project": "makraz.com",
+  "forge": "github",
+  "forge_repo": "makraz/makraz.com",
+  "base_branch": "main",
+  "protected_branches": "^(master|develop)$",
+  "push": "ask",
+  "push_scripts": ["deploy"]
+}

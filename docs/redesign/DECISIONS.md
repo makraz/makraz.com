@@ -39,9 +39,11 @@ Applied 2026-12-17: every uppercase label is now `.text-meta` (the business card
 
 Today the button opens the contact form. The brief asks for a real booking step if a booking system exists. Nothing in this repo references one. Needed from you: the booking tool and URL (Cal.com, Zoho Bookings, Google Calendar appointment page or other), or confirmation that there is none. Until then, the honest fix is to relabel the button "Demander un appel" so it matches what happens.
 
-## D-007 Testimonials · Blocked
+## D-007 Testimonials · Applied
 
 The three home testimonials are anonymous. Needed from you: confirmation that each is a real client quote, and whether any client agrees to be named (name, role, company, logo). Unconfirmed quotes are removed rather than kept; none will be written.
+
+Applied 2026-12-17: you confirmed the quotes were not real; the section and its `home.tm*` keys are removed. The home order is otherwise unchanged (D-015).
 
 ## D-008 Blog in the header · Applied
 
@@ -55,9 +57,11 @@ The brief asks to remove unfinished placeholders from public pages. Recommendati
 
 Applied 2026-12-17: the card and its `portfolio.soon_*` keys are gone; Marrakech PHP is a full-width row.
 
-## D-010 AI & Automation as an expertise · Blocked
+## D-010 AI & Automation as an expertise · In progress
 
 The home hero and about page already say "l'IA", but there is no service page for it. Adding a pillar changes the service taxonomy, `routes.mjs`, the sitemap, `llms.txt`, JSON-LD and three translations. Needed from you: whether you sell this, what it covers, and any delivered project to point to. The brief's other proposed categories (cloud, consulting, maintenance, dedicated teams) already exist as leaves: devops-cloud, conseil-accompagnement / cto-a-la-demande, maintenance-optimisation, equipe-produit-dediee.
+
+2026-12-17: you confirmed you sell it, with examples from projects used inside the company. Page waits on the list of those projects and the scope.
 
 ## D-011 Language switcher · Applied
 

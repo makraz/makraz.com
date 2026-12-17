@@ -38,7 +38,7 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 - [x] Service cards (now links, with sub-service pills)
 - [x] Portfolio (consistent 16/10 covers, hover state)
 - [x] Target customers (h3 scale)
-- [~] Testimonials: styling aligned; content untouched until you confirm the quotes are real and whether clients can be named (D-007)
+- [x] Testimonials: removed; you confirmed the three quotes were not real (D-007). Add named, real quotes later if clients agree.
 - [x] Final CTA
 
 ## Phase 4: services
@@ -134,14 +134,13 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 - [x] Before/after comparison (this file and `after/metrics.json`)
 - [x] Performance regression: none
 - [x] Final documentation
-- [~] Deployment readiness: ready; not deployed. Pushing to main deploys production, so that waits for your yes.
+- [x] Deployment: pushed and deployed 2026-12-17 (`ca3eb0f..63fd57d`, Deploy run 50179226776), live pages checked.
 
 ## Waiting on you
 
 | ID | Needed |
 |---|---|
 | D-006 | Booking tool URL, or OK to relabel the button "Demander un appel" |
-| D-007 | Are the 3 testimonials real; may any client be named |
 | D-010 | Do you sell AI & automation; one project to cite |
 | D-012 | A different founder photo, if one exists |
 | D-013 | LinkedIn / GitHub URLs for the footer and `sameAs` |

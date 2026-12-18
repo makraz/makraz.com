@@ -21,6 +21,7 @@ const EN = {
   '/services/direction-technique': '/services/technical-leadership',
   '/services/equipe-produit-dediee': '/services/dedicated-product-team',
   '/services/motion-contenu-visuel': '/services/motion-visual-content',
+  '/services/ia-automatisation': '/services/ai-automation',
   '/services/mvp-lancement-rapide': '/services/mvp-fast-launch',
   '/services/publicite-en-ligne-sea': '/services/online-advertising-sea',
   '/services/referencement-naturel-seo': '/services/seo',

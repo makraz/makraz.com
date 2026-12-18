@@ -63,6 +63,8 @@ The home hero and about page already say "l'IA", but there is no service page fo
 
 2026-12-17: you confirmed you sell it, with examples from projects used inside the company. Page waits on the list of those projects and the scope.
 
+2026-12-18: draft page built on branch `feat/ia-automatisation` (`/fr/services/ia-automatisation`, `/en|ar/services/ai-automation`), citing only ddev-claude and the Claude Code skills workflow as internal tools. The four scope items are drafts to confirm or cut before merging.
+
 ## D-011 Language switcher · Applied
 
 Replace the cycling pill with the two *other* languages shown side by side ("EN · عربي" on French pages), so every language is one click away. Same width budget at 900 px and up; inside the mobile menu on phones.

@@ -510,7 +510,7 @@ for (const lang of langs) {
 
 const DEV_LEAVES = [
   'applications-web-saas', 'applications-mobiles', 'sites-internet', 'e-commerce',
-  'mvp-lancement-rapide', 'api-integrations', 'devops-cloud', 'maintenance-optimisation',
+  'mvp-lancement-rapide', 'api-integrations', 'devops-cloud', 'maintenance-optimisation', 'ia-automatisation',
 ];
 
 for (const lang of langs) {
@@ -533,7 +533,7 @@ test('a leaf page carries the sections a pillar does not', async ({ page }) => {
   await expect(page.locator('a[href="/fr/services/applications-mobiles"]')).toBeVisible();
 });
 
-test('the development pillar lists all eight of its children', async ({ page }) => {
+test('the development pillar lists all nine of its children', async ({ page }) => {
   await page.goto('/fr/services/developpement');
   for (const slug of DEV_LEAVES) {
     await expect(page.locator(`a[href="/fr/services/${slug}"]`)).toBeVisible();

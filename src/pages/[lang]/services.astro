@@ -17,7 +17,7 @@ const description = t(lang, 'seo.services_desc');
 // that page's content exists, so shipping a leaf needs no edit here.
 const LEAF_SLUGS: Record<string, string> = {
   d1: 'applications-web-saas', d2: 'applications-mobiles', d3: 'sites-internet', d4: 'e-commerce',
-  d5: 'mvp-lancement-rapide', d6: 'api-integrations', d7: 'devops-cloud', d8: 'maintenance-optimisation',
+  d5: 'mvp-lancement-rapide', d6: 'api-integrations', d7: 'devops-cloud', d8: 'maintenance-optimisation', d9: 'ia-automatisation',
   g1: 'ux-ui-design', g2: 'branding-identite', g3: 'motion-contenu-visuel',
   c1: 'referencement-naturel-seo', c2: 'publicite-en-ligne-sea', c3: 'reseaux-sociaux',
   c4: 'strategie-digitale', c5: 'contenu-copywriting', c6: 'conseil-accompagnement',
@@ -139,11 +139,17 @@ const phases = [
             : t(lang, 'services.d7_t')}</div>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.d7_d')}</p>
         </div>
-        <div class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+        <div id="d8" class="scroll-mt-[96px] grid grid-cols-[260px_1fr] gap-6 border-b border-line py-[26px] max-[900px]:grid-cols-1">
           <div class="text-[17px] font-bold">{leafHref('d8')
             ? <a href={leafHref('d8')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.d8_t')}</a>
             : t(lang, 'services.d8_t')}</div>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.d8_d')}</p>
+        </div>
+        <div id="d9" class="scroll-mt-[96px] grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+          <div class="text-[17px] font-bold">{leafHref('d9')
+            ? <a href={leafHref('d9')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.d9_t')}</a>
+            : t(lang, 'services.d9_t')}</div>
+          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.d9_d')}</p>
         </div>
       </div>
     </div>

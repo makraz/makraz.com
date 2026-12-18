@@ -1,6 +1,6 @@
 # MAKRAZ V2: checklist
 
-Status on 2026-12-17. `[x]` = implemented **and** verified. `[~]` = done as far as the facts allow; the rest is waiting on you (decision ID in brackets). `[ ]` = not done.
+Status on 2026-12-18. `[x]` = implemented **and** verified. `[~]` = done as far as the facts allow; the rest is waiting on you (decision ID in brackets). `[ ]` = not done.
 
 Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` (0 errors, was 2), Playwright e2e in Chromium, Firefox and WebKit (123 tests each, all passing), `scripts/redesign-baseline.mjs` re-run into `after/` (127 routes × 9 widths, axe WCAG 2.2 AA, links), Lighthouse on 7 pages, and a head-tag diff of all 123 sitemap URLs against production.
 
@@ -48,7 +48,7 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 - [x] Detail template (breadcrumbs, prose scale, `StepList`, `Faq`)
 - [x] Related services (existing block kept)
 - [x] Related case studies (existing block kept, ratio aligned)
-- [~] AI & Automation: proposal written (AI_AUTOMATION_PROPOSAL.md), not published (D-010)
+- [x] AI & Automation: leaf page under Développement, `/fr/services/ia-automatisation` (en/ar `ai-automation`), citing the internal tools ddev-claude and the Claude Code skills workflow (D-010)
 - [x] Service-specific CTAs ("Sites internet : parlons de votre projet.")
 
 ## Phase 5: portfolio
@@ -57,7 +57,7 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 - [x] Card refinement (Marrakech PHP row reworked)
 - [x] Case-study template (`CaseStudy.astro`, one source for 4 pages)
 - [x] Real screenshots (all existing; none generated)
-- [~] Verified outcomes: none added; needs figures you can stand behind
+- [x] Verified outcomes: skipped by choice; no figures published until a client approves them
 - [x] Related projects and services ("Services mobilisés" + "Projet suivant")
 - [x] Placeholders removed (D-009)
 
@@ -84,7 +84,7 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 
 - [x] Form enhancement (labels, autocomplete, `inputmode`, optional project type)
 - [x] Validation and feedback (inline errors, focus to first error, submitting state, live region)
-- [~] Booking journey: the button still opens the form; no booking tool exists in the repo (D-006)
+- [x] Booking journey: no booking tool, so the buttons now read "Demander un appel" / "Request a call" / "اطلب مكالمة" and open the form (D-006)
 - [x] WhatsApp interaction (prefilled message in each language)
 - [x] Optional qualification (project type, allow-listed on the server, unit-tested)
 - [x] CRM assessment (CRM_ASSESSMENT.md; nothing connected, D-014)
@@ -140,8 +140,5 @@ Verification used throughout: `pnpm build`, `pnpm test` (65 unit), `pnpm check` 
 
 | ID | Needed |
 |---|---|
-| D-006 | Booking tool URL, or OK to relabel the button "Demander un appel" |
-| D-010 | Do you sell AI & automation; one project to cite |
 | D-013 | LinkedIn / GitHub URLs for the footer and `sameAs` |
-| D-014 | Whether to send leads to a CRM, and which |
-| — | Verified client outcomes (figures) for case studies |
+| D-014 | You chose to send leads to a CRM: which one, and its webhook or API URL |

@@ -35,9 +35,11 @@ Drop the 12 px uppercase tracked label (18 uses) in favour of the sentence-case 
 
 Applied 2026-12-17: every uppercase label is now `.text-meta` (the business card keeps its own print-style label).
 
-## D-006 Booking path for "Réserver un appel découverte" · Blocked
+## D-006 Booking path for "Réserver un appel découverte" · Applied
 
 Today the button opens the contact form. The brief asks for a real booking step if a booking system exists. Nothing in this repo references one. Needed from you: the booking tool and URL (Cal.com, Zoho Bookings, Google Calendar appointment page or other), or confirmation that there is none. Until then, the honest fix is to relabel the button "Demander un appel" so it matches what happens.
+
+2026-12-18: no booking tool. The six booking buttons are relabelled "Demander un appel" / "Request a call" / "اطلب مكالمة" and still open the contact form.
 
 ## D-007 Testimonials · Applied
 
@@ -57,13 +59,15 @@ The brief asks to remove unfinished placeholders from public pages. Recommendati
 
 Applied 2026-12-17: the card and its `portfolio.soon_*` keys are gone; Marrakech PHP is a full-width row.
 
-## D-010 AI & Automation as an expertise · In progress
+## D-010 AI & Automation as an expertise · Applied
 
 The home hero and about page already say "l'IA", but there is no service page for it. Adding a pillar changes the service taxonomy, `routes.mjs`, the sitemap, `llms.txt`, JSON-LD and three translations. Needed from you: whether you sell this, what it covers, and any delivered project to point to. The brief's other proposed categories (cloud, consulting, maintenance, dedicated teams) already exist as leaves: devops-cloud, conseil-accompagnement / cto-a-la-demande, maintenance-optimisation, equipe-produit-dediee.
 
 2026-12-17: you confirmed you sell it, with examples from projects used inside the company. Page waits on the list of those projects and the scope.
 
 2026-12-18: draft page built on branch `feat/ia-automatisation` (`/fr/services/ia-automatisation`, `/en|ar/services/ai-automation`), citing only ddev-claude and the Claude Code skills workflow as internal tools. The four scope items are drafts to confirm or cut before merging.
+
+2026-12-18: you kept all four scope items. Page merged to main.
 
 ## D-011 Language switcher · Applied
 
@@ -81,9 +85,11 @@ V9: the about portrait wears sunglasses. Needed from you: whether a different ph
 
 Needed: the LinkedIn company page and GitHub URLs (and any others you want public). They go in the footer and in the Organization `sameAs`.
 
-## D-014 Integrations (EspoCRM, n8n, Mattermost) · Deferred
+## D-014 Integrations (EspoCRM, n8n, Mattermost) · Blocked
 
 None is configured in this repo, and credentials management for them is unknown. Out of scope for the UI phases. Scope them as one separate item after Phase 8 if you want form leads to reach the CRM; the contact API route (`/api/contact`) is where that would hook in.
+
+2026-12-18: you chose to send leads to a CRM. Waiting on which CRM and its webhook or API URL; the hook point is `/api/contact`.
 
 ## D-015 Homepage section order · Decided (no change)
 

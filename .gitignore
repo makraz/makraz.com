@@ -11,3 +11,10 @@ playwright-report/
 
 # Playwright MCP scratch output
 .playwright-mcp/
+
+worker-configuration.d.ts
+
+.dev.vars*
+!.dev.vars.example
+!.env.example
+.cloudflare/

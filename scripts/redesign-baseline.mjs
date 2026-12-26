@@ -16,7 +16,7 @@ const ONLY_SHOTS = process.argv.includes('--only-shots');
 const CORE = ['', '/services', '/services/developpement', '/services/sites-internet', '/portfolio', '/portfolio/farblieferant', '/a-propos', '/contact', '/mentions-legales', '/blog'];
 const CORE_EN = { '/services/developpement': '/services/development', '/services/sites-internet': '/services/websites', '/a-propos': '/about', '/mentions-legales': '/legal-notice' };
 
-function routes(dir = 'dist/client', prefix = '') {
+function routes(dir = '.cloudflare/output/v1/workers/default/assets', prefix = '') {
   const out = [];
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);

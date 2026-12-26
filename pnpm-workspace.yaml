@@ -6,3 +6,6 @@ overrides:
   zod: ^4.6.6
   # GHSA-37g9-w4hg-h9qr (memory exhaustion via unbounded automatic pong responses); miniflare pins ws below 8.23
   ws: ^8.23.0
+  # GHSA css-what <8.1.0 and domutils <=4.0.2 (no fixed 3.x); svgo is reached via astro at build time. cheerio keeps css-select 5 / domutils 3 / parse5 7 because domutils 4 breaks it; it only serves the guarded one-off scripts/extract-i18n.mjs
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0

@@ -44,19 +44,18 @@ jobs:
       - name: Build
         run: pnpm build
 
-      # Reads wrangler.jsonc from the repo root, which the build has resolved into
-      # dist/server/wrangler.json (the real main/assets paths).
+      # Uploads the build output in .cloudflare/output/v1 (written by `pnpm build` above) using
+      # cloudflare.config.ts. cf reads CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID from the env.
       #
-      # Gated on the token existing. Without the gate, wrangler fails with an unhelpful
+      # Gated on the token existing. Without the gate, the deploy fails with an unhelpful
       # "exit code 1" on every single push, which trains everyone to ignore red builds. A skip
       # with a warning is honest signal: tests and build still ran and still gate the branch.
       - name: Deploy to Cloudflare Workers
         if: env.HAS_CF_TOKEN == 'true'
-        uses: cloudflare/wrangler-action@v4
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
+        run: pnpm exec cf deploy --prebuilt
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
       - name: Explain a skipped deploy
         if: env.HAS_CF_TOKEN != 'true'

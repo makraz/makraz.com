@@ -10,17 +10,17 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "astro build && cf deploy --prebuilt",
     "astro": "astro",
     "check": "astro check",
-    "generate-types": "wrangler types",
+    "generate-types": "cf workers types",
     "extract:i18n": "node scripts/extract-i18n.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test"
   },
   "//overrides": [
     "Dependabot/npm-audit fixes for build- and test-time dependencies. None of these packages ship",
-    "in the deployed Worker (verified: dist/server contains only our code plus the Astro runtime),",
+    "in the deployed Worker (verified: the Worker bundle contains only our code plus the Astro runtime),",
     "so these close a local/CI toolchain exposure rather than a live-site one.",
     "undici: miniflare pins 7.28.0 exactly, so upgrading wrangler cannot lift it; 7.29.0 is the",
     "patched release for GHSA-8xcm-r25x-g524 and four related advisories. Also reached via cheerio.",
@@ -35,19 +35,20 @@
     "postcss": "^8.5.25"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/instrument-sans": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
-    "tailwindcss": "^4.3.5",
-    "wrangler": "^4.174.0"
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.66.0",
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@playwright/test": "^1.66.1",
+    "cf": "^1.4.0",
     "cheerio": "^1.2.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",

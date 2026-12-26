@@ -4,8 +4,8 @@ Production site for [makraz.com](https://makraz.com), built with Astro on Cloudf
 
 ## Stack
 
-- **Astro 7.3** with `@astrojs/cloudflare` 14.3, `output: 'static'`. Every page is prerendered except the contact API route and, while `BLOG_MAINTENANCE` is on, the blog routes (see [Blog maintenance](#blog-maintenance)).
-- Build produces a static client bundle at `dist/client/` and a server bundle (the contact API route, plus the blog routes during maintenance) at `dist/server/`. The root `wrangler.jsonc` is the pre-build source config (adapter placeholder `main`, `assets.directory: ./dist`); the build resolves it into the config that's actually consumed, `dist/server/wrangler.json` (`main: entry.mjs`, `assets.directory: ../client`), which is what `wrangler dev`/`wrangler deploy` run against.
+- **Astro 7.5** with `@astrojs/cloudflare` 15, `output: 'static'`. Every page is prerendered except the contact API route and, while `BLOG_MAINTENANCE` is on, the blog routes (see [Blog maintenance](#blog-maintenance)).
+- Worker config lives in `cloudflare.config.ts` (name, compatibility date, domains, bindings, required secrets). The build writes Cloudflare Build Output to `.cloudflare/output/v1/`: static files in `workers/default/assets/` and the Worker bundle (the contact API route, plus the blog routes during maintenance) in `workers/default/bundle/`. `cf deploy --prebuilt` uploads that output. Migrated from `wrangler.jsonc` + `wrangler deploy` on 2026-12-26.
 - Tailwind CSS 4 via `@tailwindcss/vite`.
 - `@astrojs/sitemap` for the sitemap, locale-aware (`fr`/`en`/`ar`).
 - Content collections: `src/content/blog/` (three articles, `fr`/`en`/`ar`, shared slug via `generateId` in `content.config.ts`) and `src/content/case-studies/` (Farblieferant case study, same 3-locale pattern).
@@ -39,8 +39,8 @@ The menus have their own switch, `BLOG_IN_MENUS` (currently `false`): the header
 
 ```bash
 npm run dev         # local dev server
-npm run build        # astro build -> dist/client + dist/server
-npm run preview      # wrangler-backed preview of the built output
+npm run build        # astro build -> .cloudflare/output/v1
+npm run preview      # workerd-backed preview of the built output (reads .dev.vars)
 npm run check        # astro check (TypeScript + template diagnostics)
 npm test             # vitest run (unit/integration tests, excludes e2e/)
 npm run test:e2e     # playwright test (builds + starts preview itself, pinned to port 4331)
@@ -64,30 +64,30 @@ Fill in real values in both. Both files are git-ignored and must never be commit
 
 ### Cloudflare Workers
 
-`@astrojs/cloudflare` 14 targets **Cloudflare Workers with static assets**, not classic Pages — there is no "output directory" setting to configure in a Pages project.
+`@astrojs/cloudflare` 15 targets **Cloudflare Workers with static assets**, not classic Pages — there is no "output directory" setting to configure in a Pages project.
 
-**Option A — GitHub Actions on push to `main` (the active flow).** `.github/workflows/deploy.yml` runs `npm ci` → `npm test` → `npm run build` → `wrangler deploy` on every push to `main`, so a failing unit test blocks the deploy. Requires two repository secrets:
+**Option A — GitHub Actions on push to `main` (the active flow).** `.github/workflows/deploy.yml` runs `pnpm install` → `pnpm test` → `pnpm build` → `cf deploy --prebuilt` on every push to `main`, so a failing unit test blocks the deploy. Requires two repository secrets:
 
 - `CLOUDFLARE_ACCOUNT_ID` — set (`80116bd7a68613c096aa2189fa9e7067`).
 - `CLOUDFLARE_API_TOKEN` — **not set yet**, so the deploy step currently *skips* with a warning while tests and build still run. A `wrangler login` OAuth session cannot mint this (it only carries `user (read)`); it has to be created in the dashboard: My Profile → API Tokens → Create Token → **Edit Cloudflare Workers** template → Account Resources `makraz`. Then `gh secret set CLOUDFLARE_API_TOKEN` and re-run the workflow.
 
-Until that token exists, publish with **`npm run deploy`** (`astro build && wrangler deploy`), which uses your local `wrangler` login.
+Until that token exists, publish with **`npm run deploy`** (`astro build && cf deploy --prebuilt`), which uses your local `cf auth login` session.
 
-Worker secrets (`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) are **not** part of this workflow — they live on the Worker itself and persist across deploys; set them once with `wrangler secret put`. `PUBLIC_TURNSTILE_SITE_KEY` comes from the committed `.env.production`; the workflow deliberately does not set `ALLOW_MISSING_TURNSTILE`, so a missing site key fails the build instead of shipping a dead widget.
+Worker secrets (`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) are **not** part of this workflow — they live on the Worker itself and persist across deploys; set them once with `cf workers secrets` (or the dashboard). `cloudflare.config.ts` declares them as required but never holds their values. `PUBLIC_TURNSTILE_SITE_KEY` comes from the committed `.env.production`; the workflow deliberately does not set `ALLOW_MISSING_TURNSTILE`, so a missing site key fails the build instead of shipping a dead widget.
 
 Playwright e2e (`npm run test:e2e`) is not in the workflow — it needs browser downloads and a `ALLOW_MISSING_TURNSTILE=1` build, which contradicts the production build gate. Run it locally before pushing anything that touches page structure.
 
 History: no automation existed before 2026-08-03. Every deployment up to that date was a manual `wrangler deploy`, so pushing to `main` did **not** update the live site — that's why commits from 2026-07-26 sat undeployed. Verify what's actually live with `npx wrangler deployments list`.
 
-**Option B — Cloudflare Workers Builds (not used).** The dashboard-native alternative to Option A: Workers & Pages → Create → connect to Git, production branch `main`, build command `npm run build`, deploy command `npx wrangler deploy`. Redundant with the GitHub Actions workflow — do not enable both, or every push deploys twice.
+**Option B — Cloudflare Workers Builds (not used).** The dashboard-native alternative to Option A: Workers & Pages → Create → connect to Git, production branch `main`, build command `npm run build`, deploy command `npx cf deploy --prebuilt`. Redundant with the GitHub Actions workflow — do not enable both, or every push deploys twice.
 
 **Option C — Manual deploy from a local shell** (the fallback whenever Actions is down):
 
 1. `npm run build`
-2. `npx wrangler deploy` (add `--dry-run` first to verify without publishing)
-3. Set secrets once via `wrangler secret put RESEND_API_KEY` and `wrangler secret put TURNSTILE_SECRET_KEY`. `PUBLIC_TURNSTILE_SITE_KEY` comes from the committed `.env.production`.
+2. `npx cf deploy --prebuilt` (add `--dry-run` first to verify without publishing)
+3. Set secrets once (`RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`) with `cf workers secrets` or in the dashboard. `PUBLIC_TURNSTILE_SITE_KEY` comes from the committed `.env.production`.
 
-**Domains and KV, already done (any option).** Both `makraz.com` and `www.makraz.com` are declared as custom domains in `wrangler.jsonc` and attached to the Worker, and a Cloudflare redirect rule 301s `www` to the apex (verified live). A first deploy on a fresh account may prompt to provision the `SESSION` KV namespace that the `@astrojs/cloudflare` adapter declares even though this site doesn't use sessions — accept it; the current config leaves this as-is.
+**Domains and KV, already done (any option).** Both `makraz.com` and `www.makraz.com` are declared as custom domains in `cloudflare.config.ts` and attached to the Worker, and a Cloudflare redirect rule 301s `www` to the apex (verified live). A first deploy on a fresh account may prompt to provision the `SESSION` KV namespace that the `@astrojs/cloudflare` adapter declares even though this site doesn't use sessions — accept it; the current config leaves this as-is.
 
 ### Resend
 
@@ -139,7 +139,7 @@ The site builds and deploys cleanly, but the following content is still placehol
 Until Workers Builds is confirmed connected, **a push to `main` does not deploy**. Ship with:
 
 ```bash
-npm run build && npx wrangler deploy
+npm run build && npx cf deploy --prebuilt
 ```
 
 Then sanity-check the live site rather than trusting the upload output — e.g. `curl -s https://makraz.com/en | grep '<title>'` should show the English title, not the French one.

@@ -12,7 +12,7 @@ export default defineConfig({
     reuseExistingServer: false,
     timeout: 180_000,
   },
-  // The suite runs against a wrangler dev server, which occasionally drops a request while warming
+  // The suite runs against the Cloudflare preview server (astro preview on workerd), which occasionally drops a request while warming
   // up — that is what the intermittent /ar/contact and /en/contact failures were. One retry keeps a
   // cold-start hiccup from failing the run, and a retried test is still reported as "flaky" rather
   // than passing silently, so a real regression stays visible.

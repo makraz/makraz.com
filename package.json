@@ -14,7 +14,6 @@
     "astro": "astro",
     "check": "astro check",
     "generate-types": "cf workers types",
-    "extract:i18n": "node scripts/extract-i18n.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test"
   },
@@ -23,7 +22,7 @@
     "in the deployed Worker (verified: the Worker bundle contains only our code plus the Astro runtime),",
     "so these close a local/CI toolchain exposure rather than a live-site one.",
     "undici: miniflare pins 7.28.0 exactly, so upgrading wrangler cannot lift it; 7.29.0 is the",
-    "patched release for GHSA-8xcm-r25x-g524 and four related advisories. Also reached via cheerio.",
+    "patched release for GHSA-8xcm-r25x-g524 and four related advisories.",
     "fast-uri: 3.1.5 patches GHSA in the 3.0.0-3.1.4 range; reached only via @astrojs/check's",
     "language server. postcss: 8.5.23+ completes the GHSA-6g55-p6wh-862q source-map fix.",
     "Do NOT run `npm audit fix --force` here: it proposes wrangler@4.35.0, a large DOWNGRADE from",
@@ -49,7 +48,6 @@
     "@cloudflare/vite-plugin": "^2.2.3",
     "@playwright/test": "^1.66.1",
     "cf": "^1.4.0",
-    "cheerio": "^1.2.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "yaml": "^2.9.1"

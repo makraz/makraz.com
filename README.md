@@ -44,10 +44,9 @@ npm run preview      # workerd-backed preview of the built output (reads .dev.va
 npm run check        # astro check (TypeScript + template diagnostics)
 npm test             # vitest run (unit/integration tests, excludes e2e/)
 npm run test:e2e     # playwright test (builds + starts preview itself, pinned to port 4331)
-npm run extract:i18n # regenerate src/i18n/*.json from design_handoff_makraz_website/ prototypes
 ```
 
-`extract:i18n` (`scripts/extract-i18n.mjs`) only needs to be rerun if the design reference HTML changes. Hand-maintained translation keys that don't come from the prototypes are preserved across regeneration via the `MANUAL_KEYS` overlay in that script.
+`src/i18n/*.json` is the source of truth for all copy; edit it directly. (The one-off `extract-i18n` script that seeded it from the design prototypes was removed on 2026-12-26 with its cheerio dependency.)
 
 ## Local development secrets
 

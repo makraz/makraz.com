@@ -1,8 +1,11 @@
 ---
 // The gallery pairs the Top 100 with an Arabic book page: finding a book, then delivery, pickup and payment in RTL.
+// The Arabic page shows the shop's Arabic interface.
 import CaseStudy from '../../../components/CaseStudy.astro';
-import hero from '../../../assets/kalilawadimna-hero.png';
-import g0 from '../../../assets/kalilawadimna-top100.png';
+import heroFr from '../../../assets/kalilawadimna-hero.png';
+import heroAr from '../../../assets/kalilawadimna-hero-ar.png';
+import top100Fr from '../../../assets/kalilawadimna-top100.png';
+import top100Ar from '../../../assets/kalilawadimna-top100-ar.png';
 import g1 from '../../../assets/kalilawadimna-product.png';
 import { locales, type Locale } from '../../../i18n';
 
@@ -10,5 +13,7 @@ export function getStaticPaths() {
   return locales.map((lang) => ({ params: { lang } }));
 }
 const lang = Astro.params.lang as Locale;
+const hero = lang === 'ar' ? heroAr : heroFr;
+const g0 = lang === 'ar' ? top100Ar : top100Fr;
 ---
 <CaseStudy lang={lang} slug="kalilawadimna" imgKey="kalilawadimna" site={{ href: 'https://kalilawadimna.codestika.com', label: 'kalilawadimna.codestika.com' }} hero={hero} gallery={[[g0, 'top100'], [g1, 'product']]} />

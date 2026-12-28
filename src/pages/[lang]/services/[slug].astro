@@ -14,7 +14,8 @@ import phpCard from '../../../assets/phpmorocco-card.png';
 import mphpCard from '../../../assets/marrakechphp-card.png';
 import ayaCard from '../../../assets/aya-hero.png';
 import palmarenaCard from '../../../assets/palmarena-hero.png';
-import kalilaCard from '../../../assets/kalilawadimna-top100.png';
+import kalilaCardFr from '../../../assets/kalilawadimna-top100.png';
+import kalilaCardAr from '../../../assets/kalilawadimna-top100-ar.png';
 import { getChildren, getParent, getSiblings, type ServiceData } from '../../../lib/services';
 import { t, localePath, type Locale } from '../../../i18n';
 import { localizeSlug } from '../../../lib/routes.mjs';
@@ -30,6 +31,7 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const lang = Astro.params.lang as Locale;
+const kalilaCard = lang === 'ar' ? kalilaCardAr : kalilaCardFr;
 const data = entry.data as ServiceData;
 const { Content } = await render(entry);
 

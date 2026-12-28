@@ -14,9 +14,9 @@ Le projet devait donc tout changer pour le client final sans rien perdre en coul
 
 ## La solution
 
-Nous avons construit la nouvelle boutique à partir de notre socle e-commerce, et nous l'avons branchée directement sur la base de données existante. Aucune migration vers un nouveau système : les comptes clients, l'historique des commandes et le catalogue sont là dès le premier jour. Chaque modification de la structure de la base est validée par la librairie avant d'arriver en production, et chaque déploiement en production commence par une sauvegarde.
+Nous avons construit la nouvelle boutique à partir de notre socle e-commerce, et nous l'avons branchée directement sur la base de données existante. Aucune migration vers un nouveau système : les comptes clients, l'historique des commandes et le catalogue sont là dès le premier jour. Chaque modification de la structure de la base est validée par la librairie avant d'arriver en production. En production, la base est sauvegardée chaque nuit et avant chaque déploiement qui modifie sa structure.
 
-Le stock vient du logiciel de gestion ; la boutique le lit et ne le modifie jamais. Un livre absent des rayons reste commandable « sur commande », avec un délai annoncé plus long. Les adresses de l'ancien site redirigent vers leur nouvelle page, pour que les liens partagés et les résultats de recherche continuent de mener au bon livre.
+Le stock vient du logiciel de gestion ; la boutique le lit et ne le modifie jamais. Un livre absent des rayons reste disponible « sur commande », avec un délai annoncé plus long. Les adresses de l'ancien site redirigent vers leur nouvelle page, pour que les liens partagés et les résultats de recherche continuent de mener au bon livre.
 
 On trouve un livre par son titre ou son auteur, avec une recherche avancée, les nouveautés, un Top 100 des meilleures ventes par section et un auteur du mois choisi par la librairie.
 

@@ -14,7 +14,7 @@ So the project had to change everything for shoppers without losing anything beh
 
 ## The solution
 
-We built the new shop on our e-commerce foundation and connected it directly to the existing database. No migration to a new system: customer accounts, order history and the catalogue are there from day one. Every change to the database structure is approved by the bookshop before it reaches production, and every production deploy starts with a backup.
+We built the new shop on our e-commerce foundation and connected it directly to the existing database. No migration to a new system: customer accounts, order history and the catalogue are there from day one. Every change to the database structure is approved by the bookshop before it reaches production. In production, the database is backed up every night and before every deploy that changes its structure.
 
 Stock comes from the management software; the shop reads it and never changes it. A book that is not on the shelves can still be ordered "on request", with a longer delivery time shown up front. The old site's addresses redirect to their new page, so shared links and search results still lead to the right book.
 

@@ -6,7 +6,7 @@ import { localeStaticPaths, markdown, url } from '../../lib/markdown';
 export const getStaticPaths = localeStaticPaths;
 
 /** Case studies with their own page, in the order the portfolio lists them (same list as llms.txt). */
-const CASE_SLUGS = ['farblieferant', 'phpmorocco', 'aya', 'palmarena'] as const;
+const CASE_SLUGS = ['farblieferant', 'phpmorocco', 'aya', 'palmarena', 'kalilawadimna'] as const;
 
 export const GET: APIRoute = async ({ params }) => {
   const lang = params.lang as Locale;

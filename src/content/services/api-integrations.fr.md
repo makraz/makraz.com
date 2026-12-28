@@ -3,6 +3,7 @@ slug: api-integrations
 lang: fr
 kind: leaf
 pillar: developpement
+project: kalilawadimna
 order: 6
 title: "API & intégrations"
 seoTitle: "Développement d'API et intégrations métier"

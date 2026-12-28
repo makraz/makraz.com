@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { BLOG_MAINTENANCE, SHOW_BLOG_IN_MENUS } from '../src/lib/flags.mjs';
 
 const langs = ['fr', 'en', 'ar'] as const;
-const paths = ['', '/services', '/portfolio', '/portfolio/farblieferant', '/portfolio/phpmorocco', '/portfolio/aya', '/portfolio/palmarena', '/a-propos', '/contact', ...(BLOG_MAINTENANCE ? [] : ['/blog']), '/mentions-legales'];
+const paths = ['', '/services', '/portfolio', '/portfolio/farblieferant', '/portfolio/phpmorocco', '/portfolio/aya', '/portfolio/palmarena', '/portfolio/kalilawadimna', '/a-propos', '/contact', ...(BLOG_MAINTENANCE ? [] : ['/blog']), '/mentions-legales'];
 
 for (const lang of langs) {
   for (const path of paths) {
@@ -569,5 +569,30 @@ for (const [lang, path] of [['fr', '/fr/services/referencement-naturel-seo'], ['
   test(`the SEO service page shows the Palmarena case study in ${lang}`, async ({ page }) => {
     await page.goto(path);
     await expect(page.locator(`a[href="/${lang}/portfolio/palmarena"]`)).toBeVisible();
+  });
+}
+
+// --- Kalila Wa Dimna case study ---
+
+for (const lang of langs) {
+  test(`the Kalila Wa Dimna case study renders in ${lang}`, async ({ page }) => {
+    await page.goto(`/${lang}/portfolio/kalilawadimna`);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await expect(page.locator('main .mk-prose h2')).toHaveCount(3);
+    await expect(page.locator('a[href="https://kalilawadimna.codestika.com"]')).toBeVisible();
+    await expect(page.locator('img:not([alt=""]):not([alt="MAKRAZ"])')).toHaveCount(3);
+  });
+}
+
+test('the Kalila Wa Dimna portfolio entry links to both the case study and the live site', async ({ page }) => {
+  await page.goto('/fr/portfolio');
+  await expect(page.locator('a[href="/fr/portfolio/kalilawadimna"]')).toBeVisible();
+  await expect(page.locator('a[href="https://kalilawadimna.codestika.com"]').first()).toBeVisible();
+});
+
+for (const lang of langs) {
+  test(`the API & integrations service page shows the Kalila Wa Dimna case study in ${lang}`, async ({ page }) => {
+    await page.goto(`/${lang}/services/api-integrations`);
+    await expect(page.locator(`a[href="/${lang}/portfolio/kalilawadimna"]`)).toBeVisible();
   });
 }

@@ -1,0 +1,14 @@
+---
+// The gallery pairs the Top 100 with an Arabic book page: finding a book, then delivery, pickup and payment in RTL.
+import CaseStudy from '../../../components/CaseStudy.astro';
+import hero from '../../../assets/kalilawadimna-hero.png';
+import g0 from '../../../assets/kalilawadimna-top100.png';
+import g1 from '../../../assets/kalilawadimna-product.png';
+import { locales, type Locale } from '../../../i18n';
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Locale;
+---
+<CaseStudy lang={lang} slug="kalilawadimna" imgKey="kalilawadimna" site={{ href: 'https://kalilawadimna.codestika.com', label: 'kalilawadimna.codestika.com' }} hero={hero} gallery={[[g0, 'top100'], [g1, 'product']]} />

@@ -3,6 +3,7 @@ slug: api-integrations
 lang: ar
 kind: leaf
 pillar: developpement
+project: kalilawadimna
 order: 6
 title: "الواجهات البرمجية والتكاملات"
 seoTitle: "تطوير واجهات برمجية وتكاملات الأعمال"

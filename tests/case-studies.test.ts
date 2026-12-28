@@ -11,6 +11,7 @@ const STUDIES = [
   { slug: 'phpmorocco', keyspace: 'case_phpmorocco' },
   { slug: 'aya', keyspace: 'case_aya' },
   { slug: 'palmarena', keyspace: 'case_palmarena' },
+  { slug: 'kalilawadimna', keyspace: 'case_kalilawadimna' },
 ];
 
 describe('case study content', () => {

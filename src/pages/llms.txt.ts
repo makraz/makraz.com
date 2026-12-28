@@ -31,7 +31,7 @@ const PAGES: [path: string, titleKey: string, descKey: string][] = [
 ];
 
 /** Case-study pages, keyed by the portfolio slug that has its own page. */
-const CASE_SLUGS = ['farblieferant', 'phpmorocco', 'aya', 'palmarena'] as const;
+const CASE_SLUGS = ['farblieferant', 'phpmorocco', 'aya', 'palmarena', 'kalilawadimna'] as const;
 
 /**
  * One markdown link line. Newlines inside a description would break the list, and llms.txt is

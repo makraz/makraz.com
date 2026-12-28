@@ -439,7 +439,7 @@
   "case_kalilawadimna.m_sector": "Sector",
   "case_kalilawadimna.m_sector_v": "Bookshop — e-commerce",
   "case_kalilawadimna.m_services": "Services",
-  "case_kalilawadimna.m_services_v": "Online shop · Data carried over · French–Arabic",
+  "case_kalilawadimna.m_services_v": "Online shop · Existing database kept · French–Arabic",
   "case_kalilawadimna.m_link": "Site",
   "case_kalilawadimna.cta_title": "An online shop to rebuild without losing your data?",
   "case_kalilawadimna.cta_btn": "Talk about your project",
@@ -451,5 +451,5 @@
   "portfolio.f6_case": "Read the case study →",
   "img.kalilawadimna_hero": "Librairie Kalila Wa Dimna — the shop's home page",
   "img.kalilawadimna_top100": "The Top 100: the bookshop's best sellers, filterable by section",
-  "img.kalilawadimna_product": "A book page in Arabic: delivery times, pickup at the bookshop and payment"
+  "img.kalilawadimna_product": "A book page on the Arabic shop: delivery times, pickup at the bookshop and payment"
 }

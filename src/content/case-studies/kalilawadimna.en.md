@@ -20,9 +20,9 @@ Stock comes from the management software; the shop reads it and never changes it
 
 Readers find a book by title or author, with an advanced search, new arrivals, a Top 100 of best sellers per section and an author of the month chosen by the bookshop.
 
-The shop is available in French and Arabic; in Arabic, the whole page reads right to left. Customers can order without creating an account, with delivery anywhere in Morocco or free pickup at the bookshop, and pay on delivery or in store. Behind the scenes, the team works in a French-language back office where each person only reaches what their role allows: management, orders and delivery, customer service, content, accounting.
+The shop is available in French and Arabic; in Arabic, the whole page reads right to left. Customers can order without creating an account, with delivery anywhere in Morocco or free pickup at the bookshop, and pay on delivery or in store. Behind the scenes, the team works in a French-language back office where each person only reaches what their role allows: management, orders and delivery, customer service, content.
 
-Every change goes through automated tests, including full journeys in the browser in French and Arabic. The test suite and CI run on a slice of the catalogue with made-up customers, never on real customer data.
+Every change goes through automated tests, including full journeys in the browser in French and Arabic. In CI, the tests run on a slice of the catalogue with made-up customers, never on real customer data.
 
 ## The shop today
 

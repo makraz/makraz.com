@@ -20,9 +20,9 @@ Le stock vient du logiciel de gestion ; la boutique le lit et ne le modifie jama
 
 On trouve un livre par son titre ou son auteur, avec une recherche avancée, les nouveautés, un Top 100 des meilleures ventes par section et un auteur du mois choisi par la librairie.
 
-La boutique existe en français et en arabe ; en arabe, toute la page se lit de droite à gauche. La commande est possible sans créer de compte, avec livraison partout au Maroc ou retrait gratuit en librairie, et paiement à la livraison ou en magasin. En coulisses, l'équipe dispose d'un back-office en français où chacun n'accède qu'à ce que son rôle permet : gérance, commandes et livraison, service client, contenu, comptabilité.
+La boutique existe en français et en arabe ; en arabe, toute la page se lit de droite à gauche. La commande est possible sans créer de compte, avec livraison partout au Maroc ou retrait gratuit en librairie, et paiement à la livraison ou en magasin. En coulisses, l'équipe dispose d'un back-office en français où chacun n'accède qu'à ce que son rôle permet : gérance, commandes et livraison, service client, contenu.
 
-Chaque évolution passe par des tests automatisés, dont des parcours complets dans le navigateur en français et en arabe. La suite de tests et l'intégration continue tournent sur un extrait du catalogue et des clients fictifs, jamais sur les données réelles des clients.
+Chaque évolution passe par des tests automatisés, dont des parcours complets dans le navigateur en français et en arabe. En intégration continue, les tests tournent sur un extrait du catalogue et des clients fictifs, jamais sur les données réelles des clients.
 
 ## La boutique aujourd'hui
 

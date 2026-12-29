@@ -1,5 +1,5 @@
 ---
-// Umami (umami.codestika.com): page views + replays/heatmaps, plus Google Tag Manager (GTM-KM842VH5).
+// Umami (umami.codestika.com): page views + replays/heatmaps, plus Google Tag Manager (GTM-KM842VH5) and Microsoft Clarity (100na042q2l).
 // recorder.js has no data-domains, so it is injected only on the live hostnames (no recordings from dev).
 interface Props {
   websiteId: string;
@@ -26,6 +26,13 @@ const HOST = 'https://umami.codestika.com';
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
+
+    // Microsoft Clarity (session recordings + heatmaps), live hostnames only.
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    const c = document.createElement('script');
+    c.async = true;
+    c.src = 'https://www.clarity.ms/tag/100na042q2l';
+    document.head.appendChild(c);
   }
 </script>
 <script is:inline>

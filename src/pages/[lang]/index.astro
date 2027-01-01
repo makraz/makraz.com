@@ -110,7 +110,7 @@ const capabilities = [
     <h1 class="text-display m-0 max-w-[14ch]">{t(lang, 'home.hero_title').split('|').map((beat, i) => <>{i > 0 && <>{' '}<br /></>}{beat}</>)}</h1>
     <p class="mb-9 mt-7 max-w-[56ch] text-[17px] leading-[1.65] text-txt-2">{t(lang, 'home.hero_sub')}</p>
     <div class="flex flex-wrap items-center gap-4">
-      <a href={localePath(lang, '/contact')} class="btn btn-primary">{t(lang, 'home.hero_cta1')}</a>
+      <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-primary">{t(lang, 'home.hero_cta1')}</a>
       <a href={localePath(lang, '/portfolio')} class="btn btn-ghost">{t(lang, 'home.hero_cta2')}</a>
     </div>
     </div>

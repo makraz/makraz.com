@@ -12,8 +12,8 @@ const trail: [string, string][] = [[t(lang, 'common.nav_home'), '/'], ...crumbs]
       <li class="flex items-center gap-2">
         {i > 0 && <span aria-hidden="true" class="text-line-strong">/</span>}
         {i < trail.length - 1
-          ? <a href={localePath(lang, path)} class="inline-flex min-h-6 items-center hover:text-ink hover:underline">{name}</a>
-          : <span aria-current="page" class="inline-flex min-h-6 items-center text-ink">{name}</span>}
+          ? <a href={localePath(lang, path)} class="inline-flex min-h-6 items-center justify-center max-[900px]:min-h-11 max-[900px]:min-w-11 hover:text-ink hover:underline">{name}</a>
+          : <span aria-current="page" class="inline-flex min-h-6 items-center max-[900px]:min-h-11 text-ink">{name}</span>}
       </li>
     ))}
   </ol>

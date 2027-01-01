@@ -1,0 +1,16 @@
+---
+// Mobile only: the header CTA is hidden under 900px, so pages without a hero button had no action on screen.
+import { localePath, t, type Locale } from '../i18n';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const wa = `https://wa.me/212661764392?text=${encodeURIComponent(t(lang, 'contact.wa_text'))}`;
+---
+{/* Spacer so the fixed bar never covers the end of the footer. */}
+<div aria-hidden="true" class="h-[76px] min-[901px]:hidden"></div>
+<aside aria-label={t(lang, 'common.nav_contact')} class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))] min-[901px]:hidden">
+  <div class="flex gap-3">
+    <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-primary min-h-12 flex-[3] whitespace-nowrap px-3 py-3">{t(lang, 'home.hero_cta1')}</a>
+    <a href={wa} target="_blank" rel="noopener" class="btn btn-ghost min-h-12 flex-[2] whitespace-nowrap px-3 py-3">{t(lang, 'contact.lbl_wa')}</a>
+  </div>
+</aside>

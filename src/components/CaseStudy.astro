@@ -81,14 +81,14 @@ const arrow = lang === 'ar' ? '←' : '→';
           <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_related')}</h2>
           <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
             {related.map((s) => (
-              <li><a href={localePath(lang, `/services/${s.slug}`)} class="inline-flex min-h-10 items-center rounded-pill border border-line-mid px-4 text-[14px] font-medium hover:border-ink">{s.title}</a></li>
+              <li><a href={localePath(lang, `/services/${s.slug}`)} class="inline-flex min-h-11 items-center rounded-pill border border-line-mid px-4 text-[14px] font-medium hover:border-ink">{s.title}</a></li>
             ))}
           </ul>
         </div>
       )}
       <div>
         <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_next')}</h2>
-        <a href={localePath(lang, `/portfolio/${next}`)} class="text-h2 inline-flex items-center gap-3 no-underline hover:text-txt-2">{nextName} <span aria-hidden="true">{arrow}</span></a>
+        <a href={localePath(lang, `/portfolio/${next}`)} class="text-h2 inline-flex min-h-11 items-center gap-3 no-underline hover:text-txt-2">{nextName} <span aria-hidden="true">{arrow}</span></a>
       </div>
     </div>
   </section>

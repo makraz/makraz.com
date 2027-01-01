@@ -219,12 +219,27 @@ test('every case study ends with the services it used and the next project', asy
 test('the hero is headline, sub and CTAs only', async ({ page }) => {
   await page.goto('/fr');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Construire');
-  await expect(page.locator('main a[href="/fr/contact"].btn-primary')).toBeVisible();
+  await expect(page.locator('main a[href="/fr/contact#formulaire"].btn-primary')).toBeVisible();
   // Everything that used to sit below the CTAs is gone: the vanity figures, the capability chips,
   // and the positioning paragraph. Any of these reappearing means a revert slipped through.
   await expect(page.getByText('FR·EN·AR')).toHaveCount(0);
   await expect(page.getByText(/Agence de développement web et mobile basée à Marrakech/)).toHaveCount(0);
   await expect(page.locator('a[href="/fr/services"].inline-block')).toHaveCount(0);
+});
+
+test('on mobile every page but contact keeps a call and WhatsApp bar, and the call lands on the form', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/fr/services/sites-internet');
+  const bar = page.getByRole('complementary', { name: 'Contact' });
+  await expect(bar.getByRole('link', { name: 'Demander un appel' })).toBeInViewport();
+  await expect(bar.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', /^https:\/\/wa\.me\/212661764392\?text=/);
+  await bar.getByRole('link', { name: 'Demander un appel' }).click();
+  await expect(page).toHaveURL(/\/fr\/contact#formulaire$/);
+  await expect(page.locator('#formulaire')).toBeInViewport();
+  await expect(page.getByRole('complementary', { name: 'Contact' })).toHaveCount(0);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/fr/services/sites-internet');
+  await expect(page.getByRole('complementary', { name: 'Contact' })).toBeHidden();
 });
 
 test('the method comes before the service lines and appears only once', async ({ page }) => {

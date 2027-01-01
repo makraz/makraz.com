@@ -19,7 +19,7 @@ const others = locales.filter((l) => l !== lang);
 ---
 <header class="sticky top-0 z-50 border-b border-line bg-white">
   <div class="mk-container flex h-[80px] items-center justify-between gap-6">
-    <a href={localePath(lang, '/')} class="flex items-center gap-3">
+    <a href={localePath(lang, '/')} class="flex min-h-11 items-center gap-3">
       <img src={logoBlack.src} alt="" width="34" height="34" class="h-[34px] w-[34px] object-contain" />
       <span class="text-[16px] font-bold tracking-[.18em]">MAKRAZ</span>
     </a>
@@ -41,7 +41,7 @@ const others = locales.filter((l) => l !== lang);
             href={localePath(l, path)}
             hreflang={l}
             lang={l}
-            class="inline-flex h-10 min-w-10 items-center justify-center rounded-pill px-3 text-[14px] font-semibold text-txt-3 hover:bg-surface-soft hover:text-ink"
+            class="inline-flex h-11 min-w-11 items-center justify-center rounded-pill px-3 text-[14px] font-semibold text-txt-3 hover:bg-surface-soft hover:text-ink"
           >{LABEL[l]}</a>
         ))}
       </div>
@@ -50,10 +50,13 @@ const others = locales.filter((l) => l !== lang);
         aria-label={t(lang, 'common.menu')}
         aria-expanded="false"
         aria-controls="mk-mobile-menu"
-        class="hidden h-11 w-11 items-center justify-center rounded-pill border border-line-mid text-[18px] leading-none hover:bg-surface-soft max-[900px]:inline-flex"
-      ><span aria-hidden="true">☰</span></button>
+        class="group hidden h-11 w-11 items-center justify-center rounded-pill border border-line-mid hover:bg-surface-soft max-[900px]:inline-flex"
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" class="group-aria-expanded:hidden"><path d="M3 5.5h14M3 10h14M3 14.5h14" /></svg>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" class="hidden group-aria-expanded:block"><path d="M5 5l10 10M15 5L5 15" /></svg>
+      </button>
       <a
-        href={localePath(lang, '/contact')}
+        href={`${localePath(lang, '/contact')}#formulaire`}
         class="btn min-h-10 bg-ink px-4 py-[10px] text-[14px] text-white hover:bg-ink-soft max-[900px]:hidden"
       >{t(lang, 'common.nav_cta')}</a>
     </div>
@@ -62,7 +65,7 @@ const others = locales.filter((l) => l !== lang);
     {links.map(([key, href, label]) => (
       <a href={localePath(lang, href)} aria-current={active === key ? 'page' : undefined} class:list={['flex min-h-12 items-center border-b border-line', active === key ? 'text-ink' : 'text-txt-2']}>{t(lang, label)}</a>
     ))}
-    <a href={localePath(lang, '/contact')} class="btn btn-primary mt-5">{t(lang, 'common.nav_cta')}</a>
+    <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-primary mt-5">{t(lang, 'common.nav_cta')}</a>
     <div class="mt-4 flex gap-2" role="group" aria-label={t(lang, 'common.lang_switch')}>
       {others.map((l) => (
         <a href={localePath(l, path)} hreflang={l} lang={l} class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-pill border border-line-mid px-4 text-[15px] font-semibold">{LABEL[l]}</a>

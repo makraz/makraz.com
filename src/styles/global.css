@@ -22,7 +22,7 @@
   --color-surface-strong: #f2f2f2;
   --color-txt-2: #3f3f3f;
   --color-txt-3: #6a6a6a;
-  --color-txt-4: #717171;
+  --color-txt-4: #6a6a6a; /* 5.1:1 on surface-soft #f7f7f7; #717171 was 4.56:1 there */
   --color-line: #ebebeb;
   --color-line-mid: #dddddd;
   --color-line-strong: #c1c1c1;
@@ -79,7 +79,7 @@
     position: absolute;
     inset-inline-start: 1rem;
     top: -3rem;
-    padding: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
     background: var(--color-ink);
     color: #ffffff;
     z-index: 100;
@@ -109,6 +109,9 @@
   /* The underlined text link used for "see all" and "read the case study" calls. */
   .mk-link { display: inline-flex; align-items: center; min-height: 24px; border-bottom: 2px solid var(--color-ink); padding-bottom: 3px; font-size: 16px; font-weight: 600; color: var(--color-ink); text-decoration: none; transition: border-color .15s, color .15s; }
   .mk-link:hover { border-color: var(--color-txt-3); color: var(--color-txt-2); }
+  /* Invisible hit area to 48px tall: the underline stays tight to the text. */
+  .mk-link { position: relative; }
+  .mk-link::after { content: ''; position: absolute; inset: -12px 0; }
 
   /* 48px controls with an 8px radius. Press states change colour only: no movement, no shadow. */
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: var(--radius-control); font-size: 16px; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color .15s, border-color .15s, color .15s; }

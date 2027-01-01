@@ -8,13 +8,13 @@ const { lang, page, title } = Astro.props;
 {/* The page's one dark band: the single high-contrast moment before the white footer. */}
 <section class="bg-ink text-white">
   <div class="mk-container py-16 text-center">
-    <img src={logoWhite.src} alt="" class="mx-auto mb-6 h-10 w-10 object-contain" />
+    <img src={logoWhite.src} alt="" width="40" height="40" class="mx-auto mb-6 h-10 w-10 object-contain" />
     {/* A <p>, not a heading: this band repeats on every page, so it stays out of the content outline. */}
     <p class="text-h1 m-0 mx-auto max-w-[24ch] text-balance">{title ?? t(lang, `${page}.cta_title`)}</p>
     {has(`${page}.cta_sub`) && (
       <p class="mx-auto mt-4 max-w-[52ch] text-[16px] leading-[1.5] text-ondark-1">{t(lang, `${page}.cta_sub`)}</p>
     )}
-    <a href={localePath(lang, '/contact')} class="btn btn-ondark mt-8">
+    <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-ondark mt-8">
       {t(lang, `${page}.cta_btn`)}
     </a>
   </div>

@@ -5,6 +5,7 @@ import { localePath, t, type Locale } from '../i18n';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CtaBand from '../components/CtaBand.astro';
+import MobileCtaBar from '../components/MobileCtaBar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 
 interface Props {
@@ -45,4 +46,5 @@ const breadcrumbs = crumbs && {
     {!hideCta && <CtaBand lang={lang} page={ctaPage} title={ctaTitle} />}
   </main>
   <Footer lang={lang} />
+  {path !== '/contact' && <MobileCtaBar lang={lang} />}
 </BaseLayout>

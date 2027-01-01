@@ -27,19 +27,19 @@ const links = [
       <div class="flex flex-col gap-1 text-[14px] leading-[1.43]">
         <div class="mb-2 text-[15px] font-semibold">{t(lang, 'home.ft_nav')}</div>
         {links.map(([href, label]) => (
-          <a href={localePath(lang, href)} class="inline-flex min-h-8 items-center text-ink hover:underline">{t(lang, label)}</a>
+          <a href={localePath(lang, href)} class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline">{t(lang, label)}</a>
         ))}
       </div>
       <div class="flex flex-col gap-1 text-[14px] leading-[1.43]">
         <div class="mb-2 text-[15px] font-semibold">{t(lang, 'home.ft_contact')}</div>
-        <a href="mailto:contact@makraz.com" class="inline-flex min-h-8 items-center text-ink hover:underline">contact@makraz.com</a>
-        <a href={localePath(lang, '/')} class="inline-flex min-h-8 items-center text-ink hover:underline">makraz.com</a>
-        <a href="tel:+212661764392" class="inline-flex min-h-8 items-center text-ink hover:underline">+212 6 61 76 43 92</a>
+        <a href="mailto:contact@makraz.com" class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline">contact@makraz.com</a>
+        <a href={localePath(lang, '/')} class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline">makraz.com</a>
+        <a href="tel:+212661764392" class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline">+212 6 61 76 43 92</a>
         <a
           href="https://share.google/WllPHd9fKnFBdVmS0"
           target="_blank"
           rel="noopener"
-          class="inline-flex min-h-8 items-center text-ink hover:underline"
+          class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline"
         >{t(lang, 'common.footer_addr')}</a>
       </div>
     </div>
@@ -48,7 +48,7 @@ const links = [
     <div class="mk-container flex flex-wrap justify-between gap-4 py-6 text-[13px] leading-[1.23] text-txt-3">
       <span>
         © 2026 MAKRAZ SARLAU ·
-        <a href={localePath(lang, '/mentions-legales')} class="inline-flex min-h-6 items-center text-txt-3 hover:text-ink hover:underline">{t(lang, 'common.footer_legal')}</a>
+        <a href={localePath(lang, '/mentions-legales')} class="inline-flex min-h-6 items-center max-[900px]:min-h-11 text-txt-3 hover:text-ink hover:underline">{t(lang, 'common.footer_legal')}</a>
       </span>
       <span>{t(lang, 'common.footer_tag')}</span>
     </div>

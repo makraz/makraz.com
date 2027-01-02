@@ -8,7 +8,7 @@ import StepList from '../../components/StepList.astro';
 import fbCard from '../../assets/farblieferant-card.png';
 import phpCard from '../../assets/phpmorocco-card.png';
 import ayaCard from '../../assets/aya-hero.png';
-import heroIllustration from '../../assets/hero-illustration.svg';
+import heroSvg from '../../assets/hero-illustration.svg?raw';
 import { locales, t, localePath, type Locale } from '../../i18n';
 import { ORG_ID, ORG_SAME_AS, PERSON_ID } from '../../lib/entities';
 
@@ -120,17 +120,8 @@ const capabilities = [
       <a href={localePath(lang, '/portfolio')} class="btn btn-ghost">{t(lang, 'home.hero_cta2')}</a>
     </div>
     </div>
-    <img
-      src={heroIllustration.src}
-      width={heroIllustration.width}
-      height={heroIllustration.height}
-      alt=""
-      aria-hidden="true"
-      loading="eager"
-      decoding="async"
-      fetchpriority="high"
-      class="mk-dark-invert ms-auto h-auto w-full max-w-[440px] rtl:-scale-x-100 max-[900px]:mx-auto max-[900px]:max-w-[300px]"
-    />
+    {/* Inline so its ink follows the theme (currentColor) and its whites follow the page. */}
+    <div class="text-ink ms-auto h-auto w-full max-w-[440px] rtl:-scale-x-100 max-[900px]:mx-auto max-[900px]:max-w-[300px]" set:html={heroSvg} />
   </section>
 
   <!-- Founder: the engineer behind the agency, reusing the About page's bio so the two never drift. -->

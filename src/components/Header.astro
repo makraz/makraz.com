@@ -19,13 +19,13 @@ const LABEL = { fr: 'FR', en: 'EN', ar: 'عربي' } as const;
 const NAME = { fr: 'Français', en: 'English', ar: 'العربية' } as const;
 const others = locales.filter((l) => l !== lang);
 ---
-<header class="sticky top-0 z-50 border-b border-line bg-paper">
+<header class="print:static sticky top-0 z-50 border-b border-line bg-paper">
   <div class="mk-container flex h-[80px] items-center justify-between gap-6">
     <a href={localePath(lang, '/')} class="flex min-h-11 items-center gap-3">
       <img src={logoBlack.src} alt="" width="34" height="34" class="mk-dark-invert h-[34px] w-[34px] object-contain" />
       <span class="text-[16px] font-bold tracking-[.18em]">MAKRAZ</span>
     </a>
-    <nav class="mk-nav flex items-center gap-8 text-[16px] font-semibold max-[900px]:hidden">
+    <nav class="mk-nav print:hidden flex items-center gap-8 text-[16px] font-semibold max-[900px]:hidden">
       {links.map(([key, href, label]) => (
         <a
           href={localePath(lang, href)}
@@ -37,7 +37,7 @@ const others = locales.filter((l) => l !== lang);
         >{t(lang, label)}</a>
       ))}
     </nav>
-    <div class="flex items-center gap-3">
+    <div class="flex items-center gap-3 print:hidden">
       <div class="flex items-center gap-1 max-[900px]:hidden" aria-label={t(lang, 'common.lang_switch')} role="group">
         {others.map((l) => (
           <a

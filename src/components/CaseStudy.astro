@@ -3,6 +3,7 @@
 // prose from the caseStudies collection, two-up gallery, then the way out: the services this
 // project used and the next case study, so no case study is a dead end.
 import { getCollection, render } from 'astro:content';
+import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Kicker from './Kicker.astro';
 import Screenshot from './Screenshot.astro';
@@ -36,6 +37,8 @@ const used = services.filter((s) => s.project === slug);
 const pillars = services.filter((s) => s.kind === 'pillar' && used.some((u) => u.pillar === s.slug));
 const related = [...pillars, ...used];
 const arrow = lang === 'ar' ? '←' : '→';
+// Link previews show the project itself: the hero screenshot cropped from the top to 1200×630.
+const share = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', position: 'top', format: 'jpg', quality: 80 });
 ---
 <Base
   lang={lang}
@@ -44,6 +47,7 @@ const arrow = lang === 'ar' ? '←' : '→';
   description={t(lang, `seo.case_${slug}_desc`)}
   active="portfolio"
   ctaPage={`case_${slug}`}
+  ogImage={{ src: share.src, alt: t(lang, `img.${imgKey}_hero`) }}
   crumbs={[[t(lang, 'common.nav_portfolio'), '/portfolio'], [entry.data.project, `/portfolio/${slug}`]]}
 >
   <section class="mk-container pb-14 pt-10">

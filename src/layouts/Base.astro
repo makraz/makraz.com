@@ -20,10 +20,11 @@ interface Props {
   hideCta?: boolean;
   noindex?: boolean; // keep a page out of search results while it is too thin to earn a place
   ogType?: 'website' | 'article'; // 'article' for blog posts
+  ogImage?: { src: string; alt: string }; // link-preview image, 1200×630
   ctaTitle?: string; // overrides the CtaBand heading, e.g. per blog post
   crumbs?: [name: string, path: string][]; // trail below Home, published as BreadcrumbList
 }
-const { lang, path, title: pageTitle, brand = true, description, active, ctaPage = 'home', hideCta = false, noindex = false, ogType = 'website', ctaTitle, crumbs } = Astro.props;
+const { lang, path, title: pageTitle, brand = true, description, active, ctaPage = 'home', hideCta = false, noindex = false, ogType = 'website', ctaTitle, crumbs, ogImage } = Astro.props;
 // Composed in one place so a change of brand label is one i18n key, not a hundred title strings.
 const title = brand ? `${pageTitle}${t(lang, 'seo.title_suffix')}` : pageTitle;
 const breadcrumbs = crumbs && {
@@ -37,7 +38,7 @@ const breadcrumbs = crumbs && {
   })),
 };
 ---
-<BaseLayout lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={breadcrumbs ? [breadcrumbs] : []}>
+<BaseLayout lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} ogImage={ogImage} jsonLd={breadcrumbs ? [breadcrumbs] : []}>
   <slot name="head" slot="head" />
   <Header lang={lang} path={path} active={active} />
   <main id="main" tabindex="-1">

@@ -26,13 +26,16 @@
   --color-line: light-dark(#ebebeb, #2b2b2b);
   --color-line-mid: light-dark(#dddddd, #3a3a3a);
   --color-line-strong: light-dark(#c1c1c1, #5a5a5a);
-  --color-line-dark: light-dark(#262626, #d4d4d4);
-  --color-ondark-1: light-dark(#d4d4d4, #3f3f3f);
-  --color-ondark-2: light-dark(#a3a3a3, #4f4f4f);
-  --color-ondark-3: light-dark(#737373, #5f5f5f);
+  --color-line-dark: #262626;
+  --color-ondark-1: #d4d4d4;
+  --color-ondark-2: #a3a3a3;
+  --color-ondark-3: #737373;
   /* The one functional colour: form errors only (5.6:1 on white). Never decorative. */
   --color-danger: light-dark(#c13515, #ff8a6e);
   /* Text and outlines drawn on an ink surface (buttons, the CTA band). */
+  /* The CTA band stays a dark surface in both themes; ondark-* and on-band are drawn on it. */
+  --color-band: light-dark(#222222, #1f1f1f);
+  --color-on-band: #ffffff;
   --color-on-ink: light-dark(#ffffff, #161616);
 
   /* Soft everywhere, graded by size: controls 8px, cards and media 14px, chips fully round. */
@@ -73,6 +76,7 @@
   /* One focus ring everywhere: 2px ink, offset so it never touches the text. */
   a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; border-radius: 2px; }
   .bg-ink a:focus-visible, .bg-ink button:focus-visible { outline-color: var(--color-on-ink); }
+  .bg-band a:focus-visible, .bg-band button:focus-visible { outline-color: var(--color-on-band); }
   body {
     margin: 0;
     background: var(--color-paper);
@@ -138,9 +142,9 @@
   .btn-primary:active { background: #000000; }
   .btn-ghost { border: 1px solid var(--color-ink); color: var(--color-ink); padding: 13px 23px; background: var(--color-paper); }
   .btn-ghost:hover { background: var(--color-surface-soft); }
-  .btn-ondark { background: var(--color-paper); color: var(--color-ink); padding: 14px 24px; }
-  .btn-ondark:hover { background: var(--color-surface-strong); }
-  .btn-ondark:focus-visible { outline-color: var(--color-on-ink); }
+  .btn-ondark { background: #ffffff; color: #222222; padding: 14px 24px; }
+  .btn-ondark:hover { background: #f2f2f2; }
+  .btn-ondark:focus-visible { outline-color: var(--color-on-band); }
 
   /* The one shadow tier, for things that float on hover. */
   .mk-float { transition: box-shadow .2s, border-color .2s; }
@@ -185,4 +189,14 @@
   /* Code is always left-to-right: on Arabic pages, `vendor/` or `:8880` would otherwise show their
      punctuation on the wrong side. */
   .prose pre, .prose code, .mk-faq code { direction: ltr; unicode-bidi: isolate; }
+}
+
+/* Print: content only, always on white. Site chrome carries print:hidden in its components. */
+@media print {
+  :root, :root[data-theme] { color-scheme: light; }
+  .mk-dark-invert { filter: none !important; }
+  .skip-link, footer button { display: none !important; }
+  .mk-article a[href^='http']::after { content: ' (' attr(href) ')'; font-size: .85em; word-break: break-all; }
+  img, pre, blockquote, table, figure { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
 }

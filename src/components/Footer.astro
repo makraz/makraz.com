@@ -24,7 +24,7 @@ const links = [
       <p class="m-0 text-[14px] leading-[1.43] text-txt-3">{t(lang, 'common.footer_about')}</p>
     </div>
     <div class="flex flex-wrap gap-x-20 gap-y-10">
-      <div class="flex flex-col gap-1 text-[14px] leading-[1.43]">
+      <div class="flex flex-col gap-1 print:hidden text-[14px] leading-[1.43]">
         <div class="mb-2 text-[15px] font-semibold">{t(lang, 'home.ft_nav')}</div>
         {links.map(([href, label]) => (
           <a href={localePath(lang, href)} class="inline-flex min-h-8 items-center max-[900px]:min-h-11 text-ink hover:underline">{t(lang, label)}</a>

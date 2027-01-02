@@ -696,3 +696,28 @@ test('the header theme button overrides the system setting and the choice carrie
   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
   await ctx.close();
 });
+
+test('link previews use a brand card in the page language, and case studies share their own screenshot', async ({ page }) => {
+  for (const [url, img] of [['/fr', '/og-image.png'], ['/en/services', '/og-image-en.png'], ['/ar/contact', '/og-image-ar.png']] as const) {
+    await page.goto(url);
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', `https://makraz.com${img}`);
+  }
+  await page.goto('/fr/portfolio/palmarena');
+  const src = await page.locator('meta[property="og:image"]').getAttribute('content');
+  expect(src).toMatch(/\/_astro\/palmarena-hero\..+\.jpg$/);
+  const res = await page.request.get(new URL(src!).pathname);
+  expect(res.status()).toBe(200);
+});
+
+test('printing drops the site chrome, stays on white in dark mode and opens the FAQ answers', async ({ browser }) => {
+  const ctx = await browser.newContext({ colorScheme: 'dark' });
+  const page = await ctx.newPage();
+  await page.goto('/fr/services/e-commerce');
+  await page.evaluate(() => dispatchEvent(new Event('beforeprint')));
+  await page.emulateMedia({ media: 'print' });
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+  await expect(page.locator('section.bg-band')).toBeHidden();
+  await expect(page.locator('#consent')).toBeHidden();
+  expect(await page.locator('details:not([open])').count()).toBe(0);
+  await ctx.close();
+});

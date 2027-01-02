@@ -6,7 +6,7 @@ interface Props { lang: Locale; crumbs: [name: string, path: string][] }
 const { lang, crumbs } = Astro.props;
 const trail: [string, string][] = [[t(lang, 'common.nav_home'), '/'], ...crumbs];
 ---
-<nav aria-label={t(lang, 'common.breadcrumb')} class="mk-container pt-8">
+<nav aria-label={t(lang, 'common.breadcrumb')} class="mk-container pt-8 print:hidden">
   <ol class="m-0 flex list-none flex-wrap items-center gap-x-2 gap-y-1 p-0 text-[14px] text-txt-3">
     {trail.map(([name, path], i) => (
       <li class="flex items-center gap-2">

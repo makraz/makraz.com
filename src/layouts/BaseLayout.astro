@@ -15,8 +15,9 @@ interface Props {
   noindex?: boolean;
   ogType?: 'website' | 'article';
   jsonLd?: Array<Record<string, unknown>>;
+  ogImage?: { src: string; alt: string };
 }
-const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
+const { lang, path, title, description, noindex, ogType, jsonLd, ogImage } = Astro.props;
 ---
 <!doctype html>
 <html lang={lang} dir={dir(lang)}>
@@ -24,7 +25,7 @@ const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
     <meta charset="utf-8" />
     <script is:inline>try { const t = localStorage.getItem('mk-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <SEO lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={jsonLd} />
+    <SEO lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={jsonLd} ogImage={ogImage} />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -35,6 +36,7 @@ const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
     <Analytics websiteId="93bb8cdc-28e1-4dbf-bcb8-4870d377b2ce" domains={['makraz.com', 'www.makraz.com']} />
   </head>
   <body>
+    <script is:inline>addEventListener('beforeprint', () => document.querySelectorAll('details').forEach((d) => { d.open = true; }));</script>
     <a href="#main" class="skip-link">{t(lang, 'common.skip_to_content')}</a>
     <slot />
     <WebMcp />

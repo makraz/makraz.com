@@ -10,7 +10,7 @@ const { lang } = Astro.props;
   id="consent"
   hidden
   aria-label={t(lang, 'consent.label')}
-  class="fixed inset-x-4 bottom-4 z-[45] mx-auto max-w-[560px] rounded-card border border-line-mid bg-paper p-5 shadow-[var(--shadow-float)] max-[900px]:bottom-[calc(84px+env(safe-area-inset-bottom))]"
+  class="print:hidden fixed inset-x-4 bottom-4 z-[45] mx-auto max-w-[560px] rounded-card border border-line-mid bg-paper p-5 shadow-[var(--shadow-float)] max-[900px]:bottom-[calc(84px+env(safe-area-inset-bottom))]"
 >
   <p class="m-0 text-[15px] leading-[1.5] text-txt-2">
     {t(lang, 'consent.text')}

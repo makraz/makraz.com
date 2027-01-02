@@ -53,7 +53,7 @@ const arrow = lang === 'ar' ? '←' : '→';
     <dl class="m-0 mt-12 grid grid-cols-3 gap-6 border-t border-line pt-7 max-[900px]:grid-cols-1">
       <div><dt class="mb-2 text-meta">{k('m_sector')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_sector_v')}</dd></div>
       <div><dt class="mb-2 text-meta">{k('m_services')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_services_v')}</dd></div>
-      <div><dt class="mb-2 text-meta">{k('m_link')}</dt><dd class="m-0"><a href={site.href} target="_blank" rel="noopener" class="mk-link">{site.label} ↗</a></dd></div>
+      <div><dt class="mb-2 text-meta">{k('m_link')}</dt><dd class="m-0"><a href={site.href} target="_blank" rel="noopener" class="mk-link">{site.label}<span aria-hidden="true" class="ms-[0.3em] inline-block rtl:-scale-x-100">↗</span></a></dd></div>
     </dl>
   </section>
 

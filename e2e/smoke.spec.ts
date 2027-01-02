@@ -637,3 +637,13 @@ test('on desktop a service page offers the call and WhatsApp in its hero', async
   await expect(hero.locator('a[href^="https://wa.me/"]')).toBeInViewport();
   await expect(page.getByRole('heading', { level: 2, name: 'Ce qui est inclus' })).toBeVisible();
 });
+
+test('in Arabic the phone number reads left to right, not reversed', async ({ page }) => {
+  await page.goto('/ar/contact');
+  // Every visible phone number must sit in an LTR island, or RTL bidi flips its digit groups.
+  const numbers = await page.getByText('+212 6 61 76 43 92', { exact: true }).all();
+  expect(numbers.length).toBeGreaterThanOrEqual(3); // WhatsApp row, phone row, footer
+  for (const el of numbers) {
+    expect(await el.evaluate((n) => getComputedStyle(n).direction)).toBe('ltr');
+  }
+});

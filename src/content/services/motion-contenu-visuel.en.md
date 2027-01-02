@@ -18,6 +18,8 @@ included:
     description: "Staged screenshots, feature illustrations, explanatory diagrams for your pages and presentations."
   - title: Reusable templates
     description: "Templates your team adapts alone for routine posts, rather than calling the agency for every visual."
+  - title: "Photography and filming"
+    description: "Photos of products, places and teams, filming for short videos, then editing, subtitling and animation. Every shoot starts from a shot list written in advance."
 steps:
   - title: Define the intent
     description: "What the video or animation must achieve: explain, prompt a click, or be remembered. Each produces a different format."

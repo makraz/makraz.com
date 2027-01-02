@@ -5,8 +5,8 @@ kind: leaf
 pillar: communication
 order: 2
 title: "Publicité en ligne (SEA)"
-seoTitle: "Publicité en ligne : Google Ads, Meta et TikTok"
-lead: "Google Ads, Meta, TikTok : ciblage, création et tests — des campagnes jugées sur les demandes, pas sur les clics."
+seoTitle: "Publicité en ligne : Google Ads, Meta, TikTok et LinkedIn"
+lead: "Google, Meta, YouTube, TikTok, Snapchat, LinkedIn et Microsoft Advertising : ciblage, création et tests — des campagnes jugées sur les demandes, pas sur les clics."
 included:
   - title: Structure de compte
     description: "Campagnes, groupes et audiences organisés pour être pilotables. Un compte mal structuré rend toute optimisation impossible à interpréter."
@@ -20,6 +20,10 @@ included:
     description: "Comparaison méthodique des messages, audiences et formats. On coupe ce qui ne convertit pas au lieu d'attendre."
   - title: Rapport lisible
     description: "Coût par demande qualifiée, pas un tableau de bord de vanité. Vous savez ce que chaque dirham a rapporté."
+  - title: "Choix des audiences et des canaux"
+    description: "Google, Meta, YouTube, TikTok, Snapchat, LinkedIn ou Microsoft Advertising : les canaux sont choisis selon vos objectifs de vente et de prospection, pas par habitude."
+  - title: "Reciblage selon les consentements"
+    description: "Reciblage des visiteurs du site, limité à ceux qui ont accepté les cookies publicitaires."
 steps:
   - title: Installer la mesure
     description: "Conversions et attribution vérifiées d'abord. Lancer sans mesure, c'est acheter du trafic à l'aveugle."

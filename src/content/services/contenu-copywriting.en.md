@@ -20,6 +20,10 @@ included:
     description: "Tone, vocabulary, formulations to avoid. This is what lets several people write without the voice changing."
   - title: Search optimisation
     description: "The terms actually typed, worked into text that stays readable. Copy written for a machine is recognisable instantly."
+  - title: "Editorial calendar"
+    description: "Topics planned by season, market, interest and type of client, so you publish when the question is being asked."
+  - title: "Guides, testimonials and case studies"
+    description: "Practical guides, client testimonials and case studies, and the campaign pages that go with them."
 steps:
   - title: Listen
     description: "An interview with the people who talk to customers: sales, support, founder. That is where the real phrasing lives."

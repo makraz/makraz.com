@@ -18,6 +18,8 @@ included:
     description: "Captures d'écran mises en scène, illustrations de fonctionnalités, schémas explicatifs pour vos pages et vos présentations."
   - title: Modèles réutilisables
     description: "Des gabarits que votre équipe décline seule pour les publications courantes, plutôt qu'un appel à l'agence pour chaque visuel."
+  - title: "Photographie et tournage"
+    description: "Photos de produits, de lieux et d'équipes, tournage pour les vidéos courtes, puis montage, sous-titrage et animation. Chaque séance part d'une liste de plans écrite à l'avance."
 steps:
   - title: Définir l'intention
     description: "Ce que la vidéo ou l'animation doit produire : faire comprendre, faire cliquer, ou faire retenir. Les trois donnent des formats différents."

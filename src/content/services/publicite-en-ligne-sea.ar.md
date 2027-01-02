@@ -5,8 +5,8 @@ kind: leaf
 pillar: communication
 order: 2
 title: "الإعلانات الرقمية (SEA)"
-seoTitle: "الإعلانات المدفوعة: Google Ads وMeta وTikTok"
-lead: "Google Ads وMeta وTikTok: استهداف، وتصاميم، واختبارات — حملات تُقاس بالطلبات لا بالنقرات."
+seoTitle: "الإعلانات المدفوعة: Google Ads وMeta وTikTok وLinkedIn"
+lead: "Google وMeta وYouTube وTikTok وSnapchat وLinkedIn وMicrosoft Advertising: استهداف، وتصاميم، واختبارات — حملات تُقاس بالطلبات لا بالنقرات."
 included:
   - title: بنية الحساب
     description: "حملات ومجموعات وجماهير منظّمة لتكون قابلة للتوجيه. فالحساب سيّئ البنية يجعل كل تحسين مستحيل التفسير."
@@ -20,6 +20,10 @@ included:
     description: "مقارنة منهجية للرسائل والجماهير والصيغ. ونوقف ما لا يحوّل بدل الانتظار."
   - title: تقارير مقروءة
     description: "كلفة الطلب المؤهَّل، لا لوحة أرقام للتباهي. تعرفون ما أعاده كل درهم."
+  - title: "اختيار الجماهير والقنوات"
+    description: "Google وMeta وYouTube وTikTok وSnapchat وLinkedIn أو Microsoft Advertising: تُختار القنوات حسب أهدافكم في البيع والتنقيب عن العملاء، لا بحكم العادة."
+  - title: "إعادة الاستهداف حسب الموافقات"
+    description: "إعادة استهداف زوار الموقع، مقتصرة على من وافقوا على ملفات الارتباط الإعلانية."
 steps:
   - title: تركيب القياس
     description: "التحويلات والإسناد يُتحقَّق منهما أولًا. فالإطلاق دون قياس شراءٌ للزيارات على العمياء."

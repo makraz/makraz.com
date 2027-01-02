@@ -20,6 +20,10 @@ included:
     description: "Ton, vocabulaire, formulations à éviter. C'est ce qui permet à plusieurs personnes d'écrire sans que la voix change."
   - title: Optimisation pour la recherche
     description: "Les termes réellement tapés, intégrés à un texte qui reste lisible. Un texte écrit pour un moteur se repère immédiatement."
+  - title: "Calendrier éditorial"
+    description: "Des sujets planifiés par saison, par marché, par centre d'intérêt et par type de clientèle, pour publier au moment où la question se pose."
+  - title: "Guides, témoignages et études de cas"
+    description: "Guides pratiques, témoignages clients et études de cas, ainsi que les pages de campagne qui les accompagnent."
 steps:
   - title: Écouter
     description: "Un entretien avec ceux qui parlent aux clients : commerciaux, support, fondateur. C'est là que se trouvent les vraies formulations."

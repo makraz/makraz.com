@@ -5,8 +5,8 @@ kind: leaf
 pillar: communication
 order: 2
 title: "Online advertising (SEA)"
-seoTitle: "Paid advertising: Google Ads, Meta and TikTok"
-lead: "Google Ads, Meta, TikTok: targeting, creative and testing — campaigns judged on enquiries, not clicks."
+seoTitle: "Paid advertising: Google Ads, Meta, TikTok and LinkedIn"
+lead: "Google, Meta, YouTube, TikTok, Snapchat, LinkedIn and Microsoft Advertising: targeting, creative and testing — campaigns judged on enquiries, not clicks."
 included:
   - title: Account structure
     description: "Campaigns, groups and audiences organised to be steerable. A badly structured account makes every optimisation impossible to interpret."
@@ -20,6 +20,10 @@ included:
     description: "Methodical comparison of messages, audiences and formats. We cut what does not convert rather than waiting."
   - title: Readable reporting
     description: "Cost per qualified enquiry, not a vanity dashboard. You know what each dirham returned."
+  - title: "Audience and channel selection"
+    description: "Google, Meta, YouTube, TikTok, Snapchat, LinkedIn or Microsoft Advertising: channels are chosen for your sales and prospecting goals, not out of habit."
+  - title: "Consent-based retargeting"
+    description: "Retargeting of site visitors, limited to those who accepted advertising cookies."
 steps:
   - title: Install measurement
     description: "Conversions and attribution verified first. Launching without measurement is buying traffic blind."

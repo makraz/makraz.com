@@ -1,7 +1,7 @@
 ---
 project: Librairie Kalila Wa Dimna
 lang: fr
-kicker: "Étude de cas · Librairie & e-commerce · Maroc"
+kicker: "Étude de cas · Librairie & e-commerce · Maroc · Lancement en cours"
 ---
 
 ## Le contexte

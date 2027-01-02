@@ -1,7 +1,7 @@
 ---
 project: Librairie Kalila Wa Dimna
 lang: en
-kicker: "Case study · Bookshop & e-commerce · Morocco"
+kicker: "Case study · Bookshop & e-commerce · Morocco · Launching soon"
 ---
 
 ## The context

@@ -50,8 +50,7 @@ const arrow = lang === 'ar' ? '←' : '→';
     <Kicker class="mb-4">{entry.data.kicker}</Kicker>
     <h1 class="text-h1 m-0 max-w-[20ch]">{entry.data.project}</h1>
     <p class="mt-5 max-w-[58ch] text-[17px] leading-[1.6] text-txt-2">{k('sub')}</p>
-    <dl class="m-0 mt-12 grid grid-cols-4 gap-6 border-t border-line pt-7 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
-      <div><dt class="mb-2 text-meta">{k('m_client')}</dt><dd class="m-0 text-[16px] font-semibold">{entry.data.project}</dd></div>
+    <dl class="m-0 mt-12 grid grid-cols-3 gap-6 border-t border-line pt-7 max-[900px]:grid-cols-1">
       <div><dt class="mb-2 text-meta">{k('m_sector')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_sector_v')}</dd></div>
       <div><dt class="mb-2 text-meta">{k('m_services')}</dt><dd class="m-0 text-[16px] font-semibold">{k('m_services_v')}</dd></div>
       <div><dt class="mb-2 text-meta">{k('m_link')}</dt><dd class="m-0"><a href={site.href} target="_blank" rel="noopener" class="mk-link">{site.label} ↗</a></dd></div>
@@ -59,7 +58,8 @@ const arrow = lang === 'ar' ? '←' : '→';
   </section>
 
   <div class="mk-container">
-    <Screenshot src={hero} alt={t(lang, `img.${imgKey}_hero`)} ratio="21/9" radius="media" sizes="(max-width: 1240px) 100vw, 1176px" loading="eager" />
+    {/* 21/9 is a thin strip on a phone, so small screens get a taller crop. */}
+    <Screenshot src={hero} alt={t(lang, `img.${imgKey}_hero`)} ratio="21/9" class="max-[900px]:aspect-[4/3]!" radius="media" sizes="(max-width: 1240px) 100vw, 1176px" loading="eager" />
   </div>
 
   <section class="mk-container mx-auto max-w-[840px] pb-10 pt-20">
@@ -78,7 +78,7 @@ const arrow = lang === 'ar' ? '←' : '→';
     <div class="mk-container mk-section grid grid-cols-2 gap-16 max-[900px]:grid-cols-1 max-[900px]:gap-10">
       {related.length > 0 && (
         <div>
-          <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_related')}</h2>
+          <h2 class="text-h2-sub m-0 mb-5">{t(lang, 'common.case_related')}</h2>
           <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
             {related.map((s) => (
               <li><a href={localePath(lang, `/services/${s.slug}`)} class="inline-flex min-h-11 items-center rounded-pill border border-line-mid px-4 text-[14px] font-medium hover:border-ink">{s.title}</a></li>
@@ -87,7 +87,7 @@ const arrow = lang === 'ar' ? '←' : '→';
         </div>
       )}
       <div>
-        <h2 class="text-kicker m-0 mb-4">{t(lang, 'common.case_next')}</h2>
+        <h2 class="text-h2-sub m-0 mb-5">{t(lang, 'common.case_next')}</h2>
         <a href={localePath(lang, `/portfolio/${next}`)} class="text-h2 inline-flex min-h-11 items-center gap-3 no-underline hover:text-txt-2">{nextName} <span aria-hidden="true">{arrow}</span></a>
       </div>
     </div>

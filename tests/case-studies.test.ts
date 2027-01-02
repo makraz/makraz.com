@@ -44,7 +44,7 @@ describe('case study content', () => {
 });
 
 describe('case study i18n', () => {
-  const KEYS = ['sub', 'm_client', 'm_sector', 'm_sector_v', 'm_services', 'm_services_v', 'm_link', 'cta_title', 'cta_btn'];
+  const KEYS = ['sub', 'm_sector', 'm_sector_v', 'm_services', 'm_services_v', 'm_link', 'cta_title', 'cta_btn'];
 
   it('defines every page key for both case studies in all locales', () => {
     for (const { keyspace } of STUDIES) {

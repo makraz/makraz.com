@@ -56,8 +56,27 @@ const jsonLd = {
     </dl>
   </section>
 
-  <!-- Le parcours -->
+  <!-- L'équipe: first after the hero, since the founder is the agency's main trust signal. -->
   <section class="border-t border-line bg-card">
+    <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
+      <SectionIntro title={t(lang, 'about.t_title')}>
+        <Kicker slot="kicker" class="mb-[18px]">{t(lang, 'about.t_kicker')}</Kicker>
+        <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'about.t_desc')}</p>
+      </SectionIntro>
+      <div class="grid min-w-0 flex-1 grid-cols-[280px_1fr] items-center gap-10 max-[900px]:grid-cols-1">
+        <img src="/hamza-makraz.jpg" alt={t(lang, 'about.t_photo_alt')} width="640" height="640" loading="lazy" decoding="async" class="aspect-square w-full max-w-[280px] rounded-media object-cover" />
+        <div>
+          <h3 class="text-h2-sub m-0">Hamza Makraz</h3>
+          <div class="mb-[18px] mt-[6px] text-[14px] text-txt-3">{t(lang, 'about.t_role')}</div>
+          <p class="m-0 text-[15px] leading-[1.65] text-txt-2">{t(lang, 'about.t_bio')}</p>
+          <a href={`${localePath(lang, '/contact')}#formulaire`} class="mk-link mt-6">{`${t(lang, 'about.cta_btn')} ${lang === 'ar' ? '←' : '→'}`}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Le parcours -->
+  <section class="border-t border-line">
     <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
       <SectionIntro title={t(lang, 'about.j_title')}>
         <Kicker slot="kicker" class="mb-[18px]">{t(lang, 'about.j_kicker')}</Kicker>
@@ -90,35 +109,17 @@ const jsonLd = {
   </section>
 
   <!-- Nos valeurs -->
-  <section class="border-t border-line">
+  <section class="border-t border-line bg-card">
     <div class="mk-container mk-section">
       <Kicker class="mb-3">{t(lang, 'about.v_kicker')}</Kicker>
       <h2 class="text-h2 m-0 mb-8">{t(lang, 'about.v_title')}</h2>
       <div class="grid grid-cols-2 gap-4 max-[900px]:grid-cols-1">
         {[1, 2, 3, 4].map((n) => (
-          <div class="rounded-card border border-line bg-card p-8">
+          <div class="rounded-card border border-line bg-paper p-8">
             <h3 class="text-h3 m-0 mb-3">{t(lang, `about.v${n}_t`)}</h3>
             <p class="m-0 text-[15px] leading-[1.65] text-txt-2">{t(lang, `about.v${n}_d`)}</p>
           </div>
         ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- L'équipe -->
-  <section class="border-t border-line bg-card">
-    <div class="mk-container mk-section flex items-start gap-16 max-[900px]:flex-col">
-      <SectionIntro title={t(lang, 'about.t_title')}>
-        <Kicker slot="kicker" class="mb-[18px]">{t(lang, 'about.t_kicker')}</Kicker>
-        <p class="m-0 mt-[18px] text-[15px] leading-[1.65] text-txt-2">{t(lang, 'about.t_desc')}</p>
-      </SectionIntro>
-      <div class="grid min-w-0 flex-1 grid-cols-[280px_1fr] items-center gap-10 max-[900px]:grid-cols-1">
-        <img src="/hamza-makraz.jpg" alt={t(lang, 'about.t_photo_alt')} width="640" height="640" loading="lazy" decoding="async" class="aspect-square w-full max-w-[280px] rounded-media object-cover" />
-        <div>
-          <h3 class="text-h2-sub m-0">Hamza Makraz</h3>
-          <div class="mb-[18px] mt-[6px] text-[14px] text-txt-3">{t(lang, 'about.t_role')}</div>
-          <p class="m-0 text-[15px] leading-[1.65] text-txt-2">{t(lang, 'about.t_bio')}</p>
-        </div>
       </div>
     </div>
   </section>

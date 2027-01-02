@@ -14,26 +14,26 @@
      near-black ink (never pure black), a body grey for running text, a muted grey for secondary
      text, and two hairline greys. txt-4 is darker than DESIGN.md's #929292 so that small labels
      still pass WCAG AA contrast on white. */
-  --color-ink: #222222;
-  --color-ink-soft: #3f3f3f;
-  --color-paper: #ffffff;
-  --color-card: #ffffff;
-  --color-surface-soft: #f7f7f7;
-  --color-surface-strong: #f2f2f2;
-  --color-txt-2: #3f3f3f;
-  --color-txt-3: #6a6a6a;
-  --color-txt-4: #6a6a6a; /* 5.1:1 on surface-soft #f7f7f7; #717171 was 4.56:1 there */
-  --color-line: #ebebeb;
-  --color-line-mid: #dddddd;
-  --color-line-strong: #c1c1c1;
-  --color-line-dark: #262626;
-  --color-ondark-1: #d4d4d4;
-  --color-ondark-2: #a3a3a3;
-  --color-ondark-3: #737373;
+  --color-ink: light-dark(#222222, #ededed);
+  --color-ink-soft: light-dark(#3f3f3f, #cfcfcf);
+  --color-paper: light-dark(#ffffff, #161616);
+  --color-card: light-dark(#ffffff, #161616);
+  --color-surface-soft: light-dark(#f7f7f7, #1e1e1e);
+  --color-surface-strong: light-dark(#f2f2f2, #262626);
+  --color-txt-2: light-dark(#3f3f3f, #cfcfcf);
+  --color-txt-3: light-dark(#6a6a6a, #a3a3a3);
+  --color-txt-4: light-dark(#6a6a6a, #a3a3a3); /* 5.1:1 on surface-soft #f7f7f7; #717171 was 4.56:1 there */
+  --color-line: light-dark(#ebebeb, #2b2b2b);
+  --color-line-mid: light-dark(#dddddd, #3a3a3a);
+  --color-line-strong: light-dark(#c1c1c1, #5a5a5a);
+  --color-line-dark: light-dark(#262626, #d4d4d4);
+  --color-ondark-1: light-dark(#d4d4d4, #3f3f3f);
+  --color-ondark-2: light-dark(#a3a3a3, #4f4f4f);
+  --color-ondark-3: light-dark(#737373, #5f5f5f);
   /* The one functional colour: form errors only (5.6:1 on white). Never decorative. */
-  --color-danger: #c13515;
+  --color-danger: light-dark(#c13515, #ff8a6e);
   /* Text and outlines drawn on an ink surface (buttons, the CTA band). */
-  --color-on-ink: #ffffff;
+  --color-on-ink: light-dark(#ffffff, #161616);
 
   /* Soft everywhere, graded by size: controls 8px, cards and media 14px, chips fully round. */
   --radius-pill: 9999px;
@@ -43,42 +43,24 @@
   --radius-control: 8px;
 
   /* The one elevation tier: hover-floated cards and open menus only. Everything else is flat. */
-  --shadow-float: 0 0 0 1px rgba(0, 0, 0, .02), 0 2px 6px rgba(0, 0, 0, .04), 0 4px 8px rgba(0, 0, 0, .1);
+  --shadow-float: 0 0 0 1px light-dark(rgba(0, 0, 0, .02), rgba(255, 255, 255, .06)), 0 2px 6px light-dark(rgba(0, 0, 0, .04), rgba(0, 0, 0, .3)), 0 4px 8px light-dark(rgba(0, 0, 0, .1), rgba(0, 0, 0, .4));
 
+  /* Every colour is light-dark(light, dark): color-scheme on <html> picks the side (system by
+     default, or data-theme set by the header's theme button). */
   --font-sans: 'Instrument Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-arabic: 'IBM Plex Sans Arabic', 'Instrument Sans', sans-serif;
 }
 
-/* Dark theme: follows the visitor's system setting. The same tokens flip, so ink surfaces
-   (primary buttons, the CTA band) become the light accent and keep their contrast. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-ink: #ededed;
-    --color-ink-soft: #cfcfcf;
-    --color-paper: #161616;
-    --color-card: #161616;
-    --color-surface-soft: #1e1e1e;
-    --color-surface-strong: #262626;
-    --color-txt-2: #cfcfcf;
-    --color-txt-3: #a3a3a3;
-    --color-txt-4: #a3a3a3;
-    --color-line: #2b2b2b;
-    --color-line-mid: #3a3a3a;
-    --color-line-strong: #5a5a5a;
-    --color-line-dark: #d4d4d4;
-    --color-ondark-1: #3f3f3f;
-    --color-ondark-2: #4f4f4f;
-    --color-ondark-3: #5f5f5f;
-    --color-danger: #ff8a6e;
-    --color-on-ink: #161616;
-    --shadow-float: 0 0 0 1px rgba(255, 255, 255, .06), 0 4px 12px rgba(0, 0, 0, .5);
-  }
-  /* Single-colour artwork (logo, hero drawing): flip lightness, keep hues. */
-  .mk-dark-invert { filter: invert(1) hue-rotate(180deg); }
-}
+/* Theme: follow the system unless the visitor picked one with the header button. */
+:root { color-scheme: light dark; }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+/* Single-colour artwork (logo, hero drawing): flip lightness in dark, keep hues. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .mk-dark-invert { filter: invert(1) hue-rotate(180deg); } }
+:root[data-theme='dark'] .mk-dark-invert { filter: invert(1) hue-rotate(180deg); }
+
 
 @layer base {
-  html { color-scheme: light dark; }
   @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
   /* Anchors and keyboard focus stop below the 80px sticky header, never hidden under it. */
   html { scroll-padding-top: 96px; }

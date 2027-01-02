@@ -681,3 +681,18 @@ test('the cookie banner asks once, remembers the answer, and the footer link reo
   await expect(banner).toBeVisible();
   await expect(banner.getByRole('button', { name: 'Accepter' })).toBeFocused();
 });
+
+test('the header theme button overrides the system setting and the choice carries to the next page', async ({ browser }) => {
+  const ctx = await browser.newContext({ colorScheme: 'dark' });
+  const page = await ctx.newPage();
+  await page.goto('/fr');
+  const btn = page.getByRole('button', { name: 'Mode sombre' });
+  await expect(btn).toHaveAttribute('aria-pressed', 'true');
+  await btn.click();
+  await expect(btn).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+  await page.goto('/fr/services');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+  await ctx.close();
+});

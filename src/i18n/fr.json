@@ -457,5 +457,6 @@
   "consent.accept": "Accepter",
   "consent.refuse": "Refuser",
   "consent.more": "En savoir plus",
-  "consent.manage": "Cookies"
+  "consent.manage": "Cookies",
+  "common.theme_dark": "Mode sombre"
 }

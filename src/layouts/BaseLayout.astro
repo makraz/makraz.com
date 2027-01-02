@@ -22,6 +22,7 @@ const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
 <html lang={lang} dir={dir(lang)}>
   <head>
     <meta charset="utf-8" />
+    <script is:inline>try { const t = localStorage.getItem('mk-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <SEO lang={lang} path={path} title={title} description={description} noindex={noindex} ogType={ogType} jsonLd={jsonLd} />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />

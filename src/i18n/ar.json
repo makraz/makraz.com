@@ -457,5 +457,6 @@
   "consent.accept": "أوافق",
   "consent.refuse": "أرفض",
   "consent.more": "لمعرفة المزيد",
-  "consent.manage": "ملفات الارتباط"
+  "consent.manage": "ملفات الارتباط",
+  "common.theme_dark": "الوضع الداكن"
 }

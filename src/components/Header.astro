@@ -50,6 +50,15 @@ const others = locales.filter((l) => l !== lang);
         ))}
       </div>
       <button
+        id="mk-theme"
+        type="button"
+        aria-label={t(lang, 'common.theme_dark')}
+        aria-pressed="false"
+        class="inline-flex h-11 w-11 items-center justify-center rounded-pill text-txt-3 hover:bg-surface-soft hover:text-ink"
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="10" cy="10" r="7" /><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor" stroke="none" /></svg>
+      </button>
+      <button
         id="mk-burger"
         aria-label={t(lang, 'common.menu')}
         aria-expanded="false"
@@ -78,6 +87,23 @@ const others = locales.filter((l) => l !== lang);
   </nav>
 </header>
 <script>
+  // Theme button: an explicit choice beats the system setting and is remembered.
+  const themeBtn = document.getElementById('mk-theme');
+  const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  const syncTheme = () => {
+    const dark = (document.documentElement.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    themeBtn?.setAttribute('aria-pressed', String(dark));
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#161616' : '#ffffff'));
+  };
+  themeBtn?.addEventListener('click', () => {
+    const next = themeBtn.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('mk-theme', next); } catch {}
+    syncTheme();
+  });
+  systemDark.addEventListener('change', syncTheme);
+  syncTheme();
+
   const burger = document.getElementById('mk-burger');
   const menu = document.getElementById('mk-mobile-menu');
   const setOpen = (open: boolean) => {

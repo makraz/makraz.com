@@ -1,3 +1,5 @@
+import { confirmationEmail, notificationEmail } from './email';
+
 export const langs = ['fr', 'en', 'ar'] as const;
 export type Lang = (typeof langs)[number];
 
@@ -9,10 +11,6 @@ export type Submission = {
 // The optional qualification select. Anything else posted is dropped, never echoed into the email.
 export const projectTypes = ['site', 'app', 'ecommerce', 'design', 'marketing', 'cto', 'other'] as const;
 export type ProjectType = (typeof projectTypes)[number];
-const PROJECT_TYPE_LABELS: Record<ProjectType, string> = {
-  site: 'Site internet', app: 'Application web ou mobile', ecommerce: 'E-commerce', design: 'Design & identité',
-  marketing: 'SEO, publicité ou réseaux sociaux', cto: 'Direction technique ou équipe', other: 'Autre',
-};
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -61,17 +59,6 @@ export async function verifyTurnstile(
   }
 }
 
-/** Published Resend templates (managed in the Resend dashboard, referenced by alias). */
-export const NOTIFICATION_TEMPLATE = 'makraz-contact-notification';
-export const confirmationTemplate = (lang: Lang) => `makraz-contact-confirmation-${lang}`;
-
-/** Mirrors each confirmation template's own subject; sent explicitly so the payload is self-contained. */
-const CONFIRMATION_SUBJECTS: Record<Lang, string> = {
-  fr: 'Merci, votre message est bien arrivé — MAKRAZ',
-  en: 'Thanks — your message reached me — MAKRAZ',
-  ar: 'شكراً، وصلت رسالتك — MAKRAZ',
-};
-
 async function postEmail(
   apiKey: string, payload: Record<string, unknown>, fetchImpl: typeof fetch,
 ): Promise<boolean> {
@@ -95,22 +82,10 @@ export async function sendViaResend(
     from: 'MAKRAZ Site <contact@makraz.com>',
     to: ['contact@makraz.com'],
     reply_to: s.email,
-    subject: `Contact makraz.com — ${s.name}`,
-    template: {
-      id: NOTIFICATION_TEMPLATE,
-      variables: {
-        SENDER_NAME: s.name,
-        SENDER_EMAIL: s.email,
-        COMPANY: s.company || '—',
-        LANG: s.lang,
-        // The Resend template has no slot for it, so the project type leads the message.
-        MESSAGE: s.projectType ? `Type de projet : ${PROJECT_TYPE_LABELS[s.projectType]}\n\n${s.message}` : s.message,
-      },
-    },
+    ...notificationEmail(s),
   }, fetchImpl);
 }
 
-/** Localized auto-reply to the person who filled the form. Best-effort: never blocks a successful submission. */
 /**
  * The name as the auto-reply may greet it, or '' when it is not plainly a name. The address is
  * unverified, so anything that could carry a link or an instruction (digits, dots, slashes, @, a
@@ -120,20 +95,14 @@ export function greetingName(name: string): string {
   return /^[\p{L}\p{M}' -]{1,40}$/u.test(name) ? name : '';
 }
 
+/** Localized auto-reply to the person who filled the form. Best-effort: never blocks a successful submission. */
 export async function sendConfirmation(
   s: Submission, apiKey: string, fetchImpl: typeof fetch = fetch,
 ): Promise<boolean> {
   // From is the real Zoho mailbox, so a reply reaches the inbox even if a client ignores Reply-To.
-  // The address is whatever the visitor typed, so this mail must never carry their text: echoing the
-  // message would let anyone send their own content from contact@makraz.com to any inbox.
-  // MESSAGE stays in the payload, empty, until the templates drop it (see README).
   return postEmail(apiKey, {
     from: 'MAKRAZ <contact@makraz.com>',
     to: [s.email],
-    subject: CONFIRMATION_SUBJECTS[s.lang],
-    template: {
-      id: confirmationTemplate(s.lang),
-      variables: { SENDER_NAME: greetingName(s.name), MESSAGE: '' },
-    },
+    ...confirmationEmail(s.lang, greetingName(s.name)),
   }, fetchImpl);
 }

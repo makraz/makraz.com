@@ -94,24 +94,19 @@ History: no automation existed before 2026-08-03. Every deployment up to that da
 2. Verify the `makraz.com` domain (add the SPF/DKIM DNS records shown in the Resend dashboard). Done — verified, region `eu-west-1`.
 3. Sender address used by the contact form: `contact@makraz.com` — the real Zoho mailbox, so replies land in the inbox even if a mail client ignores `Reply-To`. No separate `site@`/`noreply@` mailbox is needed.
 
-#### Email templates
+#### Email content
 
-The contact form sends **published Resend templates**, referenced by stable alias — the copy and design live in the Resend dashboard, not in this repo:
+The contact form sends two e-mails, both rendered in code in `src/lib/email.ts` (the same approach as phpmorocco.ma) and sent as `html` + `text` through the Resend API. There are no Resend dashboard templates, so the send-only API key is enough and the copy is versioned and tested with the code (`tests/contact.test.ts`).
 
-| Alias | Purpose | Variables |
+| E-mail | To | Content |
 |---|---|---|
-| `makraz-contact-notification` | Internal notification to `contact@makraz.com` | `SENDER_NAME`, `SENDER_EMAIL`, `COMPANY`, `LANG`, `MESSAGE` |
-| `makraz-contact-confirmation-fr` | Auto-reply to the sender (French) | `SENDER_NAME` (`MESSAGE` is sent empty) |
-| `makraz-contact-confirmation-en` | Auto-reply to the sender (English) | `SENDER_NAME` (`MESSAGE` is sent empty) |
-| `makraz-contact-confirmation-ar` | Auto-reply to the sender (Arabic, RTL) | `SENDER_NAME` (`MESSAGE` is sent empty) |
+| Notification (French) | `contact@makraz.com`, `Reply-To` the visitor | Every field of the form, escaped |
+| Auto-reply (FR / EN / AR, RTL for Arabic) | The address the visitor typed | A fixed thank-you in their language |
 
 Notes:
-- The auto-reply goes to whatever address the visitor typed, so it must never repeat their text: otherwise anyone could send their own content from `contact@makraz.com` to any inbox. Remove the message block from the three confirmation templates, then drop `MESSAGE` from `sendConfirmation` in `src/lib/contact.ts`.
-- For the same reason `SENDER_NAME` in the auto-reply is only a plain name (letters, spaces, apostrophes, hyphens, up to 40 characters) and is sent empty otherwise (`greetingName`), so the greeting must still read well when it is empty.
-- Editing copy in the dashboard requires **re-publishing** the template; unpublished drafts are not sendable.
-- Adding, removing or renaming a variable requires a matching change in `src/lib/contact.ts`.
-- The notification send is fatal (a failure returns `form-error`); the confirmation is best-effort and only logged on failure, so a broken auto-reply never loses a lead.
-- Confirmation subjects are also set in `src/lib/contact.ts` (`CONFIRMATION_SUBJECTS`) so the payload is self-contained — keep them in sync with the templates' own subjects.
+- The auto-reply goes to an unverified address, so it must never carry anything the visitor typed: otherwise anyone could send their own content from `contact@makraz.com` to any inbox. It greets by name only when the name is plainly a name (letters, spaces, apostrophes, hyphens, up to 40 characters; `greetingName`), and says just "Bonjour," otherwise.
+- The notification send is fatal (a failure returns `form-error`); the auto-reply is best-effort and only logged on failure, so a broken auto-reply never loses a lead.
+- The old `makraz-contact-*` templates in the Resend dashboard are no longer used and can be deleted.
 
 #### Inbound mail
 

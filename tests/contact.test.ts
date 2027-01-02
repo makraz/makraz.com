@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
-  NOTIFICATION_TEMPLATE, greetingName, parseSubmission, sendConfirmation, sendViaResend, validate, verifyTurnstile,
+  greetingName, parseSubmission, sendConfirmation, sendViaResend, validate, verifyTurnstile,
 } from '../src/lib/contact';
 
 const valid = {
@@ -63,19 +63,18 @@ describe('sendViaResend', () => {
     expect(init.headers.Authorization).toBe('Bearer key123');
     expect(JSON.parse(init.body).reply_to).toBe('jane@example.com');
   });
-  it('sends the notification template with the submission as variables', async () => {
+  it('sends the whole submission as html and text, with the visitor\'s input escaped', async () => {
     const f = vi.fn().mockResolvedValue(new Response('{}', { status: 200 }));
-    await sendViaResend({ ...valid, company: '' }, 'key123', f);
+    await sendViaResend({ ...valid, company: '', message: '<b>Bonjour</b>\nLigne 2' }, 'key123', f);
     const body = JSON.parse(f.mock.calls[0][1].body);
     expect(body.from).toContain('contact@makraz.com');
     expect(body.to).toEqual(['contact@makraz.com']);
-    expect(body.template.id).toBe(NOTIFICATION_TEMPLATE);
-    expect(body.template.variables).toEqual({
-      SENDER_NAME: 'Jane', SENDER_EMAIL: 'jane@example.com',
-      COMPANY: '—', LANG: 'fr', MESSAGE: 'Bonjour',
-    });
-    expect(body.html).toBeUndefined();
-    expect(body.text).toBeUndefined();
+    expect(body.template).toBeUndefined();
+    expect(body.subject).toBe('Contact makraz.com — Jane');
+    expect(body.html).toContain('&lt;b&gt;Bonjour&lt;/b&gt;<br>Ligne 2');
+    expect(body.html).not.toContain('<b>Bonjour');
+    expect(body.text).toContain('E-mail : jane@example.com');
+    expect(body.text).toContain('Entreprise : —');
   });
   it('returns false on non-2xx', async () => {
     const f = vi.fn().mockResolvedValue(new Response('err', { status: 500 }));
@@ -84,25 +83,29 @@ describe('sendViaResend', () => {
 });
 
 describe('sendConfirmation', () => {
-  it('replies to the sender with the locale template', async () => {
+  it('replies to the sender in their language, without their message', async () => {
     const f = vi.fn().mockResolvedValue(new Response('{}', { status: 200 }));
     await expect(sendConfirmation({ ...valid, lang: 'ar' }, 'key123', f)).resolves.toBe(true);
     const body = JSON.parse(f.mock.calls[0][1].body);
     expect(body.to).toEqual(['jane@example.com']);
     expect(body.from).toContain('contact@makraz.com');
-    expect(body.template.id).toBe('makraz-contact-confirmation-ar');
+    expect(body.html).toContain('dir="rtl"');
+    expect(body.text).toContain('مرحباً Jane،');
     // The address is unverified, so the visitor's text must never be sent back out from our domain.
-    expect(body.template.variables).toEqual({ SENDER_NAME: 'Jane', MESSAGE: '' });
     expect(JSON.stringify(body)).not.toContain('Bonjour');
     expect(body.subject).toBeTruthy();
   });
-  it('picks a distinct template and subject per locale', async () => {
+  it('greets without a name when the name could carry a link', async () => {
+    const f = vi.fn().mockResolvedValue(new Response('{}', { status: 200 }));
+    await sendConfirmation({ ...valid, name: 'Go to evil.example' }, 'k', f);
+    const body = JSON.parse(f.mock.calls[0][1].body);
+    expect(body.text.startsWith('Bonjour,')).toBe(true);
+    expect(JSON.stringify(body)).not.toContain('evil.example');
+  });
+  it('picks a distinct subject per locale', async () => {
     const f = vi.fn().mockResolvedValue(new Response('{}', { status: 200 }));
     for (const lang of ['fr', 'en', 'ar'] as const) await sendConfirmation({ ...valid, lang }, 'k', f);
     const bodies = f.mock.calls.map((c) => JSON.parse(c[1].body));
-    expect(bodies.map((b) => b.template.id)).toEqual([
-      'makraz-contact-confirmation-fr', 'makraz-contact-confirmation-en', 'makraz-contact-confirmation-ar',
-    ]);
     expect(new Set(bodies.map((b) => b.subject)).size).toBe(3);
   });
   it('returns false on non-2xx or fetch failure without throwing', async () => {
@@ -119,11 +122,12 @@ describe('project type', () => {
     expect(parseSubmission({ project_type: '<script>' }).projectType).toBe('');
   });
 
-  it('leads the notification message when set', async () => {
+  it('appears in the notification when set', async () => {
     let body: any;
     const f = (async (_u: string, init: RequestInit) => { body = JSON.parse(String(init.body)); return new Response('{}', { status: 200 }); }) as unknown as typeof fetch;
     await sendViaResend({ ...valid, projectType: 'site' }, 'key123', f);
-    expect(body.template.variables.MESSAGE).toBe('Type de projet : Site internet\n\nBonjour');
+    expect(body.text).toContain('Type de projet : Site internet');
+    expect(body.html).toContain('Site internet');
   });
 });
 

@@ -71,7 +71,7 @@ const description = data.lead;
   <!-- Hero -->
   <section class="mk-container pb-14 pt-10">
     <Kicker class="mb-4">{parent ? parent.title : t(lang, 'common.nav_services')}</Kicker>
-    <h1 class="text-h1 m-0 max-w-[20ch]">{data.heading ?? data.title}</h1>
+    <h1 class="text-h1 m-0 max-w-[24ch]">{data.heading ?? data.seoTitle ?? data.title}</h1>
     <p class="mt-5 max-w-[58ch] text-[17px] leading-[1.6] text-txt-2">{data.lead}</p>
   </section>
 

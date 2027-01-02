@@ -100,14 +100,18 @@ const capabilities = [
   */}
   <section class="mk-container grid grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center gap-16 pb-20 pt-16 max-[900px]:grid-cols-1 max-[900px]:gap-10 max-[900px]:pb-14 max-[900px]:pt-10">
     <div>
-    <Kicker class="mb-5">{t(lang, 'home.hero_kicker')}</Kicker>
+
     {/*
       Three beats, one per line — that rhythm is the headline, so the breaks are authored with `|`
       in the i18n string rather than left to the measure, which split EN mid-beat ("Build it.
       Modernize / it. Grow it."). Nothing but this H1 reads the key, so the delimiter stays here.
       The service lines the headline used to name now live in the sub below.
     */}
-    <h1 class="text-display m-0 max-w-[14ch]">{t(lang, 'home.hero_title').split('|').map((beat, i) => <>{i > 0 && <>{' '}<br /></>}{beat}</>)}</h1>
+    {/* The kicker sits inside the H1 so the heading names the agency and the city, not just the slogan. */}
+    <h1 class="m-0">
+      <span class="text-kicker mb-5 block">{t(lang, 'home.hero_kicker')}</span>
+      <span class="text-display block max-w-[14ch]">{t(lang, 'home.hero_title').split('|').map((beat, i) => <>{i > 0 && <>{' '}<br /></>}{beat}</>)}</span>
+    </h1>
     <p class="mb-9 mt-7 max-w-[56ch] text-[17px] leading-[1.65] text-txt-2">{t(lang, 'home.hero_sub')}</p>
     <div class="flex flex-wrap items-center gap-4">
       <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-primary">{t(lang, 'home.hero_cta1')}</a>
@@ -125,6 +129,19 @@ const capabilities = [
       fetchpriority="high"
       class="ms-auto h-auto w-full max-w-[440px] rtl:-scale-x-100 max-[900px]:mx-auto max-[900px]:max-w-[300px]"
     />
+  </section>
+
+  <!-- Founder: the engineer behind the agency, reusing the About page's bio so the two never drift. -->
+  <section class="border-t border-line">
+    <div class="mk-container flex items-center gap-8 py-12 max-[900px]:flex-col max-[900px]:items-start max-[900px]:gap-5">
+      <img src="/hamza-makraz.jpg" alt={t(lang, 'about.t_photo_alt')} width="640" height="640" loading="lazy" decoding="async" class="h-24 w-24 shrink-0 rounded-full object-cover" />
+      <div class="max-w-[68ch]">
+        <h2 class="m-0 text-[17px] font-semibold">Hamza Makraz</h2>
+        <p class="m-0 mt-1 text-[14px] text-txt-3">{t(lang, 'about.t_role')}</p>
+        <p class="m-0 mt-2 text-[15px] leading-[1.65] text-txt-2">{t(lang, 'about.t_bio')}</p>
+        <a href={localePath(lang, '/a-propos')} class="mk-link mt-4">{t(lang, 'home.f_link')}</a>
+      </div>
+    </div>
   </section>
 
   <!-- Process -->

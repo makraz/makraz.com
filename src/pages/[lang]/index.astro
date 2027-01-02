@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import founderPhoto from '../../assets/hamza-makraz.jpg';
 import Base from '../../layouts/Base.astro';
 import Kicker from '../../components/Kicker.astro';
 import Screenshot from '../../components/Screenshot.astro';
@@ -134,7 +136,7 @@ const capabilities = [
   <!-- Founder: the engineer behind the agency, reusing the About page's bio so the two never drift. -->
   <section class="border-t border-line">
     <div class="mk-container flex items-center gap-8 py-12 max-[900px]:flex-col max-[900px]:items-start max-[900px]:gap-5">
-      <img src="/hamza-makraz.jpg" alt={t(lang, 'about.t_photo_alt')} width="640" height="640" loading="lazy" decoding="async" class="h-24 w-24 shrink-0 rounded-full object-cover" />
+      <Image src={founderPhoto} alt={t(lang, 'about.t_photo_alt')} widths={[96, 192]} sizes="96px" loading="lazy" class="h-24 w-24 shrink-0 rounded-full object-cover" />
       <div class="max-w-[68ch]">
         <h2 class="m-0 text-[17px] font-semibold">Hamza Makraz</h2>
         <p class="m-0 mt-1 text-[14px] text-txt-3">{t(lang, 'about.t_role')}</p>

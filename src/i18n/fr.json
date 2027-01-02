@@ -448,5 +448,8 @@
   "portfolio.f6_case": "Lire l'étude de cas →",
   "img.kalilawadimna_hero": "Librairie Kalila Wa Dimna — la page d'accueil de la boutique",
   "img.kalilawadimna_top100": "Le Top 100 : les meilleures ventes de la librairie, filtrables par section",
-  "img.kalilawadimna_product": "La fiche d'un livre sur la boutique en arabe : délais de livraison, retrait en librairie et paiement"
+  "img.kalilawadimna_product": "La fiche d'un livre sur la boutique en arabe : délais de livraison, retrait en librairie et paiement",
+  "notfound.title": "Cette page n'existe pas, ou plus.",
+  "notfound.sub": "Le lien est peut-être ancien ou mal saisi. Voici par où reprendre :",
+  "notfound.home": "Accueil"
 }

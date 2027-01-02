@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import founderPhoto from '../../../assets/hamza-makraz.jpg';
 import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Faq from '../../../components/Faq.astro';
@@ -137,7 +139,7 @@ const jsonLd = data && [
     )}
 
     <div class="mt-12 flex items-center gap-4 border-t border-line pt-7">
-      {post.data.author === 'Hamza Makraz' && <img src="/hamza-makraz.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" class="h-12 w-12 shrink-0 rounded-full object-cover" />}
+      {post.data.author === 'Hamza Makraz' && <Image src={founderPhoto} alt="" widths={[48, 96]} sizes="48px" loading="lazy" class="h-12 w-12 shrink-0 rounded-full object-cover" />}
       <div>
         <a href={localePath(lang, '/a-propos')} class="text-[15px] font-bold text-ink no-underline hover:underline">{post.data.author}</a>
         <div class="text-[13px] text-txt-3">{post.data.authorRole}</div>

@@ -448,5 +448,8 @@
   "portfolio.f6_case": "Read the case study →",
   "img.kalilawadimna_hero": "Librairie Kalila Wa Dimna — the shop's home page",
   "img.kalilawadimna_top100": "The Top 100: the bookshop's best sellers, filterable by section",
-  "img.kalilawadimna_product": "A book page on the Arabic shop: delivery times, pickup at the bookshop and payment"
+  "img.kalilawadimna_product": "A book page on the Arabic shop: delivery times, pickup at the bookshop and payment",
+  "notfound.title": "This page doesn't exist, or no longer does.",
+  "notfound.sub": "The link may be old or mistyped. Here's where to pick up:",
+  "notfound.home": "Home"
 }

@@ -657,3 +657,13 @@ test('the mobile menu closes when one of its links is followed on the same page'
   await expect(page.locator('#mk-mobile-menu')).toBeHidden();
   await expect(page.locator('#mk-burger')).toHaveAttribute('aria-expanded', 'false');
 });
+
+test('an unknown URL answers 404 in its language, noindexed, with ways back into the site', async ({ page }) => {
+  for (const [url, lang] of [['/fr/page-inconnue', 'fr'], ['/ar/xyz', 'ar'], ['/nowhere', 'fr']] as const) {
+    const res = await page.goto(url);
+    expect(res?.status()).toBe(404);
+    await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+    await expect(page.locator(`main a[href="/${lang}/services"]`)).toBeVisible();
+  }
+});

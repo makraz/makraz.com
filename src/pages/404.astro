@@ -1,0 +1,22 @@
+---
+// Rendered by the worker for any unknown URL, so it can answer in the language of the path.
+export const prerender = false;
+import Base from '../layouts/Base.astro';
+import Kicker from '../components/Kicker.astro';
+import { isLocale, localePath, t, type Locale } from '../i18n';
+
+const first = Astro.url.pathname.split('/')[1] ?? '';
+const lang: Locale = isLocale(first) ? first : 'fr';
+Astro.response.status = 404;
+const links = [['/', 'notfound.home'], ['/services', 'common.nav_services'], ['/portfolio', 'common.nav_portfolio'], ['/contact', 'common.nav_contact']] as const;
+---
+<Base lang={lang} path="/" title={t(lang, 'notfound.title')} description={t(lang, 'notfound.sub')} active={null} hideCta noindex>
+  <section class="mk-container pb-24 pt-16">
+    <Kicker class="mb-4">404</Kicker>
+    <h1 class="text-h1 m-0 max-w-[20ch]">{t(lang, 'notfound.title')}</h1>
+    <p class="mt-6 max-w-[56ch] text-[17px] leading-[1.6] text-txt-2">{t(lang, 'notfound.sub')}</p>
+    <ul class="m-0 mt-10 flex list-none flex-wrap gap-x-8 gap-y-4 p-0">
+      {links.map(([href, key]) => <li><a href={localePath(lang, href)} class="mk-link">{t(lang, key)}</a></li>)}
+    </ul>
+  </section>
+</Base>

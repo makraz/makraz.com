@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
-  NOTIFICATION_TEMPLATE, parseSubmission, sendConfirmation, sendViaResend, validate, verifyTurnstile,
+  NOTIFICATION_TEMPLATE, greetingName, parseSubmission, sendConfirmation, sendViaResend, validate, verifyTurnstile,
 } from '../src/lib/contact';
 
 const valid = {
@@ -127,3 +127,12 @@ describe('project type', () => {
   });
 });
 
+describe('greetingName', () => {
+  it('keeps plain names in any script', () => {
+    for (const n of ['Jane', "Jean-Luc O'Neil", 'محمد أمين', 'Zoë']) expect(greetingName(n)).toBe(n);
+  });
+  it('drops anything that could carry a link or an instruction', () => {
+    for (const n of ['Go to evil.example now', 'https://x.co', 'a@b.co', 'Call 0600000000', 'Jane\nClick here', 'x'.repeat(41)])
+      expect(greetingName(n)).toBe('');
+  });
+});

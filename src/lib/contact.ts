@@ -111,6 +111,15 @@ export async function sendViaResend(
 }
 
 /** Localized auto-reply to the person who filled the form. Best-effort: never blocks a successful submission. */
+/**
+ * The name as the auto-reply may greet it, or '' when it is not plainly a name. The address is
+ * unverified, so anything that could carry a link or an instruction (digits, dots, slashes, @, a
+ * colon, a newline) must never be mailed out from our domain.
+ */
+export function greetingName(name: string): string {
+  return /^[\p{L}\p{M}' -]{1,40}$/u.test(name) ? name : '';
+}
+
 export async function sendConfirmation(
   s: Submission, apiKey: string, fetchImpl: typeof fetch = fetch,
 ): Promise<boolean> {
@@ -124,7 +133,7 @@ export async function sendConfirmation(
     subject: CONFIRMATION_SUBJECTS[s.lang],
     template: {
       id: confirmationTemplate(s.lang),
-      variables: { SENDER_NAME: s.name, MESSAGE: '' },
+      variables: { SENDER_NAME: greetingName(s.name), MESSAGE: '' },
     },
   }, fetchImpl);
 }

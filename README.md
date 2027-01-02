@@ -107,6 +107,7 @@ The contact form sends **published Resend templates**, referenced by stable alia
 
 Notes:
 - The auto-reply goes to whatever address the visitor typed, so it must never repeat their text: otherwise anyone could send their own content from `contact@makraz.com` to any inbox. Remove the message block from the three confirmation templates, then drop `MESSAGE` from `sendConfirmation` in `src/lib/contact.ts`.
+- For the same reason `SENDER_NAME` in the auto-reply is only a plain name (letters, spaces, apostrophes, hyphens, up to 40 characters) and is sent empty otherwise (`greetingName`), so the greeting must still read well when it is empty.
 - Editing copy in the dashboard requires **re-publishing** the template; unpublished drafts are not sendable.
 - Adding, removing or renaming a variable requires a matching change in `src/lib/contact.ts`.
 - The notification send is fatal (a failure returns `form-error`); the confirmation is best-effort and only logged on failure, so a broken auto-reply never loses a lead.

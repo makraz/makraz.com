@@ -19,10 +19,10 @@ const LABEL = { fr: 'FR', en: 'EN', ar: 'عربي' } as const;
 const NAME = { fr: 'Français', en: 'English', ar: 'العربية' } as const;
 const others = locales.filter((l) => l !== lang);
 ---
-<header class="sticky top-0 z-50 border-b border-line bg-white">
+<header class="sticky top-0 z-50 border-b border-line bg-paper">
   <div class="mk-container flex h-[80px] items-center justify-between gap-6">
     <a href={localePath(lang, '/')} class="flex min-h-11 items-center gap-3">
-      <img src={logoBlack.src} alt="" width="34" height="34" class="h-[34px] w-[34px] object-contain" />
+      <img src={logoBlack.src} alt="" width="34" height="34" class="mk-dark-invert h-[34px] w-[34px] object-contain" />
       <span class="text-[16px] font-bold tracking-[.18em]">MAKRAZ</span>
     </a>
     <nav class="mk-nav flex items-center gap-8 text-[16px] font-semibold max-[900px]:hidden">
@@ -61,7 +61,7 @@ const others = locales.filter((l) => l !== lang);
       </button>
       <a
         href={`${localePath(lang, '/contact')}#formulaire`}
-        class="btn min-h-10 bg-ink px-4 py-[10px] text-[14px] text-white hover:bg-ink-soft max-[900px]:hidden"
+        class="btn min-h-10 bg-ink px-4 py-[10px] text-[14px] text-on-ink hover:bg-ink-soft max-[900px]:hidden"
       >{t(lang, 'common.nav_cta')}</a>
     </div>
   </div>

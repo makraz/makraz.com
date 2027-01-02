@@ -106,3 +106,23 @@ Sur mobile, en revanche :
 - **Pages non testées** : les autres pages de service, le blog, les mentions légales et la version anglaise.
 - **Contraste sur images** : le contraste des textes posés sur des images n'a pas été mesuré.
 - **Formulaire** : le formulaire n'a pas été envoyé, et le comportement de Turnstile n'a pas été testé.
+
+## Contre-audit du 2027-01-02
+
+Balayage du site en ligne après les corrections du jour : les **129 URL du sitemap**, chacune en mobile (390 × 844) et en desktop (1280 × 900), soit 258 pages vues.
+
+| Contrôle | Résultat |
+|---|---|
+| Statut HTTP | 258 / 258 en 200 |
+| axe-core 4.10 (WCAG A/AA) | 0 violation sur les 258 pages vues |
+| Un seul H1 par page | 258 / 258 |
+| Défilement horizontal | aucun |
+| Appel ou WhatsApp visible sur le premier écran | 258 / 258 |
+| Arabe en `dir="rtl"` | toutes les pages `/ar` |
+| Zones tactiles < 24 px (hors liens dans le texte) | 1 par article de blog : le nom de l'auteur en fin d'article (18 px), corrigé à 24 px |
+
+Corrigé depuis l'audit du 2027-01-01 : barre d'appel mobile, formulaire de contact atteint en un geste, zones tactiles, H1 de l'accueil et des services, portfolio, formulaire (message anti-robot, focus, envoi), pages de service et études de cas, numéros de téléphone et flèches en arabe, page À propos, menu mobile, table des matières du blog, page 404 localisée, focus clavier dégagé de l'en-tête fixe et de la barre mobile, photo du fondateur allégée.
+
+Ajouté le même jour : bannière de consentement (Google Analytics et Clarity ne se chargent qu'après accord ; lien « Cookies » dans le pied de page pour changer d'avis) et mode sombre qui suit le réglage du système (axe : 0 violation sur 15 pages en sombre et en clair, mobile et desktop).
+
+Reste : événement `generate_lead` dans Umami, tickets #7 à #11.

@@ -7,6 +7,7 @@ import Footer from '../components/Footer.astro';
 import CtaBand from '../components/CtaBand.astro';
 import MobileCtaBar from '../components/MobileCtaBar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ConsentBanner from '../components/ConsentBanner.astro';
 
 interface Props {
   lang: Locale;
@@ -47,4 +48,5 @@ const breadcrumbs = crumbs && {
   </main>
   <Footer lang={lang} />
   {path !== '/contact' && <MobileCtaBar lang={lang} />}
+  <ConsentBanner lang={lang} />
 </BaseLayout>

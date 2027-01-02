@@ -1,5 +1,6 @@
 ---
-// Umami (umami.codestika.com): page views + replays/heatmaps, plus Google Tag Manager (GTM-KM842VH5) and Microsoft Clarity (100na042q2l).
+// Umami (umami.codestika.com): page views + replays/heatmaps, always on (no cookies). Google Tag Manager
+// (GTM-KM842VH5) and Microsoft Clarity (100na042q2l) load only after consent (see ConsentBanner.astro).
 // recorder.js has no data-domains, so it is injected only on the live hostnames (no recordings from dev).
 interface Props {
   websiteId: string;
@@ -18,21 +19,29 @@ const HOST = 'https://umami.codestika.com';
     s.setAttribute('data-website-id', websiteId);
     document.head.appendChild(s);
 
-    // Google Tag Manager (GA4 runs inside the container), live hostnames only like the recorder.
-    const g = document.createElement('script');
-    g.async = true;
-    g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KM842VH5';
-    document.head.appendChild(g);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
+    // GTM (GA4 inside) and Clarity set cookies, so they wait for consent from ConsentBanner.
+    window.mkLoadTrackers = () => {
+      if (window.mkTrackersLoaded) return;
+      window.mkTrackersLoaded = true;
+      // Google Tag Manager (GA4 runs inside the container), live hostnames only like the recorder.
+      const g = document.createElement('script');
+      g.async = true;
+      g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KM842VH5';
+      document.head.appendChild(g);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
 
-    // Microsoft Clarity (session recordings + heatmaps), live hostnames only.
-    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-    const c = document.createElement('script');
-    c.async = true;
-    c.src = 'https://www.clarity.ms/tag/100na042q2l';
-    document.head.appendChild(c);
+      // Microsoft Clarity (session recordings + heatmaps), live hostnames only.
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      const c = document.createElement('script');
+      c.async = true;
+      c.src = 'https://www.clarity.ms/tag/100na042q2l';
+      document.head.appendChild(c);
+    };
+    let consent = null;
+    try { consent = localStorage.getItem('mk-consent'); } catch {}
+    if (consent === 'granted') window.mkLoadTrackers();
   }
 </script>
 <script is:inline>

@@ -32,6 +32,8 @@
   --color-ondark-3: #737373;
   /* The one functional colour: form errors only (5.6:1 on white). Never decorative. */
   --color-danger: #c13515;
+  /* Text and outlines drawn on an ink surface (buttons, the CTA band). */
+  --color-on-ink: #ffffff;
 
   /* Soft everywhere, graded by size: controls 8px, cards and media 14px, chips fully round. */
   --radius-pill: 9999px;
@@ -47,7 +49,36 @@
   --font-arabic: 'IBM Plex Sans Arabic', 'Instrument Sans', sans-serif;
 }
 
+/* Dark theme: follows the visitor's system setting. The same tokens flip, so ink surfaces
+   (primary buttons, the CTA band) become the light accent and keep their contrast. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-ink: #ededed;
+    --color-ink-soft: #cfcfcf;
+    --color-paper: #161616;
+    --color-card: #161616;
+    --color-surface-soft: #1e1e1e;
+    --color-surface-strong: #262626;
+    --color-txt-2: #cfcfcf;
+    --color-txt-3: #a3a3a3;
+    --color-txt-4: #a3a3a3;
+    --color-line: #2b2b2b;
+    --color-line-mid: #3a3a3a;
+    --color-line-strong: #5a5a5a;
+    --color-line-dark: #d4d4d4;
+    --color-ondark-1: #3f3f3f;
+    --color-ondark-2: #4f4f4f;
+    --color-ondark-3: #5f5f5f;
+    --color-danger: #ff8a6e;
+    --color-on-ink: #161616;
+    --shadow-float: 0 0 0 1px rgba(255, 255, 255, .06), 0 4px 12px rgba(0, 0, 0, .5);
+  }
+  /* Single-colour artwork (logo, hero drawing): flip lightness, keep hues. */
+  .mk-dark-invert { filter: invert(1) hue-rotate(180deg); }
+}
+
 @layer base {
+  html { color-scheme: light dark; }
   @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
   /* Anchors and keyboard focus stop below the 80px sticky header, never hidden under it. */
   html { scroll-padding-top: 96px; }
@@ -59,7 +90,7 @@
   }
   /* One focus ring everywhere: 2px ink, offset so it never touches the text. */
   a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; border-radius: 2px; }
-  .bg-ink a:focus-visible, .bg-ink button:focus-visible { outline-color: #ffffff; }
+  .bg-ink a:focus-visible, .bg-ink button:focus-visible { outline-color: var(--color-on-ink); }
   body {
     margin: 0;
     background: var(--color-paper);
@@ -67,7 +98,7 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
   }
-  ::selection { background: var(--color-ink); color: #ffffff; }
+  ::selection { background: var(--color-ink); color: var(--color-on-ink); }
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
   html[lang='ar'] body,
@@ -85,7 +116,7 @@
     top: -3rem;
     padding: 0.75rem 1rem;
     background: var(--color-ink);
-    color: #ffffff;
+    color: var(--color-on-ink);
     z-index: 100;
     transition: top 150ms ease;
   }
@@ -120,14 +151,14 @@
   /* 48px controls with an 8px radius. Press states change colour only: no movement, no shadow. */
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: var(--radius-control); font-size: 16px; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color .15s, border-color .15s, color .15s; }
   .btn:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
-  .btn-primary { background: var(--color-ink); color: #ffffff; padding: 14px 24px; }
-  .btn-primary:hover { background: var(--color-ink-soft); color: #ffffff; }
+  .btn-primary { background: var(--color-ink); color: var(--color-on-ink); padding: 14px 24px; }
+  .btn-primary:hover { background: var(--color-ink-soft); color: var(--color-on-ink); }
   .btn-primary:active { background: #000000; }
-  .btn-ghost { border: 1px solid var(--color-ink); color: var(--color-ink); padding: 13px 23px; background: #ffffff; }
+  .btn-ghost { border: 1px solid var(--color-ink); color: var(--color-ink); padding: 13px 23px; background: var(--color-paper); }
   .btn-ghost:hover { background: var(--color-surface-soft); }
-  .btn-ondark { background: #ffffff; color: var(--color-ink); padding: 14px 24px; }
+  .btn-ondark { background: var(--color-paper); color: var(--color-ink); padding: 14px 24px; }
   .btn-ondark:hover { background: var(--color-surface-strong); }
-  .btn-ondark:focus-visible { outline-color: #ffffff; }
+  .btn-ondark:focus-visible { outline-color: var(--color-on-ink); }
 
   /* The one shadow tier, for things that float on hover. */
   .mk-float { transition: box-shadow .2s, border-color .2s; }
@@ -135,7 +166,7 @@
 
   /* Form fields: 56px, hairline outline, a 2px ink outline on focus with no glow. The inset ring
      makes the outline 2px without shifting layout. */
-  .mk-field { min-height: 56px; width: 100%; border: 1px solid var(--color-line-mid); border-radius: var(--radius-input); background: #ffffff; padding: 14px 12px; font-size: 16px; line-height: 1.5; color: var(--color-ink); }
+  .mk-field { min-height: 56px; width: 100%; border: 1px solid var(--color-line-mid); border-radius: var(--radius-input); background: var(--color-paper); padding: 14px 12px; font-size: 16px; line-height: 1.5; color: var(--color-ink); }
   .mk-field:focus { outline: none; border-color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-ink); }
   .mk-field-label { display: grid; gap: 8px; font-size: 14px; font-weight: 500; color: var(--color-txt-2); }
   .mk-field[aria-invalid='true'] { border-color: var(--color-danger); box-shadow: inset 0 0 0 1px var(--color-danger); }

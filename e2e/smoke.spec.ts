@@ -667,3 +667,17 @@ test('an unknown URL answers 404 in its language, noindexed, with ways back into
     await expect(page.locator(`main a[href="/${lang}/services"]`)).toBeVisible();
   }
 });
+
+test('the cookie banner asks once, remembers the answer, and the footer link reopens it', async ({ page }) => {
+  await page.goto('/fr');
+  const banner = page.locator('#consent');
+  await expect(banner).toBeVisible();
+  await banner.getByRole('button', { name: 'Refuser' }).click();
+  await expect(banner).toBeHidden();
+  expect(await page.evaluate(() => localStorage.getItem('mk-consent'))).toBe('denied');
+  await page.goto('/fr/services');
+  await expect(banner).toBeHidden();
+  await page.locator('footer').getByRole('button', { name: 'Cookies' }).click();
+  await expect(banner).toBeVisible();
+  await expect(banner.getByRole('button', { name: 'Accepter' })).toBeFocused();
+});

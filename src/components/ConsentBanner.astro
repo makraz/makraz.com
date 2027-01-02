@@ -1,0 +1,47 @@
+---
+// Asks before Google Analytics (via GTM) and Microsoft Clarity load; Umami is cookieless and runs regardless.
+// The choice lives in localStorage ('mk-consent'); the footer's "Cookies" button reopens this banner.
+import { localePath, t, type Locale } from '../i18n';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+---
+<section
+  id="consent"
+  hidden
+  aria-label={t(lang, 'consent.label')}
+  class="fixed inset-x-4 bottom-4 z-[45] mx-auto max-w-[560px] rounded-card border border-line-mid bg-paper p-5 shadow-[var(--shadow-float)] max-[900px]:bottom-[calc(84px+env(safe-area-inset-bottom))]"
+>
+  <p class="m-0 text-[15px] leading-[1.5] text-txt-2">
+    {t(lang, 'consent.text')}
+    <a href={`${localePath(lang, '/mentions-legales')}#cookies`} class="ms-1 text-ink underline">{t(lang, 'consent.more')}</a>
+  </p>
+  <div class="mt-4 flex gap-3">
+    <button type="button" data-consent="granted" class="btn btn-primary min-h-11 flex-1 px-4 py-2.5">{t(lang, 'consent.accept')}</button>
+    <button type="button" data-consent="denied" class="btn btn-ghost min-h-11 flex-1 px-4 py-2.5">{t(lang, 'consent.refuse')}</button>
+  </div>
+</section>
+
+<script is:inline>
+  (() => {
+    const box = document.getElementById('consent');
+    let choice = null;
+    try { choice = localStorage.getItem('mk-consent'); } catch {}
+    if (!choice) box.hidden = false;
+    box.addEventListener('click', (e) => {
+      const btn = e.target instanceof Element ? e.target.closest('[data-consent]') : null;
+      if (!btn) return;
+      const value = btn.getAttribute('data-consent');
+      try { localStorage.setItem('mk-consent', value); } catch {}
+      box.hidden = true;
+      if (value === 'granted') window.mkLoadTrackers?.();
+      // Declining after accepting: the trackers already on the page stay until the next page load.
+    });
+    document.addEventListener('click', (e) => {
+      if (e.target instanceof Element && e.target.closest('[data-consent-open]')) {
+        box.hidden = false;
+        box.querySelector('[data-consent="granted"]').focus();
+      }
+    });
+  })();
+</script>

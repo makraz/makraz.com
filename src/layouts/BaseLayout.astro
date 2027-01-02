@@ -28,7 +28,8 @@ const { lang, path, title, description, noindex, ogType, jsonLd } = Astro.props;
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)" />
     <slot name="head" />
     <Analytics websiteId="93bb8cdc-28e1-4dbf-bcb8-4870d377b2ce" domains={['makraz.com', 'www.makraz.com']} />
   </head>

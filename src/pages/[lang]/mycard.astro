@@ -72,7 +72,7 @@ const actions = [
             aria-current={l === lang ? 'page' : undefined}
             class:list={[
               'rounded-pill border px-3 py-[clamp(3px,0.7dvh,6px)] text-[clamp(11px,1.5dvh,12px)] font-semibold uppercase tracking-[.14em] no-underline transition-colors',
-              l === lang ? 'border-ink bg-ink text-white' : 'border-line-mid text-txt-3 hover:border-ink hover:text-ink',
+              l === lang ? 'border-ink bg-ink text-on-ink' : 'border-line-mid text-txt-3 hover:border-ink hover:text-ink',
             ]}
           >{l}</a>
         ))}
@@ -85,7 +85,7 @@ const actions = [
             alt="MAKRAZ"
             width="56"
             height="56"
-            class="mx-auto h-[clamp(32px,6dvh,56px)] w-[clamp(32px,6dvh,56px)] object-contain"
+            class="mk-dark-invert mx-auto h-[clamp(32px,6dvh,56px)] w-[clamp(32px,6dvh,56px)] object-contain"
           />
           <h1 class="mt-[clamp(8px,2dvh,20px)] mb-0 text-[clamp(21px,3.2dvh,26px)] font-bold leading-tight tracking-[-0.02em]">MAKRAZ SARLAU</h1>
           <p class="mt-[clamp(4px,1dvh,8px)] mb-0 text-[clamp(13px,1.8dvh,14px)] text-txt-3">{t(lang, 'mycard.tagline')}</p>

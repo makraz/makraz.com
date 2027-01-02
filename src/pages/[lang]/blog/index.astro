@@ -49,7 +49,7 @@ const description = t(lang, 'blog.hero_sub');
       {posts.map((entry) => (
         <a
           href={localePath(lang, `/blog/${entry.data.slug}`)}
-          class="mk-float flex flex-col gap-4 rounded-card border border-line bg-white p-6"
+          class="mk-float flex flex-col gap-4 rounded-card border border-line bg-paper p-6"
         >
           <BlogCover category={entry.data.category} title={entry.data.title} />
           <div class="flex flex-col gap-2.5">

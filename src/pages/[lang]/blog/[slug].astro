@@ -141,7 +141,7 @@ const jsonLd = data && [
     <div class="mt-12 flex items-center gap-4 border-t border-line pt-7">
       {post.data.author === 'Hamza Makraz' && <Image src={founderPhoto} alt="" widths={[48, 96]} sizes="48px" loading="lazy" class="h-12 w-12 shrink-0 rounded-full object-cover" />}
       <div>
-        <a href={localePath(lang, '/a-propos')} class="text-[15px] font-bold text-ink no-underline hover:underline">{post.data.author}</a>
+        <a href={localePath(lang, '/a-propos')} class="inline-flex min-h-6 items-center text-[15px] font-bold text-ink no-underline hover:underline">{post.data.author}</a>
         <div class="text-[13px] text-txt-3">{post.data.authorRole}</div>
       </div>
     </div>
@@ -151,7 +151,7 @@ const jsonLd = data && [
         <h2 class="text-h2 m-0 mb-6">{t(lang, 'article.related')}</h2>
         <div class="grid grid-cols-2 gap-4 max-[600px]:grid-cols-1">
           {related.map((r) => (
-            <a href={localePath(lang, `/blog/${r.data.slug}`)} class="mk-float group flex flex-col gap-3 rounded-card border border-line bg-white p-5 no-underline">
+            <a href={localePath(lang, `/blog/${r.data.slug}`)} class="mk-float group flex flex-col gap-3 rounded-card border border-line bg-paper p-5 no-underline">
               <span class="text-meta">{r.data.category}</span>
               <span class="text-h3 text-ink group-hover:underline">{r.data.title}</span>
             </a>

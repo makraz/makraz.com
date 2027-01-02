@@ -101,11 +101,12 @@ The contact form sends **published Resend templates**, referenced by stable alia
 | Alias | Purpose | Variables |
 |---|---|---|
 | `makraz-contact-notification` | Internal notification to `contact@makraz.com` | `SENDER_NAME`, `SENDER_EMAIL`, `COMPANY`, `LANG`, `MESSAGE` |
-| `makraz-contact-confirmation-fr` | Auto-reply to the sender (French) | `SENDER_NAME`, `MESSAGE` |
-| `makraz-contact-confirmation-en` | Auto-reply to the sender (English) | `SENDER_NAME`, `MESSAGE` |
-| `makraz-contact-confirmation-ar` | Auto-reply to the sender (Arabic, RTL) | `SENDER_NAME`, `MESSAGE` |
+| `makraz-contact-confirmation-fr` | Auto-reply to the sender (French) | `SENDER_NAME` (`MESSAGE` is sent empty) |
+| `makraz-contact-confirmation-en` | Auto-reply to the sender (English) | `SENDER_NAME` (`MESSAGE` is sent empty) |
+| `makraz-contact-confirmation-ar` | Auto-reply to the sender (Arabic, RTL) | `SENDER_NAME` (`MESSAGE` is sent empty) |
 
 Notes:
+- The auto-reply goes to whatever address the visitor typed, so it must never repeat their text: otherwise anyone could send their own content from `contact@makraz.com` to any inbox. Remove the message block from the three confirmation templates, then drop `MESSAGE` from `sendConfirmation` in `src/lib/contact.ts`.
 - Editing copy in the dashboard requires **re-publishing** the template; unpublished drafts are not sendable.
 - Adding, removing or renaming a variable requires a matching change in `src/lib/contact.ts`.
 - The notification send is fatal (a failure returns `form-error`); the confirmation is best-effort and only logged on failure, so a broken auto-reply never loses a lead.

@@ -16,18 +16,21 @@ const PROJECT_TYPE_LABELS: Record<ProjectType, string> = {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function field(data: FormData | Record<string, unknown>, key: string): string {
+// Caps keep a bot from pushing pages of text through the form into our inbox.
+const MAX = { name: 100, email: 254, company: 150, message: 5000 } as const;
+
+function field(data: FormData | Record<string, unknown>, key: string, max = 2048): string {
   const v = data instanceof FormData ? data.get(key) : data[key];
-  return typeof v === 'string' ? v.trim() : '';
+  return typeof v === 'string' ? v.trim().slice(0, max) : '';
 }
 
 export function parseSubmission(data: FormData | Record<string, unknown>): Submission {
   const rawLang = field(data, 'lang');
   return {
-    name: field(data, 'name'),
-    email: field(data, 'email'),
-    company: field(data, 'company'),
-    message: field(data, 'message'),
+    name: field(data, 'name', MAX.name),
+    email: field(data, 'email', MAX.email),
+    company: field(data, 'company', MAX.company),
+    message: field(data, 'message', MAX.message),
     projectType: (projectTypes as readonly string[]).includes(field(data, 'project_type')) ? (field(data, 'project_type') as ProjectType) : '',
     lang: (langs as readonly string[]).includes(rawLang) ? (rawLang as Lang) : 'fr',
     turnstileToken: field(data, 'cf-turnstile-response'),
@@ -112,13 +115,16 @@ export async function sendConfirmation(
   s: Submission, apiKey: string, fetchImpl: typeof fetch = fetch,
 ): Promise<boolean> {
   // From is the real Zoho mailbox, so a reply reaches the inbox even if a client ignores Reply-To.
+  // The address is whatever the visitor typed, so this mail must never carry their text: echoing the
+  // message would let anyone send their own content from contact@makraz.com to any inbox.
+  // MESSAGE stays in the payload, empty, until the templates drop it (see README).
   return postEmail(apiKey, {
     from: 'MAKRAZ <contact@makraz.com>',
     to: [s.email],
     subject: CONFIRMATION_SUBJECTS[s.lang],
     template: {
       id: confirmationTemplate(s.lang),
-      variables: { SENDER_NAME: s.name, MESSAGE: s.message },
+      variables: { SENDER_NAME: s.name, MESSAGE: '' },
     },
   }, fetchImpl);
 }

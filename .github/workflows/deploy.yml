@@ -38,6 +38,15 @@ jobs:
       - name: Unit tests
         run: pnpm test
 
+      # Browser tests against a local preview of the built site. The contact API is stubbed and the
+      # Turnstile key may be absent, so no secret is needed. playwright.config.ts builds its own copy;
+      # the Build step below rebuilds cleanly for the deploy.
+      - name: Install Chromium for the browser tests
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Browser tests
+        run: pnpm test:e2e
+
       # PUBLIC_TURNSTILE_SITE_KEY comes from the committed .env.production, which Astro
       # loads for production builds. ALLOW_MISSING_TURNSTILE is deliberately NOT set here:
       # a missing site key must fail this build rather than ship a dead contact widget.

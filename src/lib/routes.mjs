@@ -28,6 +28,10 @@ const EN = {
   '/services/reseaux-sociaux': '/services/social-media',
   '/services/sites-internet': '/services/websites',
   '/services/strategie-digitale': '/services/digital-strategy',
+  '/services/crm-gestion-demandes': '/services/crm-request-management',
+  '/services/email-marketing-fidelisation': '/services/email-marketing-loyalty',
+  '/services/mesure-resultats-reporting': '/services/measurement-reporting',
+  '/services/accompagnement-digital-360': '/services/digital-growth-technology-partnership',
 
   '/blog/choisir-agence': '/blog/mvp-without-technical-debt',
   '/blog/seo-multilingue-maroc': '/blog/multilingual-seo-morocco',

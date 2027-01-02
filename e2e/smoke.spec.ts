@@ -723,3 +723,15 @@ test('printing drops the site chrome, stays on white in dark mode and opens the 
   expect(await page.locator('details:not([open])').count()).toBe(0);
   await ctx.close();
 });
+
+test('each service on the services index sits under its own pillar', async ({ page }) => {
+  await page.goto('/fr/services');
+  for (const [section, slug] of [
+    ['developpement', 'crm-gestion-demandes'],
+    ['communication', 'email-marketing-fidelisation'],
+    ['communication', 'mesure-resultats-reporting'],
+    ['direction-technique', 'accompagnement-digital-360'],
+  ] as const) {
+    await expect(page.locator(`section#${section} a[href="/fr/services/${slug}"]`), `${slug} under ${section}`).toHaveCount(1);
+  }
+});

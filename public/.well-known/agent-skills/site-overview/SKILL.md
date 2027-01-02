@@ -6,7 +6,7 @@ type: site-overview
 
 # MAKRAZ site overview
 
-MAKRAZ is a communication agency based in Marrakech, Morocco: engineering, design, AI and automation, digital growth. Use this skill to answer questions about its services, client work, articles and how to get in touch.
+MAKRAZ is a digital agency based in Marrakech, Morocco: engineering, design, AI and automation, digital growth. Use this skill to answer questions about its services, client work, articles and how to get in touch.
 
 ## When to use
 

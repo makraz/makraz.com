@@ -112,7 +112,10 @@ if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== 
       if (data.ok) {
         // No personal data: only which form and the optional project type.
         const w = window as any;
-        (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form: 'contact', project_type: (form.elements.namedItem('project_type') as HTMLSelectElement).value || 'none' });
+        const lead = { form: 'contact', project_type: (form.elements.namedItem('project_type') as HTMLSelectElement).value || 'none' };
+        (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', ...lead });
+        // Umami runs without cookies, so this counts leads from visitors who declined GA too.
+        w.umami?.track?.('generate_lead', lead);
         form.reset();
       }
     } catch {

@@ -11,7 +11,10 @@ const json = (data: unknown, status: number) =>
 
 export const POST: APIRoute = async ({ request, redirect }) => {
   const wantsJson = request.headers.get('accept')?.includes('application/json') ?? false;
-  const s = parseSubmission(await request.formData());
+  // A body that is not form data (a bot posting JSON) is a bad request, not a crash.
+  const data = await request.formData().catch(() => null);
+  if (!data) return json({ ok: false, error: 'bad-request' }, 400);
+  const s = parseSubmission(data);
   const back = (frag: 'form-sent' | 'form-error') => redirect(`/${s.lang}/contact#${frag}`, 303);
 
   const errors = validate(s);

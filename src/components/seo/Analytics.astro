@@ -1,6 +1,6 @@
 ---
-// Umami (umami.codestika.com): page views + replays/heatmaps, always on (no cookies). Google Tag Manager
-// (GTM-KM842VH5) and Microsoft Clarity (100na042q2l) load only after consent (see ConsentBanner.astro).
+// Umami (umami.codestika.com) page views are always on (no cookies). Umami's session recorder, Google Tag
+// Manager (GTM-KM842VH5) and Microsoft Clarity (100na042q2l) load only after consent (see ConsentBanner.astro).
 // recorder.js has no data-domains, so it is injected only on the live hostnames (no recordings from dev).
 interface Props {
   websiteId: string;
@@ -13,16 +13,17 @@ const HOST = 'https://umami.codestika.com';
 <script is:inline defer src={`${HOST}/script.js`} data-website-id={websiteId} data-domains={domains.join(',')}></script>
 <script is:inline define:vars={{ HOST, websiteId, domains }}>
   if (domains.includes(location.hostname)) {
-    const s = document.createElement('script');
-    s.defer = true;
-    s.src = `${HOST}/recorder.js`;
-    s.setAttribute('data-website-id', websiteId);
-    document.head.appendChild(s);
-
-    // GTM (GA4 inside) and Clarity set cookies, so they wait for consent from ConsentBanner.
+    // Session recording (Umami's recorder, Clarity) and cookie-setting tags (GTM with GA4 inside)
+    // all wait for consent from ConsentBanner. Umami's cookieless visit counts above always run.
     window.mkLoadTrackers = () => {
       if (window.mkTrackersLoaded) return;
       window.mkTrackersLoaded = true;
+      const s = document.createElement('script');
+      s.defer = true;
+      s.src = `${HOST}/recorder.js`;
+      s.setAttribute('data-website-id', websiteId);
+      document.head.appendChild(s);
+
       // Google Tag Manager (GA4 runs inside the container), live hostnames only like the recorder.
       const g = document.createElement('script');
       g.async = true;

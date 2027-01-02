@@ -49,7 +49,6 @@
     "@playwright/test": "^1.66.1",
     "cf": "^1.4.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.2",
-    "yaml": "^2.9.1"
+    "vitest": "^5.1.2"
   }
 }

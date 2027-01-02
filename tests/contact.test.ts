@@ -21,6 +21,10 @@ describe('parseSubmission', () => {
     const s = parseSubmission({});
     expect(s).toMatchObject({ name: '', email: '', message: '', lang: 'fr' });
   });
+  it('caps field lengths so a bot cannot push pages of text through the form', () => {
+    const s = parseSubmission({ name: 'n'.repeat(500), company: 'c'.repeat(500), message: 'm'.repeat(20000), email: 'a@b.co' });
+    expect([s.name.length, s.company.length, s.message.length]).toEqual([100, 150, 5000]);
+  });
 });
 
 describe('validate', () => {
@@ -87,7 +91,9 @@ describe('sendConfirmation', () => {
     expect(body.to).toEqual(['jane@example.com']);
     expect(body.from).toContain('contact@makraz.com');
     expect(body.template.id).toBe('makraz-contact-confirmation-ar');
-    expect(body.template.variables).toEqual({ SENDER_NAME: 'Jane', MESSAGE: 'Bonjour' });
+    // The address is unverified, so the visitor's text must never be sent back out from our domain.
+    expect(body.template.variables).toEqual({ SENDER_NAME: 'Jane', MESSAGE: '' });
+    expect(JSON.stringify(body)).not.toContain('Bonjour');
     expect(body.subject).toBeTruthy();
   });
   it('picks a distinct template and subject per locale', async () => {

@@ -11,7 +11,7 @@
       "type": "site-overview",
       "description": "Navigate and extract structured information from makraz.com — services, case studies, blog articles, contact details and locales.",
       "url": "https://makraz.com/.well-known/agent-skills/site-overview/SKILL.md",
-      "sha256": "8de668c7a04e7549835a1df891e8bac504b5589e866629dc0be0e8c8f112046c"
+      "sha256": "6060e311fab052882380e4a16a424b2a3017455bf0b3ac1f90986dc44c7c1eec"
     }
   ]
 }

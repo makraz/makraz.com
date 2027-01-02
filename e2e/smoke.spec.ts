@@ -542,12 +542,14 @@ for (const lang of langs) {
 
 const DEV_LEAVES = [
   'applications-web-saas', 'applications-mobiles', 'sites-internet', 'e-commerce',
-  'mvp-lancement-rapide', 'api-integrations', 'devops-cloud', 'maintenance-optimisation', 'ia-automatisation',
+  'mvp-lancement-rapide', 'api-integrations', 'devops-cloud', 'maintenance-optimisation', 'ia-automatisation', 'crm-gestion-demandes',
 ];
+// Added from the 2027 services brochure, under Communication and Direction technique.
+const OTHER_NEW_LEAVES = ['email-marketing-fidelisation', 'mesure-resultats-reporting', 'accompagnement-digital-360'];
 
 for (const lang of langs) {
   test(`/${lang}/services leaf pages all render`, async ({ page }) => {
-    for (const slug of DEV_LEAVES) {
+    for (const slug of [...DEV_LEAVES, ...OTHER_NEW_LEAVES]) {
       const res = await page.goto(`/${lang}/services/${slug}`);
       expect(res?.status(), `${lang}/${slug}`).toBe(200);
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -565,7 +567,7 @@ test('a leaf page carries the sections a pillar does not', async ({ page }) => {
   await expect(page.locator('a[href="/fr/services/applications-mobiles"]')).toBeVisible();
 });
 
-test('the development pillar lists all nine of its children', async ({ page }) => {
+test('the development pillar lists all ten of its children', async ({ page }) => {
   await page.goto('/fr/services/developpement');
   for (const slug of DEV_LEAVES) {
     await expect(page.locator(`a[href="/fr/services/${slug}"]`)).toBeVisible();

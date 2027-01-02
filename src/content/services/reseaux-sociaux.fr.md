@@ -21,6 +21,12 @@ included:
     description: "Réponses aux commentaires et messages dans un délai convenu, y compris les messages difficiles."
   - title: Suivi de performance
     description: "Ce qui a marché, ce qui n'a rien produit, et ce qu'on arrête. Mesuré sur l'engagement réel et les contacts, pas sur le nombre d'abonnés."
+  - title: "Formats par plateforme"
+    description: "Publications, carrousels, stories et reels adaptés à Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest ou Snapchat."
+  - title: "Réputation et avis"
+    description: "Suivi des avis, modération des commentaires et gestion des messages privés."
+  - title: "Créateurs de contenu et événements"
+    description: "Partenariats avec des créateurs de contenu et couverture d'événements."
 steps:
   - title: Cadrer
     description: "Objectif, audience, plateformes et ligne éditoriale — avant la première publication."

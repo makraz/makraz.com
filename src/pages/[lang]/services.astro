@@ -17,11 +17,11 @@ const description = t(lang, 'seo.services_desc');
 // that page's content exists, so shipping a leaf needs no edit here.
 const LEAF_SLUGS: Record<string, string> = {
   d1: 'applications-web-saas', d2: 'applications-mobiles', d3: 'sites-internet', d4: 'e-commerce',
-  d5: 'mvp-lancement-rapide', d6: 'api-integrations', d7: 'devops-cloud', d8: 'maintenance-optimisation', d9: 'ia-automatisation',
+  d5: 'mvp-lancement-rapide', d6: 'api-integrations', d7: 'devops-cloud', d8: 'maintenance-optimisation', d9: 'ia-automatisation', d10: 'crm-gestion-demandes',
   g1: 'ux-ui-design', g2: 'branding-identite', g3: 'motion-contenu-visuel',
   c1: 'referencement-naturel-seo', c2: 'publicite-en-ligne-sea', c3: 'reseaux-sociaux',
-  c4: 'strategie-digitale', c5: 'contenu-copywriting', c6: 'conseil-accompagnement',
-  t1: 'cto-a-la-demande', t2: 'equipe-produit-dediee', t3: 'audit-ingenierie',
+  c4: 'strategie-digitale', c5: 'contenu-copywriting', c6: 'conseil-accompagnement', c7: 'email-marketing-fidelisation', c8: 'mesure-resultats-reporting',
+  t1: 'cto-a-la-demande', t2: 'equipe-produit-dediee', t3: 'audit-ingenierie', t4: 'accompagnement-digital-360',
 };
 const liveSlugs = new Set(
   (await getCollection('services', (e) => e.data.lang === lang && e.data.kind === 'leaf')).map((e) => e.data.slug),
@@ -145,7 +145,7 @@ const phases = [
             : t(lang, 'services.d8_t')}</div>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.d8_d')}</p>
         </div>
-        <div id="d9" class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+        <div id="d9" class="grid grid-cols-[260px_1fr] gap-6 border-b border-line py-[26px] max-[900px]:grid-cols-1">
           <div class="text-[17px] font-bold">{leafHref('d9')
             ? <a href={leafHref('d9')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.d9_t')}</a>
             : t(lang, 'services.d9_t')}</div>
@@ -229,7 +229,7 @@ const phases = [
             : t(lang, 'services.c5_t')}</div>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.c5_d')}</p>
         </div>
-        <div class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+        <div class="grid grid-cols-[260px_1fr] gap-6 border-b border-line py-[26px] max-[900px]:grid-cols-1">
           <div class="text-[17px] font-bold">{leafHref('c6')
             ? <a href={leafHref('c6')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.c6_t')}</a>
             : t(lang, 'services.c6_t')}</div>
@@ -262,7 +262,7 @@ const phases = [
             : t(lang, 'services.t3_t')}</div>
           <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.t3_d')}</p>
         </div>
-        <div id="t2" class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+        <div id="t2" class="grid grid-cols-[260px_1fr] gap-6 border-b border-line py-[26px] max-[900px]:grid-cols-1">
           <div class="text-[17px] font-bold">{leafHref('t2')
             ? <a href={leafHref('t2')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.t2_t')}</a>
             : t(lang, 'services.t2_t')}</div>
@@ -285,6 +285,30 @@ const phases = [
               </div>
             ))}
           </div>
+        </div>
+        <div id="t4" class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+          <div class="text-[17px] font-bold">{leafHref('t4')
+            ? <a href={leafHref('t4')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.t4_t')}</a>
+            : t(lang, 'services.t4_t')}</div>
+          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.t4_d')}</p>
+        </div>
+        <div id="c7" class="grid grid-cols-[260px_1fr] gap-6 border-b border-line py-[26px] max-[900px]:grid-cols-1">
+          <div class="text-[17px] font-bold">{leafHref('c7')
+            ? <a href={leafHref('c7')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.c7_t')}</a>
+            : t(lang, 'services.c7_t')}</div>
+          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.c7_d')}</p>
+        </div>
+        <div id="c8" class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+          <div class="text-[17px] font-bold">{leafHref('c8')
+            ? <a href={leafHref('c8')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.c8_t')}</a>
+            : t(lang, 'services.c8_t')}</div>
+          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.c8_d')}</p>
+        </div>
+        <div id="d10" class="grid grid-cols-[260px_1fr] gap-6 py-[26px] max-[900px]:grid-cols-1">
+          <div class="text-[17px] font-bold">{leafHref('d10')
+            ? <a href={leafHref('d10')} class="border-b-2 border-ink pb-[2px] no-underline">{t(lang, 'services.d10_t')}</a>
+            : t(lang, 'services.d10_t')}</div>
+          <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{t(lang, 'services.d10_d')}</p>
         </div>
       </div>
     </div>

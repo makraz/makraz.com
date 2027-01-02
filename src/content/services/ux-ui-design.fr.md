@@ -20,6 +20,12 @@ included:
     description: "Boutons, formulaires, tableaux, messages d'erreur — définis une fois et réutilisables, pour que le produit reste cohérent en grandissant."
   - title: Accompagnement de l'intégration
     description: "Nous restons disponibles pendant le développement : un design n'est réussi que dans le produit livré, pas dans la maquette."
+  - title: "Accessibilité et parcours mobile"
+    description: "Analyse de la navigation mobile, de l'accessibilité et des abandons de formulaire."
+  - title: "Optimisation de la conversion"
+    description: "Optimisation des pages produits, des appels à l'action et du parcours de commande."
+  - title: "Cartes de chaleur et tests A/B"
+    description: "Entretiens utilisateurs, cartes de chaleur et tests A/B quand le trafic le permet, pour vérifier une amélioration avant de la généraliser."
 steps:
   - title: Comprendre
     description: "Les tâches à accomplir, les contraintes métier, et ce qui bloque aujourd'hui les utilisateurs."

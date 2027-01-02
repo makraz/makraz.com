@@ -20,6 +20,12 @@ included:
     description: "Comment l'application se déploie, où sont les secrets, ce qui est fragile. Écrit une fois, utile pendant des années."
   - title: Plan de sortie de dette
     description: "Ce qui doit être réécrit, dans quel ordre, et ce qui peut rester tel quel — la plupart du code hérité n'a pas besoin d'être touché."
+  - title: "Hébergement et migration"
+    description: "Hébergement, migration du site et des messageries, domaines, DNS et certificats SSL."
+  - title: "Surveillance et sauvegardes"
+    description: "Surveillance de la disponibilité, alertes, sauvegardes externes et tests de restauration."
+  - title: "Mises en ligne contrôlées"
+    description: "Environnement de test, déploiements automatisés et contrôle des parcours après mise en ligne."
 steps:
   - title: Lire
     description: "Quelques jours dans le code et l'infrastructure avant toute promesse. Reprendre l'existant sans le comprendre est la façon la plus sûre de le casser."

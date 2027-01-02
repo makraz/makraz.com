@@ -458,5 +458,13 @@
   "consent.refuse": "Refuser",
   "consent.more": "En savoir plus",
   "consent.manage": "Cookies",
-  "common.theme_dark": "Mode sombre"
+  "common.theme_dark": "Mode sombre",
+  "services.d10_t": "CRM & gestion des demandes",
+  "services.d10_d": "Les demandes du site, des e-mails et de WhatsApp réunies dans un CRM : attribution, devis, relances et suivi après-vente.",
+  "services.c7_t": "E-mail marketing & fidélisation",
+  "services.c7_d": "Newsletter, séquences automatiques, relances de paniers et de devis, demandes d'avis et programmes de fidélité.",
+  "services.c8_t": "Mesure des résultats & reporting",
+  "services.c8_d": "Matomo ou GA4, suivi des formulaires et des achats, tableaux de bord par canal et revues trimestrielles.",
+  "services.t4_t": "Accompagnement digital 360°",
+  "services.t4_d": "Un seul partenaire pour la technique et l'acquisition, piloté par une feuille de route et une revue trimestrielles."
 }

@@ -458,5 +458,13 @@
   "consent.refuse": "Decline",
   "consent.more": "Learn more",
   "consent.manage": "Cookies",
-  "common.theme_dark": "Dark mode"
+  "common.theme_dark": "Dark mode",
+  "services.d10_t": "CRM & request management",
+  "services.d10_d": "Requests from your website, email and WhatsApp in one CRM: assignment, quotes, follow-ups and after-sales.",
+  "services.c7_t": "Email marketing & loyalty",
+  "services.c7_d": "Newsletter, automated sequences, cart and quote follow-ups, review requests and loyalty programmes.",
+  "services.c8_t": "Measurement & reporting",
+  "services.c8_d": "Matomo or GA4, form and purchase tracking, dashboards by channel and quarterly reviews.",
+  "services.t4_t": "Digital Growth & Technology Partnership",
+  "services.t4_d": "One partner for technology and acquisition, steered by a quarterly roadmap and review."
 }

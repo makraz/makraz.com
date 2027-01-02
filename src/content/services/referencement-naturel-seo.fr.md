@@ -21,6 +21,10 @@ included:
     description: "Les pages et articles qui répondent aux questions posées avant l'achat, écrits pour être lus autant que pour être indexés."
   - title: Mesure
     description: "Positions, trafic qualifié et demandes réellement générées. Le trafic n'est pas l'objectif — les contacts le sont."
+  - title: "Moteurs de réponse (GEO et AEO)"
+    description: "Données structurées et réponses aux questions des internautes, pour être cité par les moteurs de réponse et les assistants d'IA autant que dans Google."
+  - title: "Local et international"
+    description: "Gestion de la fiche Google Business Profile, référencement international et veille concurrentielle."
 steps:
   - title: Auditer
     description: "État des lieux technique et éditorial, avec la liste des blocages classés par impact."

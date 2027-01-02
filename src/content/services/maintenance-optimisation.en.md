@@ -20,6 +20,12 @@ included:
     description: "How the application deploys, where the secrets are, what is fragile. Written once, useful for years."
   - title: Debt reduction plan
     description: "What must be rewritten, in what order, and what can stay as it is — most inherited code does not need touching."
+  - title: "Hosting and migration"
+    description: "Hosting, migrating the site and mailboxes, domains, DNS and SSL certificates."
+  - title: "Monitoring and backups"
+    description: "Uptime monitoring, alerts, off-site backups and restore tests."
+  - title: "Controlled releases"
+    description: "A staging environment, automated deployments and checks of key journeys after each release."
 steps:
   - title: Read
     description: "A few days in the code and infrastructure before any promise. Taking over what you do not understand is the surest way to break it."

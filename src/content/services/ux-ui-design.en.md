@@ -20,6 +20,12 @@ included:
     description: "Buttons, forms, tables, error messages — defined once and reusable, so the product stays coherent as it grows."
   - title: Support during build
     description: "We stay available through development: a design succeeds in the shipped product, not in the mockup."
+  - title: "Accessibility and mobile journeys"
+    description: "Reviewing mobile navigation, accessibility and form abandonment."
+  - title: "Conversion optimisation"
+    description: "Improving product pages, calls to action and the checkout journey."
+  - title: "Heatmaps and A/B tests"
+    description: "User interviews, heatmaps and A/B tests when traffic allows, to check an improvement before rolling it out."
 steps:
   - title: Understand
     description: "The tasks to be done, the business constraints, and what blocks users today."

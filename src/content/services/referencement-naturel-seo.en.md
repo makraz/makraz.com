@@ -21,6 +21,10 @@ included:
     description: "The pages and articles answering the questions asked before a purchase, written to be read as much as to be indexed."
   - title: Measurement
     description: "Positions, qualified traffic and enquiries actually generated. Traffic is not the goal — contacts are."
+  - title: "Answer engines (GEO and AEO)"
+    description: "Structured data and answers to the questions people ask, so you are cited by answer engines and AI assistants as well as in Google."
+  - title: "Local and international"
+    description: "Managing your Google Business Profile, international SEO and competitor monitoring."
 steps:
   - title: Audit
     description: "Technical and editorial assessment, with blockers ranked by impact."

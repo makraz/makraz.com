@@ -21,6 +21,12 @@ included:
     description: "Replies to comments and messages within an agreed time, including the difficult ones."
   - title: Performance tracking
     description: "What worked, what returned nothing, and what we stop. Measured on real engagement and contacts, not follower counts."
+  - title: "Formats for each platform"
+    description: "Posts, carousels, stories and reels adapted to Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest or Snapchat."
+  - title: "Reputation and reviews"
+    description: "Monitoring reviews, moderating comments and handling private messages."
+  - title: "Content creators and events"
+    description: "Partnerships with content creators and event coverage."
 steps:
   - title: Scope
     description: "Objective, audience, platforms and editorial line — before the first post."

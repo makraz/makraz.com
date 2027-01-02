@@ -628,3 +628,12 @@ for (const lang of langs) {
     await expect(page.locator(`a[href="/${lang}/portfolio/kalilawadimna"]`)).toBeVisible();
   });
 }
+
+test('on desktop a service page offers the call and WhatsApp in its hero', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/fr/services/e-commerce');
+  const hero = page.locator('main section').first();
+  await expect(hero.locator('a.btn-primary[href="/fr/contact#formulaire"]')).toBeInViewport();
+  await expect(hero.locator('a[href^="https://wa.me/"]')).toBeInViewport();
+  await expect(page.getByRole('heading', { level: 2, name: 'Ce qui est inclus' })).toBeVisible();
+});

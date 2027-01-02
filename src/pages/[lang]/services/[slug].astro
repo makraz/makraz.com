@@ -65,6 +65,7 @@ const crumbs: [string, string][] = [
 ];
 
 const title = data.seoTitle ?? data.title;
+const wa = `https://wa.me/212661764392?text=${encodeURIComponent(t(lang, 'contact.wa_text'))}`;
 const description = data.lead;
 ---
 <Base lang={lang} path={`/services/${data.slug}`} title={title} description={description} active="services" ctaPage="services" ctaTitle={t(lang, 'service.cta_title').replace('{service}', data.title)} crumbs={crumbs}>
@@ -73,12 +74,17 @@ const description = data.lead;
     <Kicker class="mb-4">{parent ? parent.title : t(lang, 'common.nav_services')}</Kicker>
     <h1 class="text-h1 m-0 max-w-[24ch]">{data.heading ?? data.seoTitle ?? data.title}</h1>
     <p class="mt-5 max-w-[58ch] text-[17px] leading-[1.6] text-txt-2">{data.lead}</p>
+    {/* Desktop only: under 900px the fixed MobileCtaBar already carries these two actions. */}
+    <div class="mt-8 flex flex-wrap gap-3 max-[900px]:hidden">
+      <a href={`${localePath(lang, '/contact')}#formulaire`} class="btn btn-primary">{t(lang, 'home.hero_cta1')}</a>
+      <a href={wa} target="_blank" rel="noopener" class="btn btn-ghost">{t(lang, 'contact.lbl_wa')}</a>
+    </div>
   </section>
 
   <!-- Le problème -->
   <section class="border-t border-line bg-card">
     <div class="mk-container mk-section mx-auto max-w-[840px]">
-      <Kicker as="h2" class="mb-3">{t(lang, 'service.problem')}</Kicker>
+      <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.problem')}</h2>
       <div class="mk-prose">
         <Content />
       </div>
@@ -88,7 +94,7 @@ const description = data.lead;
   {children.length > 0 && (
     <section class="border-t border-line">
       <div class="mk-container mk-section">
-        <Kicker as="h2" class="mb-3">{t(lang, 'service.children')}</Kicker>
+        <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.children')}</h2>
         <div class="grid grid-cols-3 gap-4 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
           {children.map((child) => (
             <ServiceCard lang={lang} slug={child.slug} title={child.title} lead={child.lead} />
@@ -101,7 +107,7 @@ const description = data.lead;
   {data.included && data.included.length > 0 && (
     <section class="border-t border-line">
       <div class="mk-container mk-section">
-        <Kicker as="h2" class="mb-3">{t(lang, 'service.included')}</Kicker>
+        <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.included')}</h2>
         <div class="border-t border-line">
           {data.included.map((item, i) => (
             <div
@@ -111,7 +117,7 @@ const description = data.lead;
               ]}
             >
               <h3 class="text-h3 m-0">{item.title}</h3>
-              <p class="m-0 text-[15px] leading-[1.6] text-txt-2">{item.description}</p>
+              <p class="m-0 max-w-[68ch] text-[15px] leading-[1.6] text-txt-2">{item.description}</p>
             </div>
           ))}
         </div>
@@ -122,7 +128,7 @@ const description = data.lead;
   {data.steps && data.steps.length > 0 && (
     <section class="border-t border-line bg-card">
       <div class="mk-container mk-section">
-        <Kicker as="h2" class="mb-3">{t(lang, 'service.how')}</Kicker>
+        <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.how')}</h2>
         <StepList steps={data.steps} />
       </div>
     </section>
@@ -146,7 +152,7 @@ const description = data.lead;
   <!-- Investissement -->
   <section class="border-t border-line bg-card">
     <div class="mk-container mk-section">
-      <Kicker as="h2" class="mb-3">{t(lang, 'service.engagement')}</Kicker>
+      <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.engagement')}</h2>
       {/* Kicker sits above the grid so both column labels share one baseline. */}
       <div class="grid grid-cols-2 gap-16 max-[900px]:grid-cols-1">
         <div>
@@ -165,7 +171,7 @@ const description = data.lead;
   <!-- FAQ -->
   <section class="border-t border-line">
     <div class="mk-container mk-section mx-auto max-w-[840px]">
-      <Kicker as="h2" class="mb-3">{t(lang, 'service.faq')}</Kicker>
+      <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.faq')}</h2>
       <Faq items={data.faq} />
     </div>
   </section>
@@ -173,7 +179,7 @@ const description = data.lead;
   {articles.length > 0 && (
     <section class="border-t border-line">
       <div class="mk-container mk-section mx-auto max-w-[840px]">
-        <Kicker as="h2" class="mb-3">{t(lang, 'service.reading')}</Kicker>
+        <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.reading')}</h2>
         <ul class="m-0 list-none border-t border-line p-0">
           {articles.map((a) => (
             <li class="border-b border-line py-[22px]">
@@ -189,7 +195,7 @@ const description = data.lead;
   {siblings.length > 0 && (
     <section class="border-t border-line bg-card">
       <div class="mk-container mk-section">
-        <Kicker as="h2" class="mb-3">{t(lang, 'service.related')}</Kicker>
+        <h2 class="text-h2-sub m-0 mb-6">{t(lang, 'service.related')}</h2>
         <div class="grid grid-cols-3 gap-4 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
           {siblings.map((s) => (
             <ServiceCard lang={lang} slug={s.slug} title={s.title} lead={s.lead} />

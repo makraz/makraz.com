@@ -108,7 +108,8 @@ const jsonLd = data && [
       <nav aria-labelledby="toc-title" class="mb-10 rounded-card border border-line bg-card p-6">
         <h2 id="toc-title" class="text-meta m-0 mb-3">{t(lang, 'article.toc')}</h2>
         <ol class="m-0 grid list-decimal gap-1.5 ps-5 text-[15px]">
-          {toc.map((h) => <li><a href={`#${h.slug}`} class="inline-flex min-h-6 items-center text-txt-2 underline-offset-4 hover:text-ink hover:underline">{h.text}</a></li>)}
+          {/* The list numbers the entries, so a heading's own "1. " would print twice. */}
+          {toc.map((h) => <li><a href={`#${h.slug}`} class="inline-flex min-h-6 items-center text-txt-2 underline-offset-4 hover:text-ink hover:underline">{h.text.replace(/^\d+\.\s+/, '')}</a></li>)}
         </ol>
       </nav>
     )}
@@ -136,6 +137,7 @@ const jsonLd = data && [
     )}
 
     <div class="mt-12 flex items-center gap-4 border-t border-line pt-7">
+      {post.data.author === 'Hamza Makraz' && <img src="/hamza-makraz.jpg" alt="" width="640" height="640" loading="lazy" decoding="async" class="h-12 w-12 shrink-0 rounded-full object-cover" />}
       <div>
         <a href={localePath(lang, '/a-propos')} class="text-[15px] font-bold text-ink no-underline hover:underline">{post.data.author}</a>
         <div class="text-[13px] text-txt-3">{post.data.authorRole}</div>

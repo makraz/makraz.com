@@ -647,3 +647,13 @@ test('in Arabic the phone number reads left to right, not reversed', async ({ pa
     expect(await el.evaluate((n) => getComputedStyle(n).direction)).toBe('ltr');
   }
 });
+
+test('the mobile menu closes when one of its links is followed on the same page', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/fr/contact');
+  await page.click('#mk-burger');
+  await expect(page.locator('#mk-mobile-menu')).toBeVisible();
+  await page.click('#mk-mobile-menu a.btn-primary');
+  await expect(page.locator('#mk-mobile-menu')).toBeHidden();
+  await expect(page.locator('#mk-burger')).toHaveAttribute('aria-expanded', 'false');
+});

@@ -204,6 +204,7 @@
   "contact.status_sending": "Envoi en cours…",
   "contact.status_sent": "Message envoyé — nous revenons vers vous sous 24 h.",
   "contact.status_error": "L'envoi a échoué — écrivez-nous à contact@makraz.com.",
+  "contact.status_turnstile": "La vérification anti-robot n'a pas abouti. Cochez la case ci-dessus, puis renvoyez le message.",
   "contact.faq_kicker": "Questions fréquentes",
   "contact.faq_title": "Les questions qu'on nous pose.",
   "contact.q1_t": "Comment démarre un projet ?",

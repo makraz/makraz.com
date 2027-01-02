@@ -65,6 +65,7 @@ test('contact form success path (mocked endpoint)', async ({ page }) => {
   await page.fill('textarea[name="message"]', 'Bonjour');
   await page.click('#mk-contact button[type="submit"]');
   await expect(page.locator('#form-sent')).toBeVisible();
+  await expect(page.locator('#form-sent')).toBeFocused();
 });
 
 test('contact form error path (mocked endpoint)', async ({ page }) => {
@@ -77,6 +78,22 @@ test('contact form error path (mocked endpoint)', async ({ page }) => {
   await page.fill('textarea[name="message"]', 'Bonjour');
   await page.click('#mk-contact button[type="submit"]');
   await expect(page.locator('#form-error')).toBeVisible();
+  await expect(page.locator('#form-error')).toBeFocused();
+  await expect(page.locator('#form-error a[href="mailto:contact@makraz.com"]')).toBeVisible();
+});
+
+test('a failed anti-robot check gets its own message, not the generic error', async ({ page }) => {
+  await page.route('**/api/contact', (route) =>
+    route.fulfill({ status: 400, contentType: 'application/json', body: '{"ok":false,"error":"turnstile"}' }),
+  );
+  await page.goto('/fr/contact');
+  await page.fill('input[name="name"]', 'Test');
+  await page.fill('input[name="email"]', 'test@example.com');
+  await page.fill('textarea[name="message"]', 'Bonjour');
+  await page.click('#mk-contact button[type="submit"]');
+  await expect(page.locator('#form-turnstile')).toBeVisible();
+  await expect(page.locator('#form-turnstile')).toBeFocused();
+  await expect(page.locator('#form-error')).toBeHidden();
 });
 
 test('contact API validates without mocks', async ({ request }) => {

@@ -4,6 +4,9 @@ import { projectTypes } from '../lib/contact';
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+// Copy that names the address gets it as a mailto link, so the fallback is one tap away.
+const EMAIL = 'contact@makraz.com';
+const withMail = (key: string) => t(lang, key).split(EMAIL);
 if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== '1') {
   throw new Error('PUBLIC_TURNSTILE_SITE_KEY is not set — contact form would silently fail');
 }
@@ -45,10 +48,11 @@ if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== 
   <button type="submit" class="btn btn-primary w-full">{t(lang, 'contact.form_btn')}</button>
   <div aria-live="polite" class="contents">
     <p id="form-sending" hidden class="m-0 text-center text-[14px] font-semibold text-txt-3">{t(lang, 'contact.status_sending')}</p>
-    <p id="form-sent" class="mk-status m-0 rounded-input border border-line bg-card p-4 text-center text-[15px] font-semibold">{t(lang, 'contact.status_sent')}</p>
-    <p id="form-error" class="mk-status m-0 text-center text-[14px] font-semibold text-danger">{t(lang, 'contact.status_error')}</p>
+    <p id="form-sent" tabindex="-1" class="mk-status m-0 rounded-input border border-line bg-card p-4 text-center text-[15px] font-semibold">{t(lang, 'contact.status_sent')}</p>
+    <p id="form-error" tabindex="-1" class="mk-status m-0 text-center text-[14px] font-semibold text-danger">{withMail('contact.status_error').map((part, i) => <>{i > 0 && <a href={`mailto:${EMAIL}`} dir="ltr" class="underline">{EMAIL}</a>}{part}</>)}</p>
+    <p id="form-turnstile" tabindex="-1" class="mk-status m-0 text-center text-[14px] font-semibold text-danger">{t(lang, 'contact.status_turnstile')}</p>
   </div>
-  <p class="m-0 text-center text-[13px] text-txt-3">{t(lang, 'contact.form_note')}</p>
+  <p class="m-0 text-center text-[13px] text-txt-3">{withMail('contact.form_note').map((part, i) => <>{i > 0 && <a href={`mailto:${EMAIL}`} dir="ltr" class="inline-flex min-h-6 items-center underline">{EMAIL}</a>}{part}</>)}</p>
 </form>
 {siteKey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
 <style>
@@ -62,7 +66,10 @@ if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== 
   const fields = ['name', 'email', 'message'] as const;
   const show = (id: string) => {
     for (const el of form.querySelectorAll('.mk-status')) el.classList.remove('show');
-    document.getElementById(id)?.classList.add('show');
+    const el = document.getElementById(id);
+    el?.classList.add('show');
+    // Move focus to the outcome so it is announced and, on mobile, scrolled into view.
+    el?.focus();
   };
   // Marks fields invalid from either the browser's own checks or the server's `errors` object.
   const flag = (bad: Partial<Record<string, unknown>>) => {
@@ -94,11 +101,14 @@ if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== 
     const sending = document.getElementById('form-sending')!;
     sending.hidden = false;
     btn.disabled = true;
+    const label = btn.textContent;
+    btn.textContent = sending.textContent;
     try {
       const r = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
       const data = await r.json();
-      if (data.errors) flag(data.errors);
-      show(data.ok ? 'form-sent' : 'form-error');
+      // Field errors keep focus on the first bad field; only other outcomes move it to the status line.
+      if (data.errors) { flag(data.errors); return; }
+      show(data.ok ? 'form-sent' : data.error === 'turnstile' ? 'form-turnstile' : 'form-error');
       if (data.ok) {
         // No personal data: only which form and the optional project type.
         const w = window as any;
@@ -110,6 +120,7 @@ if (import.meta.env.PROD && !siteKey && process.env.ALLOW_MISSING_TURNSTILE !== 
     } finally {
       sending.hidden = true;
       btn.disabled = false;
+      btn.textContent = label;
       (window as any).turnstile?.reset?.();
     }
   });
